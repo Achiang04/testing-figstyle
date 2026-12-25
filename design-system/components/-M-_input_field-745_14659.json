@@ -873,14 +873,7 @@
                 "width": 289
               },
               {
-                "children": [],
-                "component": {
-                  "file": "components/chevron-down-181_18389.json",
-                  "name": "chevron-down",
-                  "properties": {
-                    "Style": "Line"
-                  }
-                },
+                "asset": "../assets/chevron-down-e73eb271.svg",
                 "height": 24,
                 "name": "chevron-down",
                 "type": "INSTANCE",

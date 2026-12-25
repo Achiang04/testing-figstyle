@@ -9,8 +9,8 @@
       "pageId": "16006:56322",
       "section": "Comments / Discussion Flow",
       "group": "16006:122145",
-      "title": "Five-Year Outcomes of\nTAVR vs Surgery i…",
-      "hint": "Discussion · The pacemaker signal is what I keep com…",
+      "title": "Five-Year Outcomes of TAVR vs Surgery i…",
+      "hint": "Discussion",
       "components": [
         "components/-M-Card_Details_Title-6802_37191.json",
         "components/-M-_Button-899_10231.json",
@@ -31,7 +31,6 @@
       ],
       "flows": [],
       "warnings": [
-        "Empty export, asset left out: Line 5 (LINE 345x0)",
         "Default frame name: Frame 1000002928"
       ]
     },
@@ -50,7 +49,7 @@
       "pageId": "16006:56322",
       "section": "Save to library",
       "group": "16006:122178",
-      "title": "Five-Year Outcomes of\nTAVR vs Surgery i…",
+      "title": "Five-Year Outcomes of TAVR vs Surgery i…",
       "hint": "",
       "components": [
         "components/-M-Card_Details_Title-6802_37191.json",
@@ -75,7 +74,6 @@
       ],
       "flows": [],
       "warnings": [
-        "Empty export, asset left out: Line 5 (LINE 345x0)",
         "Default frame name: Frame 1000002929"
       ]
     },
@@ -94,7 +92,7 @@
       "pageId": "16006:56322",
       "section": "Save to library",
       "group": "16006:122178",
-      "title": "Five-Year Outcomes of\nTAVR vs Surgery i…",
+      "title": "Five-Year Outcomes of TAVR vs Surgery i…",
       "hint": "Library Name A · Library Name B",
       "components": [
         "components/-M-Card_Details_Title-6802_37191.json",
@@ -121,7 +119,6 @@
       ],
       "flows": [],
       "warnings": [
-        "Empty export, asset left out: Line 5 (LINE 345x0)",
         "Default frame name: Frame 1000002930"
       ]
     },
@@ -141,7 +138,7 @@
       "section": "Save to library",
       "group": "16006:122200",
       "title": "No content has been saved yet.",
-      "hint": "Search · Home",
+      "hint": "Search",
       "components": [
         "components/-M-_0_Resuklt-1394_20463.json",
         "components/-M-_Bottom_Navbar-738_8506.json",
@@ -182,7 +179,7 @@
       "section": "Home + Notification + Reviews",
       "group": "16006:121701",
       "title": "Mortality and valve durability remained…",
-      "hint": "PEER · PFO closure — a clean CardioForm case",
+      "hint": "PFO closure — a clean CardioForm case · PEER",
       "components": [
         "components/-M-_Bottom_Navbar-738_8506.json",
         "components/-M-_Button-899_10231.json",
@@ -257,7 +254,7 @@
       "section": "Home + Notification + Reviews",
       "group": "16006:121701",
       "title": "Mortality and valve durability remained…",
-      "hint": "▦ · All",
+      "hint": "All · Dr. Sorajja",
       "components": [
         "components/-M-_Bottom_Navbar-738_8506.json",
         "components/-M-_Button-899_10231.json",
@@ -278,13 +275,7 @@
         "components/list_article-5235_52027.json"
       ],
       "flows": [],
-      "warnings": [
-        "Empty export, asset left out: SVG (FRAME 15x15)",
-        "Empty export, asset left out: Vector (VECTOR 12.5x8.8)",
-        "Empty export, asset left out: Vector (VECTOR 3.1x3.1)",
-        "Empty export, asset left out: Vector (VECTOR 8.8x11.3)",
-        "Empty export, asset left out: Vector (VECTOR 12.5x12.5)"
-      ]
+      "warnings": []
     },
     "screens/05_-_Ready_for_Development/Home_-_New_Full_Screen-16006_121719.png": {
       "kind": "screen",
@@ -302,7 +293,7 @@
       "section": "Home - Edge Cases",
       "group": "16006:121823",
       "title": "For You",
-      "hint": "",
+      "hint": "Something went wrong · variant 2",
       "components": [
         "components/-M-_Bottom_Navbar-738_8506.json",
         "components/-M-_Home_Tab_Bar-794_10656.json",
@@ -335,7 +326,7 @@
       "section": "Home - Edge Cases",
       "group": "16006:121823",
       "title": "For You",
-      "hint": "",
+      "hint": "Something went wrong",
       "components": [
         "components/-M-_Bottom_Navbar-738_8506.json",
         "components/-M-_Home_Tab_Bar-794_10656.json",
@@ -368,7 +359,7 @@
       "section": "Home - Edge Cases",
       "group": "16006:121823",
       "title": "For You",
-      "hint": "",
+      "hint": "Nothing here yet",
       "components": [
         "components/-M-_Bottom_Navbar-738_8506.json",
         "components/-M-_Home_Tab_Bar-794_10656.json",
@@ -401,7 +392,7 @@
       "section": "Home - Edge Cases",
       "group": "16006:121823",
       "title": "For You",
-      "hint": "",
+      "hint": "Nothing here yet · variant 2",
       "components": [
         "components/-M-_Bottom_Navbar-738_8506.json",
         "components/-M-_Home_Tab_Bar-794_10656.json",
@@ -437,7 +428,7 @@
       "section": "Home - Edge Cases",
       "group": "16006:121823",
       "title": "For You",
-      "hint": "The person you are following not yet ma…",
+      "hint": "Nothing here yet · The person you are following not yet ma…",
       "components": [
         "components/-M-_Bottom_Navbar-738_8506.json",
         "components/-M-_Home_Tab_Bar-794_10656.json",
@@ -473,7 +464,7 @@
       "section": "Home - Edge Cases",
       "group": "16006:121823",
       "title": "For You",
-      "hint": "PEER · Dr. Paul Sorajja",
+      "hint": "Class I Recall — select embolic protect… · PEER",
       "components": [
         "components/-M-_Bottom_Navbar-738_8506.json",
         "components/-M-_Home_Tab_Bar-794_10656.json",
@@ -509,7 +500,7 @@
       "section": "Home - Edge Cases",
       "group": "16006:121823",
       "title": "For You",
-      "hint": "",
+      "hint": "Class I Recall — select embolic protect…",
       "components": [
         "components/-M-_Bottom_Navbar-738_8506.json",
         "components/-M-_Button-899_10231.json",
@@ -546,7 +537,7 @@
       "section": "Home - Edge Cases",
       "group": "16006:121823",
       "title": "For You",
-      "hint": "Back to top",
+      "hint": "Class I Recall — select embolic protect… · Back to top",
       "components": [
         "components/-M-_Bottom_Navbar-738_8506.json",
         "components/-M-_Button-899_10231.json",
@@ -655,7 +646,7 @@
       "section": "Home + Notification + Reviews",
       "group": "16006:121751",
       "title": "Dr. Douglas Packer",
-      "hint": "JACC · J. Am. Coll. Cardiology",
+      "hint": "Five-Year Outcomes of TAVR vs Surgery i… · JACC",
       "components": [
         "components/-M-Card_Details_Title-6802_37191.json",
         "components/-M-_Button-899_10231.json",
@@ -690,7 +681,7 @@
       "section": "Home + Notification + Reviews",
       "group": "16006:121751",
       "title": "Dr. Douglas Packer",
-      "hint": "Verified MD · Interventional\nCardiology… · Follow",
+      "hint": "Dr. Paul Sorajja · Verified MD · Interventional Cardiology…",
       "components": [
         "components/-M-Card_Details_Title-6802_37191.json",
         "components/-M-_Button-899_10231.json",
@@ -724,8 +715,8 @@
       "pageId": "16006:56322",
       "section": "Comments / Discussion Flow",
       "group": "16006:122128",
-      "title": "Five-Year Outcomes of\nTAVR vs Surgery i…",
-      "hint": "",
+      "title": "Five-Year Outcomes of TAVR vs Surgery i…",
+      "hint": "Dr. Douglas Packer",
       "components": [
         "components/-M-Card_Details_Title-6802_37191.json",
         "components/-M-_Button-899_10231.json",
@@ -759,7 +750,7 @@
       "pageId": "16006:56322",
       "section": "Comments / Discussion Flow",
       "group": "16006:122128",
-      "title": "Five-Year Outcomes of\nTAVR vs Surgery i…",
+      "title": "Five-Year Outcomes of TAVR vs Surgery i…",
       "hint": "No discussions yet · Be the first to share your thoughts on …",
       "components": [
         "components/-M-Card_Details_Title-6802_37191.json",
@@ -791,7 +782,7 @@
       "pageId": "16006:56322",
       "section": "Save to library",
       "group": "16006:122157",
-      "title": "Five-Year Outcomes of\nTAVR vs Surgery i…",
+      "title": "Five-Year Outcomes of TAVR vs Surgery i…",
       "hint": "",
       "components": [
         "components/-M-Card_Details_Title-6802_37191.json",
@@ -826,7 +817,7 @@
       "pageId": "16006:56322",
       "section": "Save to library",
       "group": "16006:122157",
-      "title": "Five-Year Outcomes of\nTAVR vs Surgery i…",
+      "title": "Five-Year Outcomes of TAVR vs Surgery i…",
       "hint": "Article has been added to your library",
       "components": [
         "components/-M-Card_Details_Title-6802_37191.json",
@@ -958,7 +949,7 @@
       "section": "Article Details - Edge Cases",
       "group": "16006:122210",
       "title": "",
-      "hint": "",
+      "hint": "Five-Year Outcomes of TAVR vs Surgery i…",
       "components": [
         "components/-M-Card_Details_Title-6802_37191.json",
         "components/-M-_Button-899_10231.json",
@@ -993,7 +984,7 @@
       "section": "Article Details - Edge Cases",
       "group": "16006:122210",
       "title": "",
-      "hint": "Load More",
+      "hint": "Five-Year Outcomes of TAVR vs Surgery i… · Load More",
       "components": [
         "components/-M-Card_Details_Title-6802_37191.json",
         "components/-M-_Button-899_10231.json",
@@ -1450,12 +1441,9 @@
         "components/Button-738_8393.json",
         "components/Dropdown_Card-738_8749.json",
         "components/Search-849_7225.json",
-        "components/chevron-down-181_18389.json",
         "components/input_field-738_8419.json"
       ],
       "warnings": [
-        "Empty export, asset left out: chevron-down (INSTANCE 24x24)",
-        "Empty export, asset left out: Vector (VECTOR 12x6)",
         "Default names in component \"(M) input field\": Property 1"
       ]
     },
@@ -1615,13 +1603,6 @@
         "components/Stats_Icon_Stack-808_18242.json"
       ],
       "warnings": [
-        "Empty export, asset left out: SVG (FRAME 28x28)",
-        "Empty export, asset left out: Vector (VECTOR 21x18.7)",
-        "Empty export, asset left out: Vector (VECTOR 4.2x4.2)",
-        "Empty export, asset left out: Vector (VECTOR 21x7)",
-        "Empty export, asset left out: SVG (FRAME 13x13)",
-        "Empty export, asset left out: Vector (VECTOR 9.8x7.6)",
-        "Empty export, asset left out: Vector (VECTOR 9.8x8.7)",
         "Default names in component \"Card\": Property 1"
       ]
     },
@@ -1737,11 +1718,6 @@
       ],
       "uses": [],
       "warnings": [
-        "Empty export, asset left out: SVG (FRAME 13x13)",
-        "Empty export, asset left out: Vector (VECTOR 7.6x7.6)",
-        "Empty export, asset left out: SVG (FRAME 15x15)",
-        "Empty export, asset left out: Vector (VECTOR 10x10)",
-        "Empty export, asset left out: Vector (VECTOR 2.3x10)",
         "Default names in component \"Filter\": Property 1"
       ]
     },
@@ -1780,11 +1756,7 @@
         "components/MoNC_Logo-4142_33566.json"
       ],
       "warnings": [
-        "Empty export, asset left out: Arrow (INSTANCE 24x24)",
-        "Empty export, asset left out: Vector (VECTOR 6x12)",
-        "Empty export, asset left out: Container (FRAME 38x38)",
-        "Empty export, asset left out: SVG (FRAME 22x22)",
-        "Empty export, asset left out: Vector (VECTOR 11x11)",
+        "Empty export, asset left out: Arrow (INSTANCE 24x24; its copy could not be exported)",
         "Default names in component \"Header\": Property 1"
       ]
     },
@@ -2176,11 +2148,9 @@
         "Property 1: Default | with icon | Text Input | Dropdown | Filled | Input Filled | Filled w/ icon | Error | Comments | input link | Variant11 | Not Selected"
       ],
       "uses": [
-        "components/Radio-1130_12432.json",
         "components/Wireframe-738_8384.json"
       ],
       "warnings": [
-        "Empty export, asset left out: Radio (INSTANCE 20x20)",
         "Default names in component \"input field\": Property 1"
       ]
     },

@@ -7574,58 +7574,9 @@
             },
             "children": [
               {
-                "children": [
-                  {
-                    "absolutePosition": {
-                      "bottom": 5,
-                      "left": 4,
-                      "right": 3,
-                      "top": 5
-                    },
-                    "height": 18.7,
-                    "name": "Vector",
-                    "styles": {
-                      "border": "1.9833333492279053px solid rgba(255, 255, 255, 0.35)"
-                    },
-                    "type": "VECTOR",
-                    "width": 21
-                  },
-                  {
-                    "absolutePosition": {
-                      "bottom": 15,
-                      "left": 8,
-                      "right": 15,
-                      "top": 9
-                    },
-                    "height": 4.2,
-                    "name": "Vector",
-                    "styles": {
-                      "border": "1.9833333492279053px solid rgba(255, 255, 255, 0.35)"
-                    },
-                    "type": "VECTOR",
-                    "width": 4.2
-                  },
-                  {
-                    "absolutePosition": {
-                      "bottom": 6,
-                      "left": 4,
-                      "right": 3,
-                      "top": 15
-                    },
-                    "height": 7,
-                    "name": "Vector",
-                    "styles": {
-                      "border": "1.9833333492279053px solid rgba(255, 255, 255, 0.35)"
-                    },
-                    "type": "VECTOR",
-                    "width": 21
-                  }
-                ],
+                "asset": "../assets/svg-929f7196.svg",
                 "height": 28,
                 "name": "SVG",
-                "styles": {
-                  "overflow": "hidden"
-                },
                 "type": "FRAME",
                 "width": 28
               }
@@ -7708,28 +7659,9 @@
               {
                 "children": [
                   {
-                    "children": [
-                      {
-                        "absolutePosition": {
-                          "bottom": 2,
-                          "left": 2,
-                          "right": 2,
-                          "top": 3
-                        },
-                        "height": 7.6,
-                        "name": "Vector",
-                        "styles": {
-                          "border": "0.8666667342185974px solid rgba(255, 255, 255, 0.6)"
-                        },
-                        "type": "VECTOR",
-                        "width": 9.8
-                      }
-                    ],
+                    "asset": "../assets/svg-cdea4f41.svg",
                     "height": 13,
                     "name": "SVG",
-                    "styles": {
-                      "overflow": "hidden"
-                    },
                     "type": "FRAME",
                     "width": 13
                   },
@@ -7754,28 +7686,9 @@
                     "width": 28
                   },
                   {
-                    "children": [
-                      {
-                        "absolutePosition": {
-                          "bottom": 2,
-                          "left": 2,
-                          "right": 2,
-                          "top": 3
-                        },
-                        "height": 8.7,
-                        "name": "Vector",
-                        "styles": {
-                          "border": "0.8666667342185974px solid rgba(255, 255, 255, 0.6)"
-                        },
-                        "type": "VECTOR",
-                        "width": 9.8
-                      }
-                    ],
+                    "asset": "../assets/svg-0728a4b4.svg",
                     "height": 13,
                     "name": "SVG",
-                    "styles": {
-                      "overflow": "hidden"
-                    },
                     "type": "FRAME",
                     "width": 13
                   },

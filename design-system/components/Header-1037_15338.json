@@ -154,13 +154,9 @@
                       "right": 10,
                       "top": 6
                     },
-                    "children": [],
+                    "asset": "../assets/vector-d86cf3ac.svg",
                     "height": 12,
                     "name": "Vector",
-                    "styles": {
-                      "backgroundColor": "rgba(255, 255, 255, 0.8)",
-                      "border": "1.7000000476837158px solid rgba(255, 255, 255, 0.6)"
-                    },
                     "type": "VECTOR",
                     "width": 6
                   }
@@ -1311,50 +1307,8 @@
       "spec": {
         "children": [
           {
-            "children": [
-              {
-                "children": [
-                  {
-                    "absolutePosition": {
-                      "bottom": 6,
-                      "left": 6,
-                      "right": 6,
-                      "top": 6
-                    },
-                    "height": 11,
-                    "name": "Vector",
-                    "styles": {
-                      "border": "1.8333333730697632px solid rgba(255, 255, 255, 0.8)"
-                    },
-                    "type": "VECTOR",
-                    "width": 11
-                  }
-                ],
-                "height": 22,
-                "name": "SVG",
-                "styles": {
-                  "overflow": "hidden"
-                },
-                "type": "FRAME",
-                "width": 22
-              }
-            ],
+            "asset": "../assets/container-a7069456.svg",
             "height": 38,
-            "layout": {
-              "alignItems": "center",
-              "gap": 0,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "center",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "Container",
             "type": "FRAME",
             "width": 38

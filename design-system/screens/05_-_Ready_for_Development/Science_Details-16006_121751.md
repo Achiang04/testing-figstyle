@@ -1,4 +1,4 @@
-# Screen: Science Details — Dr. Douglas Packer · JACC · J. Am. Coll. Cardiology (393x1464)
+# Screen: Science Details — Dr. Douglas Packer · Five-Year Outcomes of TAVR vs Surgery i… · JACC (393x1464)
 
 One of 2 look-alike states of one screen. See ../../index.md.
 

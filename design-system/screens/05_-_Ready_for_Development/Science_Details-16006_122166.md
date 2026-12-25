@@ -1,5 +1,4 @@
-# Screen: Science Details — Five-Year Outcomes of
-TAVR vs Surgery i… · Article has been added to your library (393x1483)
+# Screen: Science Details — Five-Year Outcomes of TAVR vs Surgery i… · Article has been added to your library (393x1483)
 
 One of 2 look-alike states of one screen. See ../../index.md.
 

@@ -1,5 +1,4 @@
-# Screen: Science Details — Five-Year Outcomes of
-TAVR vs Surgery i… (393x1346)
+# Screen: Science Details — Five-Year Outcomes of TAVR vs Surgery i… · Dr. Douglas Packer (393x1346)
 
 One of 2 look-alike states of one screen. See ../../index.md.
 

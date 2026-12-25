@@ -1,4 +1,4 @@
-# Screen: Home - New Full Screen — Mortality and valve durability remained… · PEER · PFO closure — a clean CardioForm case (393x1668)
+# Screen: Home - New Full Screen — Mortality and valve durability remained… · PFO closure — a clean CardioForm case · PEER (393x1668)
 
 One of 3 look-alike states of one screen. See ../../index.md.
 

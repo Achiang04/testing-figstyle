@@ -1,4 +1,4 @@
-# Screen: Home - New Full Screen — For You (393x800)
+# Screen: Home - New Full Screen — For You · Something went wrong · variant 2 (393x800)
 
 One of 8 look-alike states of one screen. See ../../index.md.
 

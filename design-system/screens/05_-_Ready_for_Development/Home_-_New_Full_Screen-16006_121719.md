@@ -1,4 +1,4 @@
-# Screen: Home - New Full Screen — Mortality and valve durability remained… · ▦ · All (393x1005)
+# Screen: Home - New Full Screen — Mortality and valve durability remained… · All · Dr. Sorajja (393x1005)
 
 One of 3 look-alike states of one screen. See ../../index.md.
 
@@ -1482,6 +1482,12 @@ None in the prototype. Ask what each control does; don't guess.
               ]
             },
             {
+              "layer": "SVG",
+              "type": "FRAME",
+              "size": "15x15",
+              "asset": "../../assets/svg-22ccadf2.svg"
+            },
+            {
               "layer": "312",
               "type": "TEXT",
               "size": "21x16",
@@ -1500,6 +1506,12 @@ None in the prototype. Ask what each control does; don't guess.
               }
             },
             {
+              "layer": "SVG",
+              "type": "FRAME",
+              "size": "15x15",
+              "asset": "../../assets/svg-4ea8990e.svg"
+            },
+            {
               "layer": "Save",
               "type": "TEXT",
               "size": "28x16",
@@ -1516,6 +1528,12 @@ None in the prototype. Ask what each control does; don't guess.
                   }
                 ]
               }
+            },
+            {
+              "layer": "SVG",
+              "type": "FRAME",
+              "size": "15x15",
+              "asset": "../../assets/svg-cd75f366.svg"
             },
             {
               "layer": "Share",

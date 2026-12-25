@@ -1,5 +1,30 @@
 # Design System Changelog
 
+### [2026-12-25 23:53] Design System Sync
+- **Home - New Full Screen** (screen, 05 - Ready for Development): changed
+- **Home - New Full Screen** (screen, 05 - Ready for Development): changed
+- **Science Details** (screen, 05 - Ready for Development): changed
+- **Science Details** (screen, 05 - Ready for Development): changed
+- **Home - New Full Screen** (screen, 05 - Ready for Development): changed
+- **Home - New Full Screen** (screen, 05 - Ready for Development): changed
+- **Home - New Full Screen** (screen, 05 - Ready for Development): changed
+- **Home - New Full Screen** (screen, 05 - Ready for Development): changed
+- **Home - New Full Screen** (screen, 05 - Ready for Development): changed
+- **Home - New Full Screen** (screen, 05 - Ready for Development): changed
+- **Home - New Full Screen** (screen, 05 - Ready for Development): changed
+- **Home - New Full Screen** (screen, 05 - Ready for Development): changed
+- **Science Details** (screen, 05 - Ready for Development): changed
+- **Frame 1000002928** (modal, 05 - Ready for Development): changed
+- **Science Details** (screen, 05 - Ready for Development): changed
+- **Science Details** (screen, 05 - Ready for Development): changed
+- **Frame 1000002929** (modal, 05 - Ready for Development): changed
+- **Library** (modal, 05 - Ready for Development): changed
+- **Frame 1000002930** (modal, 05 - Ready for Development): changed
+- **Science Details** (screen, 05 - Ready for Development): changed
+- **Science Details** (screen, 05 - Ready for Development): changed
+- **Science Details** (screen, 05 - Ready for Development): changed
+- 15 component, token or asset files updated
+
 ### [2026-12-25 19:07] Design System Sync
 - **Home - New Full Screen** (screen, 05 - Ready for Development): changed
 - **Home - New Full Screen** (screen, 05 - Ready for Development): changed
