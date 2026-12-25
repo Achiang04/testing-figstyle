@@ -1,0 +1,57 @@
+{
+  "description": "",
+  "name": "Desc",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 22,
+            "name": "Desc",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Desc",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Newsreader",
+                  "fontSize": 22,
+                  "fontWeight": 600,
+                  "letterSpacing": "-1%",
+                  "text": "Desc"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 45
+          }
+        ],
+        "height": 38,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "HUG",
+          "justifyContent": "center",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 8,
+            "left": 16,
+            "right": 16,
+            "top": 8
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Desc",
+        "styles": {
+          "backgroundColor": "rgba(0, 0, 0, 0.5)",
+          "borderRadius": 4
+        },
+        "type": "COMPONENT",
+        "width": 77
+      },
+      "variantName": "Desc"
+    }
+  ]
+}

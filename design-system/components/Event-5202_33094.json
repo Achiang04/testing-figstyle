@@ -1,0 +1,113 @@
+{
+  "description": "",
+  "name": "Event",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/svg-087b9860.svg",
+            "height": 24,
+            "name": "SVG",
+            "type": "FRAME",
+            "width": 24
+          },
+          {
+            "height": 16,
+            "name": "Browse",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Browse",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Browse"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 40
+          }
+        ],
+        "height": 44,
+        "layout": {
+          "alignItems": "center",
+          "gap": 4,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "type": "COMPONENT",
+        "width": 40
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/svg-357371e8.svg",
+            "height": 24,
+            "name": "SVG",
+            "type": "FRAME",
+            "width": 24
+          },
+          {
+            "height": 16,
+            "name": "Browse",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Browse",
+              "segments": [
+                {
+                  "color": "#F2C94C",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Browse"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 40
+          }
+        ],
+        "height": 44,
+        "layout": {
+          "alignItems": "center",
+          "gap": 4,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Selected",
+        "type": "COMPONENT",
+        "width": 40
+      },
+      "variantName": "Property 1=Selected"
+    }
+  ]
+}

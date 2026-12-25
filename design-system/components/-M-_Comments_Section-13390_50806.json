@@ -1,0 +1,1123 @@
+{
+  "description": "",
+  "name": "(M) Comments Section",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 17,
+                "name": "DISCUSSION",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "DISCUSSION",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 600,
+                      "letterSpacing": "0px",
+                      "text": "DISCUSSION"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 75
+              },
+              {
+                "height": 17,
+                "name": "·",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "·",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 600,
+                      "letterSpacing": "0px",
+                      "text": "·"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 5
+              },
+              {
+                "height": 17,
+                "name": "12",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "12",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 600,
+                      "letterSpacing": "0px",
+                      "text": "12"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 200
+              },
+              {
+                "height": 17,
+                "name": "See All",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "See All",
+                  "segments": [
+                    {
+                      "color": "#F2C94C",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 600,
+                      "letterSpacing": "0px",
+                      "text": "See All"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 41
+              }
+            ],
+            "height": 17,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Title & Text Button",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/line-5-4800c0a4.svg",
+                "height": 0,
+                "name": "Line 5",
+                "type": "LINE",
+                "width": 345
+              }
+            ],
+            "component": {
+              "file": "components/-M-_Divider-934_14003.json",
+              "name": "(M) Divider",
+              "properties": {
+                "Property 1": "Normal Spacing"
+              }
+            },
+            "height": 0,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "(M) Divider",
+            "type": "INSTANCE",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "height": 19,
+                        "name": "DP",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "DP",
+                          "segments": [
+                            {
+                              "color": "#FFFFFF",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 14,
+                              "fontWeight": 700,
+                              "letterSpacing": "0%",
+                              "text": "DP"
+                            }
+                          ],
+                          "textAlign": "center"
+                        },
+                        "width": 18
+                      }
+                    ],
+                    "component": {
+                      "file": "components/NEW_AVATAR-16131_24874.json",
+                      "name": "NEW AVATAR",
+                      "properties": {
+                        "Property 1": "Default"
+                      }
+                    },
+                    "height": 38,
+                    "layout": {
+                      "alignItems": "center",
+                      "gap": 0,
+                      "horizontalSizing": "FIXED",
+                      "justifyContent": "center",
+                      "mode": "ROW",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "FIXED",
+                      "wrap": false
+                    },
+                    "name": "NEW AVATAR",
+                    "styles": {
+                      "borderRadius": 22.5625,
+                      "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)"
+                    },
+                    "type": "INSTANCE",
+                    "width": 38
+                  },
+                  {
+                    "height": 20,
+                    "name": "Dr. Douglas Packer",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Dr. Douglas Packer",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "Dr. Douglas Packer"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 128
+                  },
+                  {
+                    "height": 16,
+                    "name": "Electrophysiology · Mayo Clinic",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Electrophysiology · Mayo Clinic",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Electrophysiology · Mayo Clinic"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 299
+                  },
+                  {
+                    "height": 60,
+                    "name": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients.",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients."
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 299
+                  },
+                  {
+                    "children": [
+                      {
+                        "height": 17,
+                        "name": "↑ 14",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "↑ 14",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "↑ 14"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 25
+                      },
+                      {
+                        "height": 17,
+                        "name": "Reply",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Reply",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Reply"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 33
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Stats_Icon_Stack-808_18242.json",
+                      "name": "Stats Icon Stack",
+                      "properties": {
+                        "Property 1": "Small"
+                      }
+                    },
+                    "height": 17,
+                    "layout": {
+                      "alignItems": "flex-start",
+                      "gap": 16,
+                      "horizontalSizing": "FILL",
+                      "justifyContent": "flex-start",
+                      "mode": "ROW",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "HUG",
+                      "wrap": false
+                    },
+                    "name": "Stats Icon Stack",
+                    "type": "INSTANCE",
+                    "width": 299
+                  }
+                ],
+                "component": {
+                  "file": "components/Comments-10205_60694.json",
+                  "name": "Comments",
+                  "properties": {
+                    "Property 1": "White"
+                  }
+                },
+                "height": 127,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Comments",
+                "type": "INSTANCE",
+                "width": 345
+              }
+            ],
+            "height": 127,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 0,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Comment Stacks",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "height": 19,
+                        "name": "DP",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "DP",
+                          "segments": [
+                            {
+                              "color": "#FFFFFF",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 14,
+                              "fontWeight": 700,
+                              "letterSpacing": "0%",
+                              "text": "DP"
+                            }
+                          ],
+                          "textAlign": "center"
+                        },
+                        "width": 18
+                      }
+                    ],
+                    "component": {
+                      "file": "components/NEW_AVATAR-16131_24874.json",
+                      "name": "NEW AVATAR",
+                      "properties": {
+                        "Property 1": "Default"
+                      }
+                    },
+                    "height": 38,
+                    "layout": {
+                      "alignItems": "center",
+                      "gap": 0,
+                      "horizontalSizing": "FIXED",
+                      "justifyContent": "center",
+                      "mode": "ROW",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "FIXED",
+                      "wrap": false
+                    },
+                    "name": "NEW AVATAR",
+                    "styles": {
+                      "borderRadius": 22.5625,
+                      "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)"
+                    },
+                    "type": "INSTANCE",
+                    "width": 38
+                  },
+                  {
+                    "height": 20,
+                    "name": "Dr. Douglas Packer",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Dr. Douglas Packer",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "Dr. Douglas Packer"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 128
+                  },
+                  {
+                    "height": 16,
+                    "name": "Electrophysiology · Mayo Clinic",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Electrophysiology · Mayo Clinic",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Electrophysiology · Mayo Clinic"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 299
+                  },
+                  {
+                    "height": 60,
+                    "name": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients.",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients."
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 299
+                  },
+                  {
+                    "children": [
+                      {
+                        "height": 17,
+                        "name": "↑ 14",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "↑ 14",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "↑ 14"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 25
+                      },
+                      {
+                        "height": 17,
+                        "name": "Reply",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Reply",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Reply"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 33
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Stats_Icon_Stack-808_18242.json",
+                      "name": "Stats Icon Stack",
+                      "properties": {
+                        "Property 1": "Small"
+                      }
+                    },
+                    "height": 17,
+                    "layout": {
+                      "alignItems": "flex-start",
+                      "gap": 16,
+                      "horizontalSizing": "FILL",
+                      "justifyContent": "flex-start",
+                      "mode": "ROW",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "HUG",
+                      "wrap": false
+                    },
+                    "name": "Stats Icon Stack",
+                    "type": "INSTANCE",
+                    "width": 299
+                  }
+                ],
+                "component": {
+                  "file": "components/Comments-10205_60694.json",
+                  "name": "Comments",
+                  "properties": {
+                    "Property 1": "White"
+                  }
+                },
+                "height": 127,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Comments",
+                "type": "INSTANCE",
+                "width": 345
+              }
+            ],
+            "height": 127,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 0,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Comment Stacks",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "height": 19,
+                        "name": "DP",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "DP",
+                          "segments": [
+                            {
+                              "color": "#FFFFFF",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 14,
+                              "fontWeight": 700,
+                              "letterSpacing": "0%",
+                              "text": "DP"
+                            }
+                          ],
+                          "textAlign": "center"
+                        },
+                        "width": 18
+                      }
+                    ],
+                    "component": {
+                      "file": "components/NEW_AVATAR-16131_24874.json",
+                      "name": "NEW AVATAR",
+                      "properties": {
+                        "Property 1": "Default"
+                      }
+                    },
+                    "height": 38,
+                    "layout": {
+                      "alignItems": "center",
+                      "gap": 0,
+                      "horizontalSizing": "FIXED",
+                      "justifyContent": "center",
+                      "mode": "ROW",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "FIXED",
+                      "wrap": false
+                    },
+                    "name": "NEW AVATAR",
+                    "styles": {
+                      "borderRadius": 22.5625,
+                      "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)"
+                    },
+                    "type": "INSTANCE",
+                    "width": 38
+                  },
+                  {
+                    "height": 20,
+                    "name": "Dr. Douglas Packer",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Dr. Douglas Packer",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "Dr. Douglas Packer"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 128
+                  },
+                  {
+                    "height": 16,
+                    "name": "Electrophysiology · Mayo Clinic",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Electrophysiology · Mayo Clinic",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Electrophysiology · Mayo Clinic"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 299
+                  },
+                  {
+                    "height": 60,
+                    "name": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients.",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients."
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 299
+                  },
+                  {
+                    "children": [
+                      {
+                        "height": 17,
+                        "name": "↑ 14",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "↑ 14",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "↑ 14"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 25
+                      },
+                      {
+                        "height": 17,
+                        "name": "Reply",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Reply",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Reply"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 33
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Stats_Icon_Stack-808_18242.json",
+                      "name": "Stats Icon Stack",
+                      "properties": {
+                        "Property 1": "Small"
+                      }
+                    },
+                    "height": 17,
+                    "layout": {
+                      "alignItems": "flex-start",
+                      "gap": 16,
+                      "horizontalSizing": "FILL",
+                      "justifyContent": "flex-start",
+                      "mode": "ROW",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "HUG",
+                      "wrap": false
+                    },
+                    "name": "Stats Icon Stack",
+                    "type": "INSTANCE",
+                    "width": 299
+                  }
+                ],
+                "component": {
+                  "file": "components/Comments-10205_60694.json",
+                  "name": "Comments",
+                  "properties": {
+                    "Property 1": "White"
+                  }
+                },
+                "height": 127,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Comments",
+                "type": "INSTANCE",
+                "width": 345
+              }
+            ],
+            "height": 127,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 0,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Comment Stacks",
+            "type": "FRAME",
+            "width": 345
+          }
+        ],
+        "height": 478,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 17,
+                "name": "DISCUSSION",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "DISCUSSION",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 600,
+                      "letterSpacing": "0px",
+                      "text": "DISCUSSION"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 75
+              },
+              {
+                "height": 17,
+                "name": "·",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "·",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 600,
+                      "letterSpacing": "0px",
+                      "text": "·"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 5
+              },
+              {
+                "height": 17,
+                "name": "12",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "12",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 600,
+                      "letterSpacing": "0px",
+                      "text": "12"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 15
+              }
+            ],
+            "height": 17,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Title & Text Button",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/line-5-4800c0a4.svg",
+                "height": 0,
+                "name": "Line 5",
+                "type": "LINE",
+                "width": 345
+              }
+            ],
+            "component": {
+              "file": "components/-M-_Divider-934_14003.json",
+              "name": "(M) Divider",
+              "properties": {
+                "Property 1": "Normal Spacing"
+              }
+            },
+            "height": 0,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "(M) Divider",
+            "type": "INSTANCE",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/iconempty-ac36bc0e.svg",
+                "height": 64,
+                "name": "IconEmpty",
+                "type": "FRAME",
+                "width": 64
+              },
+              {
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "No discussions yet",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "No discussions yet",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "No discussions yet"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 166
+                  },
+                  {
+                    "height": 20,
+                    "name": "We couldn't load your feed. Check your connection ",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Be the first to share your thoughts on this topic",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.5)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Be the first to share your thoughts on this topic"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 314
+                  }
+                ],
+                "height": 50,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002927",
+                "type": "FRAME",
+                "width": 314
+              }
+            ],
+            "height": 200,
+            "layout": {
+              "alignItems": "center",
+              "gap": 16,
+              "horizontalSizing": "FILL",
+              "justifyContent": "center",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Frame 1000002926",
+            "type": "FRAME",
+            "width": 345
+          }
+        ],
+        "height": 265,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Empty",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Empty"
+    }
+  ]
+}

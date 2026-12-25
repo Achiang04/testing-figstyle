@@ -1,0 +1,100 @@
+{
+  "description": "",
+  "name": "iPhone Status bar",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 20,
+            "name": "time",
+            "type": "TEXT",
+            "typography": {
+              "characters": "19:02",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.6)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 700,
+                  "letterSpacing": "0%",
+                  "text": "19:02"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 38
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/reception-6d957110.svg",
+                "height": 10.4,
+                "name": "reception",
+                "type": "BOOLEAN_OPERATION",
+                "width": 17.2
+              },
+              {
+                "asset": "../assets/wifi-b09391d3.svg",
+                "height": 12.3,
+                "name": "wifi",
+                "type": "VECTOR",
+                "width": 17.1
+              },
+              {
+                "asset": "../assets/_battery-7f063ff4.svg",
+                "height": 11.9,
+                "name": "_battery",
+                "type": "INSTANCE",
+                "width": 25.3
+              }
+            ],
+            "height": 12.3,
+            "layout": {
+              "alignItems": "center",
+              "gap": 6,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002941",
+            "type": "FRAME",
+            "width": 71.6
+          }
+        ],
+        "height": 60,
+        "layout": {
+          "alignItems": "center",
+          "gap": 232,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "space-between",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 16
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "iPhone Status bar",
+        "styles": {
+          "overflow": "hidden"
+        },
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "iPhone Status bar"
+    }
+  ]
+}

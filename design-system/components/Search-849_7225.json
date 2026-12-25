@@ -1,0 +1,321 @@
+{
+  "description": "",
+  "name": "Search",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "asset": "../assets/search-caa4caeb.svg",
+                    "height": 20,
+                    "name": "search",
+                    "type": "INSTANCE",
+                    "width": 20
+                  },
+                  {
+                    "height": 20,
+                    "name": "Search",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Search",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Search"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 47
+                  },
+                  {
+                    "height": 15,
+                    "name": "Vertical Divider",
+                    "styles": {
+                      "backgroundColor": "#F2C94C"
+                    },
+                    "type": "RECTANGLE",
+                    "width": 1.5
+                  }
+                ],
+                "height": 20,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000003219",
+                "type": "FRAME",
+                "width": 237
+              },
+              {
+                "asset": "../assets/cross-ca867262.svg",
+                "height": 16,
+                "name": "cross",
+                "type": "INSTANCE",
+                "width": 16
+              }
+            ],
+            "height": 20,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002803",
+            "type": "FRAME",
+            "width": 261
+          }
+        ],
+        "height": 44,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 8,
+            "left": 16,
+            "right": 16,
+            "top": 8
+          },
+          "verticalSizing": "FIXED",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "styles": {
+          "backgroundColor": "rgba(255, 255, 255, 0.06)",
+          "border": "1px solid rgba(255, 255, 255, 0.1)",
+          "borderRadius": 10
+        },
+        "type": "COMPONENT",
+        "width": 293
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "asset": "../assets/search-caa4caeb.svg",
+                    "height": 20,
+                    "name": "search",
+                    "type": "INSTANCE",
+                    "width": 20
+                  },
+                  {
+                    "height": 20,
+                    "name": "Search",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Search",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Search"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 47
+                  }
+                ],
+                "height": 20,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000003219",
+                "type": "FRAME",
+                "width": 261
+              }
+            ],
+            "height": 20,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002803",
+            "type": "FRAME",
+            "width": 261
+          }
+        ],
+        "height": 44,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 8,
+            "left": 16,
+            "right": 16,
+            "top": 8
+          },
+          "verticalSizing": "FIXED",
+          "wrap": false
+        },
+        "name": "Property 1=Defaultt",
+        "styles": {
+          "backgroundColor": "rgba(255, 255, 255, 0.06)",
+          "border": "1px solid rgba(255, 255, 255, 0.1)",
+          "borderRadius": 10
+        },
+        "type": "COMPONENT",
+        "width": 293
+      },
+      "variantName": "Property 1=Defaultt"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "height": 40,
+            "name": "BG",
+            "styles": {
+              "border": "1px solid rgba(255, 255, 255, 0.1)",
+              "borderRadius": 10
+            },
+            "type": "RECTANGLE",
+            "width": 348
+          },
+          {
+            "absolutePosition": {
+              "bottom": 12,
+              "left": 16,
+              "right": 16,
+              "top": 8
+            },
+            "children": [
+              {
+                "asset": "../assets/search-d4d3d7d9.svg",
+                "height": 18.3,
+                "name": "search",
+                "type": "INSTANCE",
+                "width": 18.3
+              },
+              {
+                "height": 20,
+                "name": "Search",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Search",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Search"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 261.7
+              },
+              {
+                "asset": "../assets/filter-2-5024ea36.svg",
+                "height": 20,
+                "name": "filter-2",
+                "type": "INSTANCE",
+                "width": 20
+              }
+            ],
+            "height": 20,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002803",
+            "type": "FRAME",
+            "width": 316
+          }
+        ],
+        "height": 40,
+        "name": "Property 1=With Filter",
+        "type": "COMPONENT",
+        "width": 348
+      },
+      "variantName": "Property 1=With Filter"
+    }
+  ]
+}

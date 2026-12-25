@@ -1,0 +1,750 @@
+{
+  "description": "",
+  "name": "list article",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 16,
+                "name": "SCIENCE",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "SCIENCE",
+                  "segments": [
+                    {
+                      "color": "#25E9FF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "letterSpacing": "0%",
+                      "text": "SCIENCE"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 50
+              },
+              {
+                "height": 16,
+                "name": "·",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "·",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.45)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "·"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 5
+              },
+              {
+                "asset": "../assets/frame-1000002972-86456d6f.png",
+                "height": 26,
+                "name": "Frame 1000002972",
+                "styles": {
+                  "backgroundColor": "[Image Asset: Frame 1000002972]"
+                },
+                "type": "FRAME",
+                "width": 26
+              },
+              {
+                "height": 17,
+                "name": "The American Journal of Medicine",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "The American Journal of Medicine",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 700,
+                      "letterSpacing": "0%",
+                      "text": "The American Journal of Medicine"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 203
+              },
+              {
+                "height": 17,
+                "name": "Sorajja et al",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Sorajja et al",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Sorajja et al"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 69
+              },
+              {
+                "height": 17,
+                "name": "·",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "·",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "·"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 5
+              },
+              {
+                "height": 17,
+                "name": "Apr 7 2026",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Apr 7 2026",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Apr 7 2026"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 65
+              },
+              {
+                "height": 82,
+                "name": "Mortality and valve durability remained non- inferior at extended follow-up.",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Mortality and valve durability remained non-\ninferior at extended follow-up.",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Newsreader",
+                      "fontSize": 22,
+                      "fontWeight": 600,
+                      "letterSpacing": "-0.1px",
+                      "lineHeight": "27px",
+                      "text": "Mortality and valve durability remained non-\ninferior at extended follow-up."
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 313
+              },
+              {
+                "height": 40,
+                "name": "Mortality and valve durability remained non- inferior at extended follow-up.",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Mortality and valve durability remained non-\ninferior at extended follow-up.",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Mortality and valve durability remained non-\ninferior at extended follow-up."
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 313
+              },
+              {
+                "asset": "../assets/svg-b2045abd.svg",
+                "height": 15,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 15
+              },
+              {
+                "height": 16,
+                "name": "71",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "71",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "71"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 14
+              },
+              {
+                "asset": "../assets/svg-d983eadb.svg",
+                "height": 15,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 15
+              },
+              {
+                "height": 16,
+                "name": "8",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "8",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "8"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 7
+              },
+              {
+                "asset": "../assets/svg-22ccadf2.svg",
+                "height": 15,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 15
+              },
+              {
+                "height": 16,
+                "name": "312",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "312",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "312"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 21
+              },
+              {
+                "asset": "../assets/svg-57f91dac.svg",
+                "height": 15,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 15
+              },
+              {
+                "height": 16,
+                "name": "Saved",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Saved",
+                  "segments": [
+                    {
+                      "color": "#F2C94C",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Saved"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 33
+              },
+              {
+                "asset": "../assets/svg-cd75f366.svg",
+                "height": 15,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 15
+              },
+              {
+                "height": 16,
+                "name": "Share",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Share",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Share"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 31
+              }
+            ],
+            "component": {
+              "file": "components/Card-738_8592.json",
+              "name": "Card",
+              "properties": {
+                "Property 1": "New Science"
+              }
+            },
+            "height": 246,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 16,
+                "left": 16,
+                "right": 16,
+                "top": 16
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Card",
+            "styles": {
+              "backgroundColor": "#12274D",
+              "border": "1px solid rgba(255, 255, 255, 0.1)",
+              "borderRadius": 10,
+              "overflow": "hidden"
+            },
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 262,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 0,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/checkbox-024acd0b.svg",
+            "height": 24,
+            "name": "Checkbox",
+            "type": "INSTANCE",
+            "width": 24
+          },
+          {
+            "children": [
+              {
+                "height": 16,
+                "name": "SCIENCE",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "SCIENCE",
+                  "segments": [
+                    {
+                      "color": "#25E9FF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "letterSpacing": "0%",
+                      "text": "SCIENCE"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 50
+              },
+              {
+                "height": 16,
+                "name": "·",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "·",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.45)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "·"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 5
+              },
+              {
+                "asset": "../assets/frame-1000002972-86456d6f.png",
+                "height": 26,
+                "name": "Frame 1000002972",
+                "styles": {
+                  "backgroundColor": "[Image Asset: Frame 1000002972]"
+                },
+                "type": "FRAME",
+                "width": 26
+              },
+              {
+                "height": 17,
+                "name": "The American Journal of Medicine",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "The American Journal of Medicine",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 700,
+                      "letterSpacing": "0%",
+                      "text": "The American Journal of Medicine"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 203
+              },
+              {
+                "height": 17,
+                "name": "Sorajja et al",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Sorajja et al",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Sorajja et al"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 69
+              },
+              {
+                "height": 17,
+                "name": "·",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "·",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "·"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 5
+              },
+              {
+                "height": 17,
+                "name": "Apr 7 2026",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Apr 7 2026",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Apr 7 2026"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 65
+              },
+              {
+                "height": 82,
+                "name": "Mortality and valve durability remained non- inferior at extended follow-up.",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Mortality and valve durability remained non-\ninferior at extended follow-up.",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Newsreader",
+                      "fontSize": 22,
+                      "fontWeight": 600,
+                      "letterSpacing": "-0.1px",
+                      "lineHeight": "27px",
+                      "text": "Mortality and valve durability remained non-\ninferior at extended follow-up."
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 313
+              },
+              {
+                "height": 60,
+                "name": "Mortality and valve durability remained non- inferior at extended follow-up.",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Mortality and valve durability remained non-\ninferior at extended follow-up.",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Mortality and valve durability remained non-\ninferior at extended follow-up."
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 273
+              },
+              {
+                "asset": "../assets/svg-b2045abd.svg",
+                "height": 15,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 15
+              },
+              {
+                "height": 16,
+                "name": "71",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "71",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "71"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 14
+              },
+              {
+                "asset": "../assets/svg-d983eadb.svg",
+                "height": 15,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 15
+              },
+              {
+                "height": 16,
+                "name": "8",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "8",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "8"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 7
+              },
+              {
+                "asset": "../assets/svg-22ccadf2.svg",
+                "height": 15,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 15
+              },
+              {
+                "height": 16,
+                "name": "312",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "312",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "312"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 21
+              },
+              {
+                "asset": "../assets/svg-57f91dac.svg",
+                "height": 15,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 15
+              },
+              {
+                "height": 16,
+                "name": "Saved",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Saved",
+                  "segments": [
+                    {
+                      "color": "#F2C94C",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Saved"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 33
+              },
+              {
+                "asset": "../assets/svg-cd75f366.svg",
+                "height": 15,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 15
+              },
+              {
+                "height": 16,
+                "name": "Share",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Share",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Share"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 31
+              }
+            ],
+            "component": {
+              "file": "components/Card-738_8592.json",
+              "name": "Card",
+              "properties": {
+                "Property 1": "New Science"
+              }
+            },
+            "height": 266,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 16,
+                "left": 16,
+                "right": 16,
+                "top": 16
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Card",
+            "styles": {
+              "backgroundColor": "#12274D",
+              "border": "1px solid rgba(255, 255, 255, 0.1)",
+              "borderRadius": 10,
+              "overflow": "hidden"
+            },
+            "type": "INSTANCE",
+            "width": 305
+          }
+        ],
+        "height": 282,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=w/checkbox",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=w/checkbox"
+    }
+  ]
+}

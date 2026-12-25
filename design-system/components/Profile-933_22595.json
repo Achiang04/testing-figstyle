@@ -1,0 +1,775 @@
+{
+  "description": "",
+  "name": "Profile",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "absolutePosition": {
+                      "bottom": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0
+                    },
+                    "asset": "../assets/ellipse-8-1b5cf005.png",
+                    "height": 38,
+                    "name": "Ellipse 8",
+                    "styles": {
+                      "backgroundColor": "[Image Asset: Ellipse 8]"
+                    },
+                    "type": "ELLIPSE",
+                    "width": 38
+                  }
+                ],
+                "component": {
+                  "file": "components/Avatar-1390_6256.json",
+                  "name": "Avatar",
+                  "properties": {
+                    "Property 1": "38"
+                  }
+                },
+                "height": 38,
+                "name": "Avatar",
+                "styles": {
+                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
+                  "borderRadius": 38
+                },
+                "type": "INSTANCE",
+                "width": 38
+              },
+              {
+                "children": [
+                  {
+                    "height": 20,
+                    "name": "Benjamin Matthews",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Benjamin Matthews",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Benjamin Matthews"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 131
+                  },
+                  {
+                    "height": 16,
+                    "name": "13 May 2024",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "13 May 2024",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "13 May 2024"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 126
+                  }
+                ],
+                "height": 36,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 0,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002956",
+                "type": "FRAME",
+                "width": 131
+              }
+            ],
+            "height": 38,
+            "layout": {
+              "alignItems": "center",
+              "gap": 16,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002955",
+            "type": "FRAME",
+            "width": 258
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/eye-77b5c483.svg",
+                "height": 16,
+                "name": "eye",
+                "type": "INSTANCE",
+                "width": 16
+              },
+              {
+                "height": 16,
+                "name": "1000",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "1000",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "1000"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 27
+              }
+            ],
+            "height": 16,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 31",
+            "type": "FRAME",
+            "width": 47
+          }
+        ],
+        "height": 38,
+        "layout": {
+          "alignItems": "center",
+          "gap": 0,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Mini Profile",
+        "type": "COMPONENT",
+        "width": 305
+      },
+      "variantName": "Property 1=Mini Profile"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 0,
+                  "left": 0,
+                  "right": 0,
+                  "top": 0
+                },
+                "asset": "../assets/ellipse-8-1b5cf005.png",
+                "height": 38,
+                "name": "Ellipse 8",
+                "styles": {
+                  "backgroundColor": "[Image Asset: Ellipse 8]"
+                },
+                "type": "ELLIPSE",
+                "width": 38
+              }
+            ],
+            "component": {
+              "file": "components/Avatar-1390_6256.json",
+              "name": "Avatar",
+              "properties": {
+                "Property 1": "38"
+              }
+            },
+            "height": 38,
+            "name": "Avatar",
+            "styles": {
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "borderRadius": 38
+            },
+            "type": "INSTANCE",
+            "width": 38
+          },
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Benjamin Matthews",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Benjamin Matthews",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Benjamin Matthews"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 131
+              },
+              {
+                "height": 16,
+                "name": "Neurologist",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Neurologist",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Neurologist"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 126
+              }
+            ],
+            "height": 36,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 0,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002956",
+            "type": "FRAME",
+            "width": 251
+          }
+        ],
+        "height": 54,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 16,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Contact Profile",
+        "type": "COMPONENT",
+        "width": 305
+      },
+      "variantName": "Property 1=Contact Profile"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 0,
+                  "left": 0,
+                  "right": 0,
+                  "top": 0
+                },
+                "asset": "../assets/ellipse-8-1b5cf005.png",
+                "height": 38,
+                "name": "Ellipse 8",
+                "styles": {
+                  "backgroundColor": "[Image Asset: Ellipse 8]"
+                },
+                "type": "ELLIPSE",
+                "width": 38
+              }
+            ],
+            "component": {
+              "file": "components/Avatar-1390_6256.json",
+              "name": "Avatar",
+              "properties": {
+                "Property 1": "38"
+              }
+            },
+            "height": 38,
+            "name": "Avatar",
+            "styles": {
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "borderRadius": 38
+            },
+            "type": "INSTANCE",
+            "width": 38
+          },
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Benjamin Matthews",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Benjamin Matthews",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Benjamin Matthews"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 131
+              },
+              {
+                "height": 16,
+                "name": "Neurologist",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Neurologist",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Neurologist"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 219
+              }
+            ],
+            "height": 36,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 0,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Text 1",
+            "type": "FRAME",
+            "width": 219
+          },
+          {
+            "asset": "../assets/checkbox-45c6e88e.svg",
+            "height": 16,
+            "name": "Checkbox",
+            "type": "INSTANCE",
+            "width": 16
+          }
+        ],
+        "height": 54,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 16,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=w/ icon",
+        "type": "COMPONENT",
+        "width": 305
+      },
+      "variantName": "Property 1=w/ icon"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 0,
+                  "left": 0,
+                  "right": 0,
+                  "top": 0
+                },
+                "asset": "../assets/ellipse-8-1b5cf005.png",
+                "height": 38,
+                "name": "Ellipse 8",
+                "styles": {
+                  "backgroundColor": "[Image Asset: Ellipse 8]"
+                },
+                "type": "ELLIPSE",
+                "width": 38
+              }
+            ],
+            "component": {
+              "file": "components/Avatar-1390_6256.json",
+              "name": "Avatar",
+              "properties": {
+                "Property 1": "38"
+              }
+            },
+            "height": 38,
+            "name": "Avatar",
+            "styles": {
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "borderRadius": 38
+            },
+            "type": "INSTANCE",
+            "width": 38
+          },
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Benjamin Matthews",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Benjamin Matthews",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Benjamin Matthews"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 131
+              }
+            ],
+            "height": 20,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 0,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Text 1",
+            "type": "FRAME",
+            "width": 219
+          },
+          {
+            "asset": "../assets/checkbox-45c6e88e.svg",
+            "height": 16,
+            "name": "Checkbox",
+            "type": "INSTANCE",
+            "width": 16
+          }
+        ],
+        "height": 54,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 16,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Only Name",
+        "type": "COMPONENT",
+        "width": 305
+      },
+      "variantName": "Property 1=Only Name"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "absolutePosition": {
+                          "bottom": 0,
+                          "left": 0,
+                          "right": 0,
+                          "top": 0
+                        },
+                        "asset": "../assets/ellipse-8-1b5cf005.png",
+                        "height": 38,
+                        "name": "Ellipse 8",
+                        "styles": {
+                          "backgroundColor": "[Image Asset: Ellipse 8]"
+                        },
+                        "type": "ELLIPSE",
+                        "width": 38
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Avatar-1390_6256.json",
+                      "name": "Avatar",
+                      "properties": {
+                        "Property 1": "38"
+                      }
+                    },
+                    "height": 38,
+                    "name": "Avatar",
+                    "styles": {
+                      "backgroundColor": "rgba(255, 255, 255, 0.06)",
+                      "borderRadius": 38
+                    },
+                    "type": "INSTANCE",
+                    "width": 38
+                  },
+                  {
+                    "height": 22,
+                    "name": "Dr. Paul Soradja",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Dr. Paul Soradja",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Dr. Paul Soradja"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 235
+                  }
+                ],
+                "height": 38,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002955",
+                "type": "FRAME",
+                "width": 281
+              },
+              {
+                "asset": "../assets/arrow-f4216c2d.svg",
+                "height": 24,
+                "name": "Arrow",
+                "type": "INSTANCE",
+                "width": 24
+              }
+            ],
+            "height": 38,
+            "layout": {
+              "alignItems": "center",
+              "gap": 0,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Avatar + Name",
+            "type": "FRAME",
+            "width": 305
+          },
+          {
+            "height": 80,
+            "name": "Director, Center for Valve and SHD Minneapolis Heart Institute Abbott Northwestern Hospital",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Director, Center for Valve and SHD Minneapolis Heart Institute\n\nAbbott Northwestern Hospital",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Director, Center for Valve and SHD Minneapolis Heart Institute\n\nAbbott Northwestern Hospital"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 305
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/group-1000002784-d7e07fd0.svg",
+                "height": 24,
+                "name": "Group 1000002784",
+                "type": "GROUP",
+                "width": 24
+              },
+              {
+                "asset": "../assets/group-1000002785-c468e9c2.svg",
+                "height": 24,
+                "name": "Group 1000002785",
+                "type": "GROUP",
+                "width": 24
+              },
+              {
+                "asset": "../assets/group-1000002786-40a6e5f2.svg",
+                "height": 24,
+                "name": "Group 1000002786",
+                "type": "GROUP",
+                "width": 24
+              },
+              {
+                "asset": "../assets/group-1000002783-9046dbf6.svg",
+                "height": 24,
+                "name": "Group 1000002783",
+                "type": "GROUP",
+                "width": 24
+              }
+            ],
+            "height": 24,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 16,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002900",
+            "type": "FRAME",
+            "width": 144
+          }
+        ],
+        "height": 174,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "HUG",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Profile",
+        "type": "COMPONENT",
+        "width": 305
+      },
+      "variantName": "Property 1=Profile"
+    }
+  ]
+}

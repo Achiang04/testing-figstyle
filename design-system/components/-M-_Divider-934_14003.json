@@ -1,0 +1,106 @@
+{
+  "description": "",
+  "name": "(M) Divider",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/line-5-2919ba59.svg",
+            "height": 0,
+            "name": "Line 5",
+            "type": "LINE",
+            "width": 393
+          }
+        ],
+        "height": 16,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Normal Spacing",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Normal Spacing"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/line-5-4800c0a4.svg",
+            "height": 0,
+            "name": "Line 5",
+            "type": "LINE",
+            "width": 345
+          }
+        ],
+        "height": 16,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=with padding",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=with padding"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/line-5-2919ba59.svg",
+            "height": 0,
+            "name": "Line 5",
+            "type": "LINE",
+            "width": 393
+          }
+        ],
+        "height": 32,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 0,
+            "right": 0,
+            "top": 16
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=BIG Spacing",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=BIG Spacing"
+    }
+  ]
+}

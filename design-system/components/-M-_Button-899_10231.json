@@ -1,0 +1,911 @@
+{
+  "description": "",
+  "name": "(M) Button",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Login",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Login",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 600,
+                      "letterSpacing": "0%",
+                      "text": "Login"
+                    }
+                  ],
+                  "textAlign": "center"
+                },
+                "width": 36
+              }
+            ],
+            "component": {
+              "file": "components/Button-738_8393.json",
+              "name": "Button",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "center",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 10,
+                "left": 16,
+                "right": 16,
+                "top": 10
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Button",
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 68,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 10,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 12,
+            "left": 24,
+            "right": 24,
+            "top": 12
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "styles": {
+          "overflow": "hidden"
+        },
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Login",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Login",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 600,
+                      "letterSpacing": "0%",
+                      "text": "Login"
+                    }
+                  ],
+                  "textAlign": "center"
+                },
+                "width": 36
+              }
+            ],
+            "component": {
+              "file": "components/Button-738_8393.json",
+              "name": "Button",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "center",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 10,
+                "left": 16,
+                "right": 16,
+                "top": 10
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Button",
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 68,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 10,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=No Top Padding",
+        "styles": {
+          "overflow": "hidden"
+        },
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=No Top Padding"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/search-f2613983.svg",
+                "height": 24,
+                "name": "search",
+                "type": "INSTANCE",
+                "width": 24
+              },
+              {
+                "height": 20,
+                "name": "Aortic Stenosis : Pathophysiology...",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Aortic Stenosis : Pathophysiology...",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Aortic Stenosis : Pathophysiology..."
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 233
+              }
+            ],
+            "component": {
+              "file": "components/Button-738_8393.json",
+              "name": "Button",
+              "properties": {
+                "Property 1": "Search Result"
+              }
+            },
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 10,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "center",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 24,
+                "right": 24,
+                "top": 0
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Button",
+            "styles": {
+              "borderRadius": 10,
+              "overflow": "hidden"
+            },
+            "type": "INSTANCE",
+            "width": 344
+          }
+        ],
+        "height": 56,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 10,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 16
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Search Result",
+        "styles": {
+          "overflow": "hidden"
+        },
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Search Result"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Login",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Login",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 600,
+                      "letterSpacing": "0%",
+                      "text": "Login"
+                    }
+                  ],
+                  "textAlign": "center"
+                },
+                "width": 36
+              }
+            ],
+            "component": {
+              "file": "components/Button-738_8393.json",
+              "name": "Button",
+              "properties": {
+                "Property 1": "Secondary"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "center",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 10,
+                "left": 17,
+                "right": 17,
+                "top": 10
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Button",
+            "styles": {
+              "border": "1px solid rgba(255, 255, 255, 0.2)",
+              "borderRadius": 8
+            },
+            "type": "INSTANCE",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Login",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Login",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 600,
+                      "letterSpacing": "0%",
+                      "text": "Login"
+                    }
+                  ],
+                  "textAlign": "center"
+                },
+                "width": 36
+              }
+            ],
+            "component": {
+              "file": "components/Button-738_8393.json",
+              "name": "Button",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "center",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 10,
+                "left": 16,
+                "right": 16,
+                "top": 10
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Button",
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 128,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=2 Button Vert",
+        "styles": {
+          "overflow": "hidden"
+        },
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=2 Button Vert"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/plus-rec-b30ebbbf.svg",
+                "height": 24,
+                "name": "plus-rec",
+                "type": "INSTANCE",
+                "width": 24
+              },
+              {
+                "height": 20,
+                "name": "Login",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Add Topic",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 600,
+                      "letterSpacing": "0%",
+                      "text": "Add Topic"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 68
+              }
+            ],
+            "component": {
+              "file": "components/Button-738_8393.json",
+              "name": "Button",
+              "properties": {
+                "Property 1": "with icon"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 10,
+              "horizontalSizing": "FILL",
+              "justifyContent": "center",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 13,
+                "left": 20,
+                "right": 20,
+                "top": 13
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Button",
+            "styles": {
+              "backgroundColor": "#1E6BE6",
+              "border": "1px solid #1E6BE6",
+              "borderRadius": 10,
+              "overflow": "hidden"
+            },
+            "type": "INSTANCE",
+            "width": 242
+          },
+          {
+            "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 10,
+                  "left": 14,
+                  "right": 53,
+                  "top": 10
+                },
+                "asset": "../assets/elements-ee7d231c.svg",
+                "height": 24,
+                "name": "elements",
+                "type": "INSTANCE",
+                "width": 24
+              },
+              {
+                "absolutePosition": {
+                  "bottom": 10,
+                  "left": 53,
+                  "right": 14,
+                  "top": 10
+                },
+                "asset": "../assets/list-unordered-5-b2613921.svg",
+                "height": 24,
+                "name": "list-unordered-5",
+                "type": "INSTANCE",
+                "width": 24
+              }
+            ],
+            "component": {
+              "file": "components/View_Toggle-738_8468.json",
+              "name": "View Toggle",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 44,
+            "name": "View Toggle",
+            "type": "INSTANCE",
+            "width": 91
+          }
+        ],
+        "height": 68,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 12,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=w/ toogle",
+        "styles": {
+          "overflow": "hidden"
+        },
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=w/ toogle"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Login",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Login",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 600,
+                      "letterSpacing": "0%",
+                      "text": "Login"
+                    }
+                  ],
+                  "textAlign": "center"
+                },
+                "width": 134.5
+              }
+            ],
+            "component": {
+              "file": "components/Button-738_8393.json",
+              "name": "Button",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "center",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 10,
+                "left": 16,
+                "right": 16,
+                "top": 10
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Button",
+            "type": "INSTANCE",
+            "width": 166.5
+          },
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Login",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Login",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 600,
+                      "letterSpacing": "0%",
+                      "text": "Login"
+                    }
+                  ],
+                  "textAlign": "center"
+                },
+                "width": 36
+              }
+            ],
+            "component": {
+              "file": "components/Button-738_8393.json",
+              "name": "Button",
+              "properties": {
+                "Property 1": "Secondary"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "center",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 10,
+                "left": 17,
+                "right": 17,
+                "top": 10
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Button",
+            "styles": {
+              "border": "1px solid rgba(255, 255, 255, 0.2)",
+              "borderRadius": 8
+            },
+            "type": "INSTANCE",
+            "width": 166.5
+          }
+        ],
+        "height": 84,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 12,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 16
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=2 Button Horz",
+        "styles": {
+          "overflow": "hidden"
+        },
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=2 Button Horz"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/lucide-file-b1af70f8.svg",
+                "height": 24,
+                "name": "lucide/file",
+                "type": "INSTANCE",
+                "width": 24
+              },
+              {
+                "height": 20,
+                "name": "Aortic Stenosis Final Draft.pdf",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Aortic Stenosis Final Draft.pdf",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Aortic Stenosis Final Draft.pdf"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 281
+              },
+              {
+                "asset": "../assets/folder-upload-3676738e.svg",
+                "height": 24,
+                "name": "folder-upload",
+                "type": "INSTANCE",
+                "width": 24
+              }
+            ],
+            "component": {
+              "file": "components/Bottom_Navbar-File_Uploaded-1078_14205.json",
+              "name": "Bottom Navbar/File Uploaded",
+              "properties": {}
+            },
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Bottom Navbar/File Uploaded",
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 48,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 10,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=File Uploaded",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=File Uploaded"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/mic-fe642536.svg",
+            "height": 40,
+            "name": "mic",
+            "type": "INSTANCE",
+            "width": 40
+          },
+          {
+            "height": 17,
+            "name": "Press the mic button to start recording",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Press the mic button to start recording",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.6)",
+                  "fontFamily": "Halcom",
+                  "fontSize": 14,
+                  "fontWeight": 400,
+                  "letterSpacing": "-2%",
+                  "text": "Press the mic button to start recording"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 345
+          }
+        ],
+        "height": 97,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Mic",
+        "styles": {
+          "overflow": "hidden"
+        },
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Mic"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/image-plus-035b9672.svg",
+                "height": 24,
+                "name": "image-plus",
+                "type": "INSTANCE",
+                "width": 24
+              },
+              {
+                "height": 16,
+                "name": "Add Image/Video",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Add Image/Video",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Add Image/Video"
+                    }
+                  ],
+                  "textAlign": "center"
+                },
+                "width": 120.1
+              },
+              {
+                "asset": "../assets/camera-857de270.svg",
+                "height": 24,
+                "name": "camera",
+                "type": "INSTANCE",
+                "width": 24
+              },
+              {
+                "height": 16,
+                "name": "Take Photo",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Take Photo",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Take Photo"
+                    }
+                  ],
+                  "textAlign": "center"
+                },
+                "width": 120.1
+              }
+            ],
+            "component": {
+              "file": "components/Button-738_8393.json",
+              "name": "Button",
+              "properties": {
+                "Property 1": "Big Button"
+              }
+            },
+            "height": 100,
+            "layout": {
+              "alignItems": "center",
+              "gap": 16,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Button",
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 124,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Big Button",
+        "styles": {
+          "overflow": "hidden"
+        },
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Big Button"
+    }
+  ]
+}

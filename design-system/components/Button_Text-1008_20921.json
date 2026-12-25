@@ -1,0 +1,272 @@
+{
+  "description": "",
+  "name": "Button Text",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/lucide-plus-391d289c.svg",
+            "height": 24,
+            "name": "lucide/plus",
+            "type": "FRAME",
+            "width": 24
+          },
+          {
+            "height": 20,
+            "name": "Create New Collection",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Create New Collection",
+              "segments": [
+                {
+                  "color": "#F2C94C",
+                  "fontFamily": "Outfit",
+                  "fontSize": 16,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Create New Collection"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 159
+          }
+        ],
+        "height": 24,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Regular",
+        "type": "COMPONENT",
+        "width": 191
+      },
+      "variantName": "Property 1=Regular"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 20,
+            "name": "Create New Collection",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Create New Collection",
+              "segments": [
+                {
+                  "color": "#F2C94C",
+                  "fontFamily": "Outfit",
+                  "fontSize": 16,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Create New Collection"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 159
+          },
+          {
+            "asset": "../assets/lucide-plus-391d289c.svg",
+            "height": 24,
+            "name": "lucide/plus",
+            "type": "FRAME",
+            "width": 24
+          }
+        ],
+        "height": 24,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Icon on right",
+        "type": "COMPONENT",
+        "width": 191
+      },
+      "variantName": "Property 1=Icon on right"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 44,
+            "name": "Create New Collection",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Create New Collection",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Newsreader",
+                  "fontSize": 22,
+                  "fontWeight": 600,
+                  "letterSpacing": "-1%",
+                  "text": "Create New Collection"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 205
+          },
+          {
+            "asset": "../assets/component-1-e34a6301.svg",
+            "height": 24,
+            "name": "Component 1",
+            "type": "INSTANCE",
+            "width": 24
+          }
+        ],
+        "height": 44,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Big",
+        "type": "COMPONENT",
+        "width": 237
+      },
+      "variantName": "Property 1=Big"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/lucide-plus-391d289c.svg",
+            "height": 24,
+            "name": "lucide/plus",
+            "type": "FRAME",
+            "width": 24
+          },
+          {
+            "height": 20,
+            "name": "Create New Collection",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Create New Collection",
+              "segments": [
+                {
+                  "color": "#F2C94C",
+                  "fontFamily": "Outfit",
+                  "fontSize": 16,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Create New Collection"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 159
+          }
+        ],
+        "height": 24,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=White",
+        "type": "COMPONENT",
+        "width": 191
+      },
+      "variantName": "Property 1=White"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/lucide-plus-391d289c.svg",
+            "height": 24,
+            "name": "lucide/plus",
+            "type": "FRAME",
+            "width": 24
+          },
+          {
+            "height": 18,
+            "name": "Create New Collection",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Create New Collection",
+              "segments": [
+                {
+                  "color": "#F2C94C",
+                  "fontFamily": "Outfit",
+                  "fontSize": 14,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Create New Collection"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 139
+          }
+        ],
+        "height": 24,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Small Text",
+        "type": "COMPONENT",
+        "width": 171
+      },
+      "variantName": "Property 1=Small Text"
+    }
+  ]
+}

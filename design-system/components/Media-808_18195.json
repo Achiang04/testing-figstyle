@@ -1,0 +1,782 @@
+{
+  "description": "",
+  "name": "Media",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "asset": "../assets/property-1-big-full-c3ae471d.jpg",
+        "children": [
+          {
+            "asset": "../assets/play-circle-f947bde3.svg",
+            "height": 40,
+            "name": "play-circle",
+            "type": "INSTANCE",
+            "width": 40
+          }
+        ],
+        "height": 246,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "FIXED",
+          "wrap": false
+        },
+        "name": "Property 1=Big/Full",
+        "styles": {
+          "backgroundColor": "[Image fill]",
+          "borderRadius": 10
+        },
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Big/Full"
+    },
+    {
+      "spec": {
+        "asset": "../assets/property-1-desc-button-1de101c1.png",
+        "children": [
+          {
+            "children": [
+              {
+                "height": 17,
+                "name": "Desc",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Desc",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 600,
+                      "letterSpacing": "0px",
+                      "text": "Desc"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 29
+              }
+            ],
+            "component": {
+              "file": "components/Desc-1040_28610.json",
+              "name": "Desc",
+              "properties": {}
+            },
+            "height": 33,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "HUG",
+              "justifyContent": "center",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 8,
+                "left": 16,
+                "right": 16,
+                "top": 8
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Desc",
+            "styles": {
+              "backgroundColor": "rgba(0, 0, 0, 0.7)",
+              "borderRadius": 4
+            },
+            "type": "INSTANCE",
+            "width": 61
+          },
+          {
+            "absolutePosition": {
+              "bottom": 206,
+              "left": 305,
+              "right": 16,
+              "top": 16
+            },
+            "asset": "../assets/cross-92d66dfc.svg",
+            "height": 24,
+            "name": "cross",
+            "type": "INSTANCE",
+            "width": 24
+          }
+        ],
+        "height": 246,
+        "layout": {
+          "alignItems": "flex-end",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 16,
+            "left": 16,
+            "right": 16,
+            "top": 0
+          },
+          "verticalSizing": "FIXED",
+          "wrap": false
+        },
+        "name": "Property 1=Desc Button",
+        "styles": {
+          "backgroundColor": "[Image fill]",
+          "borderRadius": 10
+        },
+        "type": "COMPONENT",
+        "width": 345
+      },
+      "variantName": "Property 1=Desc Button"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "asset": "../assets/rectangle-4445-17134ff3.png",
+            "height": 146,
+            "name": "Rectangle 4445",
+            "styles": {
+              "backgroundColor": "[Image Asset: Rectangle 4445]"
+            },
+            "type": "RECTANGLE",
+            "width": 220
+          }
+        ],
+        "height": 146,
+        "name": "Property 1=Small",
+        "styles": {
+          "borderRadius": 10
+        },
+        "type": "COMPONENT",
+        "width": 220
+      },
+      "variantName": "Property 1=Small"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/background-02dfa949.png",
+            "children": [
+              {
+                "children": [
+                  {
+                    "height": 16,
+                    "name": "▶ Cath lab · 0:42",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "▶ Cath lab · 0:42",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "▶ Cath lab · 0:42"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 94
+                  }
+                ],
+                "height": 23,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 0,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 4,
+                    "left": 8,
+                    "right": 8,
+                    "top": 3
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Overlay",
+                "styles": {
+                  "backgroundColor": "rgba(0, 0, 0, 0.4)",
+                  "borderRadius": 6
+                },
+                "type": "FRAME",
+                "width": 110
+              }
+            ],
+            "height": 156,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 0,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-end",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 10,
+                "left": 10,
+                "right": 191.11000061035156,
+                "top": 123.01000213623047
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Background",
+            "styles": {
+              "backgroundColor": "[Image fill]",
+              "borderRadius": 12
+            },
+            "type": "FRAME",
+            "width": 313
+          }
+        ],
+        "height": 156,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 10,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Video",
+        "type": "COMPONENT",
+        "width": 313
+      },
+      "variantName": "Property 1=Video"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "asset": "../assets/rectangle-4573-71eef0e3.png",
+                        "height": 135,
+                        "name": "Rectangle 4573",
+                        "styles": {
+                          "backgroundColor": "[Image Asset: Rectangle 4573]"
+                        },
+                        "type": "RECTANGLE",
+                        "width": 211
+                      },
+                      {
+                        "children": [
+                          {
+                            "asset": "../assets/rectangle-4576-59cc3368.png",
+                            "height": 65.1,
+                            "name": "Rectangle 4576",
+                            "styles": {
+                              "backgroundColor": "[Image Asset: Rectangle 4576]"
+                            },
+                            "type": "RECTANGLE",
+                            "width": 73
+                          },
+                          {
+                            "asset": "../assets/rectangle-4577-2911aec3.png",
+                            "height": 65.1,
+                            "name": "Rectangle 4577",
+                            "styles": {
+                              "backgroundColor": "[Image Asset: Rectangle 4577]"
+                            },
+                            "type": "RECTANGLE",
+                            "width": 73
+                          },
+                          {
+                            "absolutePosition": {
+                              "bottom": 61,
+                              "left": 14,
+                              "right": 17,
+                              "top": 58
+                            },
+                            "height": 16,
+                            "name": "+2 More",
+                            "type": "TEXT",
+                            "typography": {
+                              "characters": "+2 More",
+                              "segments": [
+                                {
+                                  "color": "#FFFFFF",
+                                  "fontFamily": "Hanken Grotesk",
+                                  "fontSize": 12,
+                                  "fontWeight": 700,
+                                  "letterSpacing": "0%",
+                                  "text": "+2 More"
+                                }
+                              ],
+                              "textAlign": "center"
+                            },
+                            "width": 45
+                          }
+                        ],
+                        "height": 135,
+                        "layout": {
+                          "alignItems": "center",
+                          "gap": 4.888888835906982,
+                          "horizontalSizing": "FILL",
+                          "justifyContent": "flex-start",
+                          "mode": "ROW",
+                          "padding": {
+                            "bottom": 0,
+                            "left": 0,
+                            "right": 0,
+                            "top": 0
+                          },
+                          "verticalSizing": "FIXED",
+                          "wrap": true
+                        },
+                        "name": "Frame 1000003255",
+                        "type": "FRAME",
+                        "width": 76
+                      }
+                    ],
+                    "height": 135,
+                    "layout": {
+                      "alignItems": "flex-start",
+                      "gap": 8,
+                      "horizontalSizing": "FILL",
+                      "justifyContent": "flex-start",
+                      "mode": "ROW",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "FILL",
+                      "wrap": false
+                    },
+                    "name": "Frame 1000003254",
+                    "type": "FRAME",
+                    "width": 295
+                  }
+                ],
+                "height": 135,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "FIXED",
+                  "wrap": false
+                },
+                "name": "Frame 1000003253",
+                "type": "FRAME",
+                "width": 295
+              }
+            ],
+            "height": 156,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 0,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-end",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 10,
+                "left": 10,
+                "right": 191.11000061035156,
+                "top": 123.01000213623047
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Background",
+            "styles": {
+              "borderRadius": 12,
+              "gradient": "linear-gradient(180deg, #2C3B54 0%, #46586F 55%, #33445E 100%)"
+            },
+            "type": "FRAME",
+            "width": 313
+          }
+        ],
+        "height": 156,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 10,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Multiple",
+        "type": "COMPONENT",
+        "width": 313
+      },
+      "variantName": "Property 1=Multiple"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "height": 178,
+            "name": "Rectangle 6",
+            "styles": {
+              "backgroundColor": "#1E6BE6",
+              "borderRadius": 10
+            },
+            "type": "RECTANGLE",
+            "width": 313
+          },
+          {
+            "absolutePosition": {
+              "bottom": 36,
+              "left": 114,
+              "right": 120,
+              "top": 35
+            },
+            "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 0,
+                  "left": 0,
+                  "right": 0,
+                  "top": 0
+                },
+                "asset": "../assets/group-1000002840-76b5a69a.svg",
+                "height": 107.2,
+                "name": "Group 1000002840",
+                "type": "GROUP",
+                "width": 79
+              },
+              {
+                "absolutePosition": {
+                  "bottom": 40,
+                  "left": 8,
+                  "right": 7,
+                  "top": 40
+                },
+                "children": [
+                  {
+                    "height": 21,
+                    "name": "MôNC",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "MôNC",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Outfit",
+                          "fontSize": 16,
+                          "fontWeight": 500,
+                          "letterSpacing": "0%",
+                          "text": "MôNC"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 46
+                  }
+                ],
+                "component": {
+                  "file": "components/MoNC_Logo-4142_33566.json",
+                  "name": "MoNC Logo",
+                  "properties": {
+                    "Property 1": "small"
+                  }
+                },
+                "height": 27.5,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 0,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "FIXED",
+                  "wrap": false
+                },
+                "name": "MoNC Logo",
+                "type": "INSTANCE",
+                "width": 64
+              }
+            ],
+            "height": 107.2,
+            "name": "Group 1000002841",
+            "type": "GROUP",
+            "width": 79
+          },
+          {
+            "absolutePosition": {
+              "bottom": 133,
+              "left": 272,
+              "right": 0,
+              "top": 24
+            },
+            "children": [
+              {
+                "height": 13,
+                "name": "PDF",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "PDF",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Halcom",
+                      "fontSize": 11,
+                      "fontWeight": 400,
+                      "letterSpacing": "0.9px",
+                      "text": "PDF"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 25
+              }
+            ],
+            "height": 21,
+            "layout": {
+              "alignItems": "center",
+              "gap": 5.642857074737549,
+              "horizontalSizing": "HUG",
+              "justifyContent": "center",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 4,
+                "left": 8,
+                "right": 8,
+                "top": 4
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Desc",
+            "styles": {
+              "backgroundColor": "#FF382B",
+              "borderRadius": "2.8214285373687744px 0px 0px 2.8214285373687744px"
+            },
+            "type": "FRAME",
+            "width": 41
+          }
+        ],
+        "height": 178,
+        "name": "Property 1=Default PDF",
+        "type": "COMPONENT",
+        "width": 313
+      },
+      "variantName": "Property 1=Default PDF"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "asset": "../assets/rectangle-6-815cdcc6.png",
+            "height": 208,
+            "name": "Rectangle 6",
+            "styles": {
+              "backgroundColor": "[Image Asset: Rectangle 6]"
+            },
+            "type": "RECTANGLE",
+            "width": 313
+          }
+        ],
+        "height": 208,
+        "name": "Property 1=Medium no Icon",
+        "type": "COMPONENT",
+        "width": 313
+      },
+      "variantName": "Property 1=Medium no Icon"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "height": 178,
+            "name": "Rectangle 6",
+            "styles": {
+              "backgroundColor": "#D9D9D9",
+              "borderRadius": 10
+            },
+            "type": "RECTANGLE",
+            "width": 313
+          },
+          {
+            "absolutePosition": {
+              "bottom": 91,
+              "left": 137,
+              "right": 136,
+              "top": 47
+            },
+            "asset": "../assets/image-plus-64711738.svg",
+            "height": 40,
+            "name": "image-plus",
+            "type": "INSTANCE",
+            "width": 40
+          },
+          {
+            "absolutePosition": {
+              "bottom": 41,
+              "left": 66,
+              "right": 66,
+              "top": 103
+            },
+            "height": 34,
+            "name": "Select an image from your galery or take a photo",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Select an image from your galery or take a photo",
+              "segments": [
+                {
+                  "color": "#000000",
+                  "fontFamily": "Halcom",
+                  "fontSize": 14,
+                  "fontWeight": 400,
+                  "letterSpacing": "-2%",
+                  "text": "Select an image from your galery or take a photo"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 181
+          }
+        ],
+        "height": 178,
+        "name": "Property 1=Image Placeholder",
+        "type": "COMPONENT",
+        "width": 313
+      },
+      "variantName": "Property 1=Image Placeholder"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/rectangle-19-44f75e90.png",
+            "height": 100,
+            "name": "Rectangle 19",
+            "styles": {
+              "backgroundColor": "[Image Asset: Rectangle 19]"
+            },
+            "type": "RECTANGLE",
+            "width": 150
+          },
+          {
+            "asset": "../assets/rectangle-20-44f75e90.png",
+            "height": 100,
+            "name": "Rectangle 20",
+            "styles": {
+              "backgroundColor": "[Image Asset: Rectangle 20]"
+            },
+            "type": "RECTANGLE",
+            "width": 150
+          }
+        ],
+        "height": 100,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 4,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": true
+        },
+        "name": "Property 1=Dual",
+        "type": "COMPONENT",
+        "width": 305
+      },
+      "variantName": "Property 1=Dual"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "asset": "../assets/rectangle-4540-48f25dfa.png",
+            "height": 108,
+            "name": "Rectangle 4540",
+            "styles": {
+              "backgroundColor": "[Image Asset: Rectangle 4540]"
+            },
+            "type": "RECTANGLE",
+            "width": 108
+          }
+        ],
+        "height": 108,
+        "name": "Property 1=Masonry",
+        "styles": {
+          "borderRadius": 10
+        },
+        "type": "COMPONENT",
+        "width": 108
+      },
+      "variantName": "Property 1=Masonry"
+    }
+  ]
+}

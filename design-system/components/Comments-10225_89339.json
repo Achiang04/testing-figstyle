@@ -1,0 +1,113 @@
+{
+  "description": "",
+  "name": "Comments",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/comment-2-dots-d2c41cbb.svg",
+            "height": 24,
+            "name": "comment-2-dots",
+            "type": "INSTANCE",
+            "width": 24
+          },
+          {
+            "height": 16,
+            "name": "10",
+            "type": "TEXT",
+            "typography": {
+              "characters": "10",
+              "segments": [
+                {
+                  "color": "#FFFFFF",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "10"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 14
+          }
+        ],
+        "height": 24,
+        "layout": {
+          "alignItems": "center",
+          "gap": 4,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "type": "COMPONENT",
+        "width": 42
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/comment-2-dots-890453fe.svg",
+            "height": 16,
+            "name": "comment-2-dots",
+            "type": "INSTANCE",
+            "width": 16
+          },
+          {
+            "height": 16,
+            "name": "10",
+            "type": "TEXT",
+            "typography": {
+              "characters": "10",
+              "segments": [
+                {
+                  "color": "#FFFFFF",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "10"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 14
+          }
+        ],
+        "height": 16,
+        "layout": {
+          "alignItems": "center",
+          "gap": 4,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Small",
+        "type": "COMPONENT",
+        "width": 34
+      },
+      "variantName": "Property 1=Small"
+    }
+  ]
+}

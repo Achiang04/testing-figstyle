@@ -1,0 +1,67 @@
+{
+  "description": "",
+  "name": "Bottom Navbar/File Uploaded",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/lucide-file-b1af70f8.svg",
+            "height": 24,
+            "name": "lucide/file",
+            "type": "INSTANCE",
+            "width": 24
+          },
+          {
+            "height": 20,
+            "name": "Aortic Stenosis Final Draft.pdf",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Aortic Stenosis Final Draft.pdf",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.6)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Aortic Stenosis Final Draft.pdf"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 215
+          },
+          {
+            "asset": "../assets/folder-upload-3676738e.svg",
+            "height": 24,
+            "name": "folder-upload",
+            "type": "INSTANCE",
+            "width": 24
+          }
+        ],
+        "height": 24,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Bottom Navbar/File Uploaded",
+        "type": "COMPONENT",
+        "width": 279
+      },
+      "variantName": "Bottom Navbar/File Uploaded"
+    }
+  ]
+}

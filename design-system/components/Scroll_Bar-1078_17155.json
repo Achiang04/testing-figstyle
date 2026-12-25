@@ -1,0 +1,50 @@
+{
+  "description": "",
+  "name": "Scroll Bar",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "height": 400,
+            "name": "Rectangle 4458",
+            "styles": {
+              "backgroundColor": "#12274D",
+              "borderRadius": 10
+            },
+            "type": "RECTANGLE",
+            "width": 8
+          },
+          {
+            "absolutePosition": {
+              "bottom": 195,
+              "left": 2,
+              "right": 2,
+              "top": 5
+            },
+            "height": 200,
+            "name": "Rectangle 4459",
+            "styles": {
+              "backgroundColor": "#1E6BE6",
+              "borderRadius": 10
+            },
+            "type": "RECTANGLE",
+            "width": 4
+          }
+        ],
+        "height": 400,
+        "name": "Scroll Bar",
+        "type": "COMPONENT",
+        "width": 8
+      },
+      "variantName": "Scroll Bar"
+    }
+  ]
+}

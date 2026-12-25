@@ -1,0 +1,444 @@
+{
+  "description": "",
+  "name": "(M) Pop Up Title",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Topics",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Topics"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 313
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
+                "height": 24,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 345
+              },
+              {
+                "height": 20,
+                "name": "Help others find your post · 3 of 5 selected",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Help others find your post · 3 of 5 selected",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Help others find your post · 3 of 5 selected"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 345
+              }
+            ],
+            "height": 52,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003140",
+            "type": "FRAME",
+            "width": 345
+          }
+        ],
+        "height": 68,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 0,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=w/ text",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=w/ text"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 22,
+                "name": "Forgot Password?",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Forgot Password?",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Newsreader",
+                      "fontSize": 22,
+                      "fontWeight": 600,
+                      "letterSpacing": "-1%",
+                      "text": "Forgot Password?"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 317
+              },
+              {
+                "asset": "../assets/cross-c119107f.svg",
+                "height": 24,
+                "name": "cross",
+                "type": "INSTANCE",
+                "width": 24
+              }
+            ],
+            "height": 40,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 16,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002802",
+            "type": "FRAME",
+            "width": 349
+          },
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Email",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Email",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Email"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 313
+              }
+            ],
+            "component": {
+              "file": "components/input_field-738_8419.json",
+              "name": "input field",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 52,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 16,
+                "left": 16,
+                "right": 16,
+                "top": 16
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "input field",
+            "styles": {
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "border": "1px solid rgba(255, 255, 255, 0.1)",
+              "borderRadius": 10
+            },
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 140,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 0,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 24
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=w/ field Text",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=w/ field Text"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 22,
+                "name": "Forgot Password?",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Forgot Password?",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Newsreader",
+                      "fontSize": 22,
+                      "fontWeight": 600,
+                      "letterSpacing": "-1%",
+                      "text": "Forgot Password?"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 317
+              },
+              {
+                "asset": "../assets/cross-c119107f.svg",
+                "height": 24,
+                "name": "cross",
+                "type": "INSTANCE",
+                "width": 24
+              }
+            ],
+            "height": 40,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 16,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002802",
+            "type": "FRAME",
+            "width": 349
+          }
+        ],
+        "height": 88,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 0,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 24
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Title Only",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Title Only"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "absolutePosition": {
+                      "bottom": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0
+                    },
+                    "asset": "../assets/ellipse-8-fb2db3e1.png",
+                    "height": 32,
+                    "name": "Ellipse 8",
+                    "styles": {
+                      "backgroundColor": "[Image Asset: Ellipse 8]"
+                    },
+                    "type": "ELLIPSE",
+                    "width": 32
+                  }
+                ],
+                "component": {
+                  "file": "components/Avatar-1390_6256.json",
+                  "name": "Avatar",
+                  "properties": {
+                    "Property 1": "38"
+                  }
+                },
+                "height": 32,
+                "name": "Avatar",
+                "styles": {
+                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
+                  "borderRadius": 25.33333396911621
+                },
+                "type": "INSTANCE",
+                "width": 32
+              },
+              {
+                "height": 22,
+                "name": "Benjamin Matthews",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Benjamin Matthews",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Newsreader",
+                      "fontSize": 22,
+                      "fontWeight": 600,
+                      "letterSpacing": "-1%",
+                      "text": "Benjamin Matthews"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 257
+              },
+              {
+                "asset": "../assets/cross-c119107f.svg",
+                "height": 24,
+                "name": "cross",
+                "type": "INSTANCE",
+                "width": 24
+              }
+            ],
+            "height": 41,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 16,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Frame 1000003113",
+            "type": "FRAME",
+            "width": 345
+          }
+        ],
+        "height": 89,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 24
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Variant4",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Variant4"
+    }
+  ]
+}

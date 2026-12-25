@@ -1,0 +1,767 @@
+{
+  "description": "",
+  "name": "(M)Card Details Title",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "height": 7,
+                        "name": "JACC",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "JACC",
+                          "segments": [
+                            {
+                              "color": "#FFFFFF",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 7,
+                              "fontWeight": 700,
+                              "letterSpacing": "0%",
+                              "lineHeight": "7px",
+                              "text": "JACC"
+                            }
+                          ],
+                          "textAlign": "center"
+                        },
+                        "width": 19
+                      }
+                    ],
+                    "height": 26,
+                    "layout": {
+                      "alignItems": "center",
+                      "gap": 0,
+                      "horizontalSizing": "FIXED",
+                      "justifyContent": "center",
+                      "mode": "ROW",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "FIXED",
+                      "wrap": false
+                    },
+                    "name": "Background+Border",
+                    "styles": {
+                      "backgroundColor": "#0B2C5C",
+                      "border": "1px solid rgba(255, 255, 255, 0.22)",
+                      "borderRadius": 6,
+                      "overflow": "hidden"
+                    },
+                    "type": "FRAME",
+                    "width": 26
+                  },
+                  {
+                    "children": [
+                      {
+                        "height": 17,
+                        "name": "J. Am. Coll. Cardiology",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "J. Am. Coll. Cardiology",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.8)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 600,
+                              "letterSpacing": "0px",
+                              "text": "J. Am. Coll. Cardiology"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 135
+                      }
+                    ],
+                    "height": 17,
+                    "layout": {
+                      "alignItems": "flex-start",
+                      "gap": 0,
+                      "horizontalSizing": "FILL",
+                      "justifyContent": "center",
+                      "mode": "COLUMN",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "HUG",
+                      "wrap": false
+                    },
+                    "name": "Frame 1000002974",
+                    "type": "FRAME",
+                    "width": 311
+                  }
+                ],
+                "height": 26,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002973",
+                "type": "FRAME",
+                "width": 345
+              },
+              {
+                "children": [
+                  {
+                    "height": 105,
+                    "name": "Title",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Five-Year Outcomes of\nTAVR vs Surgery in Low-\nRisk Aortic Stenosis",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 30,
+                          "fontWeight": 600,
+                          "letterSpacing": "0%",
+                          "lineHeight": "35px",
+                          "text": "Five-Year Outcomes of\nTAVR vs Surgery in Low-\nRisk Aortic Stenosis"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 345
+                  }
+                ],
+                "component": {
+                  "file": "components/Text-933_22678.json",
+                  "name": "Text",
+                  "properties": {
+                    "Property 1": "Title"
+                  }
+                },
+                "height": 105,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "center",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Text",
+                "type": "INSTANCE",
+                "width": 345
+              }
+            ],
+            "height": 143,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 12,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003216",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "height": 40,
+            "name": "Date",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Paul Sorajja, Mackram Eleid, Amir Lerman, and 11\nothers · 13 Mar 2026",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.6)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Paul Sorajja, Mackram Eleid, Amir Lerman, and 11\nothers · 13 Mar 2026"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 332
+          }
+        ],
+        "height": 221,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 14,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "height": 19,
+                    "name": "DP",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "DP",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 14,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "DP"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 18
+                  }
+                ],
+                "component": {
+                  "file": "components/NEW_AVATAR-16131_24874.json",
+                  "name": "NEW AVATAR",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 38,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 0,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "center",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "FIXED",
+                  "wrap": false
+                },
+                "name": "NEW AVATAR",
+                "styles": {
+                  "borderRadius": 22.5625,
+                  "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)"
+                },
+                "type": "INSTANCE",
+                "width": 38
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "height": 22,
+                        "name": "Dr. Paul Sorajja ",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Dr. Paul Sorajja ",
+                          "segments": [
+                            {
+                              "color": "#FFFFFF",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 17,
+                              "fontWeight": 600,
+                              "letterSpacing": "0%",
+                              "text": "Dr. Paul Sorajja "
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 121
+                      }
+                    ],
+                    "height": 22,
+                    "layout": {
+                      "alignItems": "flex-end",
+                      "gap": 1.4210854715202004e-14,
+                      "horizontalSizing": "FILL",
+                      "justifyContent": "flex-start",
+                      "mode": "ROW",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "HUG",
+                      "wrap": false
+                    },
+                    "name": "Paragraph",
+                    "type": "FRAME",
+                    "width": 212
+                  },
+                  {
+                    "children": [
+                      {
+                        "height": 32,
+                        "name": "Verified MD · Interventional Cardiology, Mayo Clinic · 6h",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Verified MD · Interventional\nCardiology, Mayo Clinic · 6h",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.7)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Verified MD · Interventional\nCardiology, Mayo Clinic · 6h"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 212
+                      }
+                    ],
+                    "height": 32,
+                    "layout": {
+                      "alignItems": "flex-start",
+                      "gap": 0,
+                      "horizontalSizing": "FILL",
+                      "justifyContent": "flex-start",
+                      "mode": "COLUMN",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "HUG",
+                      "wrap": false
+                    },
+                    "name": "Container",
+                    "type": "FRAME",
+                    "width": 212
+                  }
+                ],
+                "height": 56.1,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 2.0950000286102295,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Container",
+                "type": "FRAME",
+                "width": 212
+              },
+              {
+                "children": [
+                  {
+                    "height": 17,
+                    "name": "Top Journals",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Follow",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 13,
+                          "fontWeight": 600,
+                          "letterSpacing": "0px",
+                          "text": "Follow"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 39
+                  }
+                ],
+                "component": {
+                  "file": "components/Filter-1041_44413.json",
+                  "name": "Filter",
+                  "properties": {
+                    "Property 1": "Filter"
+                  }
+                },
+                "height": 33,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "center",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 8,
+                    "left": 16,
+                    "right": 16,
+                    "top": 8
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Filter",
+                "styles": {
+                  "border": "1px solid rgba(255, 255, 255, 0.1)",
+                  "borderRadius": 16
+                },
+                "type": "INSTANCE",
+                "width": 71
+              }
+            ],
+            "height": 56.1,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 12,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Container",
+            "type": "FRAME",
+            "width": 345
+          }
+        ],
+        "height": 80.1,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 14,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=User",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=User"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 140,
+                "name": "Title",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Exercising to keep the brain young: Latest research and expert opinions",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Newsreader",
+                      "fontSize": 30,
+                      "fontWeight": 600,
+                      "letterSpacing": "0%",
+                      "lineHeight": "35px",
+                      "text": "Exercising to keep the brain young: Latest research and expert opinions"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 345
+              }
+            ],
+            "component": {
+              "file": "components/Text-933_22678.json",
+              "name": "Text",
+              "properties": {
+                "Property 1": "Title"
+              }
+            },
+            "height": 140,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "HUG",
+              "justifyContent": "center",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Text",
+            "type": "INSTANCE",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "height": 16,
+                    "name": "National Library of Medicine",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "National Library of Medicine",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "National Library of Medicine"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 152
+                  },
+                  {
+                    "height": 16,
+                    "name": "Status : Recruiting",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Status : Recruiting",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Status : Recruiting"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 96
+                  },
+                  {
+                    "height": 16,
+                    "name": "Last Updated : 2023 - 04 - 16",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Last Updated : 2023 - 04 - 16",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Last Updated : 2023 - 04 - 16"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 155
+                  }
+                ],
+                "height": 56,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 4,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "center",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002974",
+                "type": "FRAME",
+                "width": 226
+              },
+              {
+                "children": [
+                  {
+                    "height": 16,
+                    "name": "Open Source",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Open Source",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "Open Source"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 71
+                  },
+                  {
+                    "asset": "../assets/file-text-dc49d29b.svg",
+                    "height": 16,
+                    "name": "file-text",
+                    "type": "INSTANCE",
+                    "width": 16
+                  }
+                ],
+                "height": 32,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 8,
+                    "left": 8,
+                    "right": 8,
+                    "top": 8
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002972",
+                "styles": {
+                  "backgroundColor": "#12274D",
+                  "borderRadius": 10,
+                  "overflow": "hidden"
+                },
+                "type": "FRAME",
+                "width": 111
+              }
+            ],
+            "height": 56,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002973",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "height": 40,
+            "name": "Date",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Paul Sorajja, Mackram Eleid, Amir Lerman, and 11\nothers · 13 Mar 2026",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Paul Sorajja, Mackram Eleid, Amir Lerman, and 11\nothers · 13 Mar 2026"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 332
+          }
+        ],
+        "height": 276,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Regulatory",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Regulatory"
+    }
+  ]
+}

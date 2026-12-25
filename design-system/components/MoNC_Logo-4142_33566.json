@@ -1,0 +1,217 @@
+{
+  "description": "",
+  "name": "MoNC Logo",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 76,
+            "name": "MôNC",
+            "styles": {
+              "boxShadow": "0px 4px 4px 0px rgba(0, 0, 0, 0.25)"
+            },
+            "type": "TEXT",
+            "typography": {
+              "characters": "MôNC",
+              "segments": [
+                {
+                  "color": "#FFFFFF",
+                  "fontFamily": "Outfit",
+                  "fontSize": 60,
+                  "fontWeight": 500,
+                  "letterSpacing": "0%",
+                  "text": "MôNC"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 169
+          },
+          {
+            "height": 20,
+            "name": "Be the Medical Expert",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Be the Medical Expert",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Outfit",
+                  "fontSize": 16,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Be the Medical Expert"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 155
+          }
+        ],
+        "height": 96,
+        "layout": {
+          "alignItems": "center",
+          "gap": 0,
+          "horizontalSizing": "HUG",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Big",
+        "type": "COMPONENT",
+        "width": 169
+      },
+      "variantName": "Property 1=Big"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 35,
+            "name": "MôNC",
+            "styles": {
+              "boxShadow": "0px 4px 4px 0px rgba(0, 0, 0, 0.25)"
+            },
+            "type": "TEXT",
+            "typography": {
+              "characters": "MôNC",
+              "segments": [
+                {
+                  "color": "#FFFFFF",
+                  "fontFamily": "Outfit",
+                  "fontSize": 28,
+                  "fontWeight": 500,
+                  "letterSpacing": "0%",
+                  "text": "MôNC"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 79
+          },
+          {
+            "height": 16,
+            "name": "Be the Medical Expert",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Be the Medical Expert",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Be the Medical Expert"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 119
+          }
+        ],
+        "height": 51,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 0,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=small",
+        "type": "COMPONENT",
+        "width": 119
+      },
+      "variantName": "Property 1=small"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/monc-white-secondary-35dafbeb.png",
+            "height": 24,
+            "name": "MONC White Secondary",
+            "styles": {
+              "backgroundColor": "[Image Asset: MONC White Secondary]"
+            },
+            "type": "RECTANGLE",
+            "width": 100.8
+          }
+        ],
+        "height": 24,
+        "layout": {
+          "alignItems": "flex-end",
+          "gap": 4.479999542236328,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=New Logo",
+        "type": "COMPONENT",
+        "width": 100.8
+      },
+      "variantName": "Property 1=New Logo"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/monc-white-secondary-35dafbeb.png",
+            "height": 24,
+            "name": "MONC White Secondary",
+            "styles": {
+              "backgroundColor": "[Image Asset: MONC White Secondary]"
+            },
+            "type": "RECTANGLE",
+            "width": 100.8
+          }
+        ],
+        "height": 24,
+        "layout": {
+          "alignItems": "flex-end",
+          "gap": 4.480000019073486,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Variant4",
+        "type": "COMPONENT",
+        "width": 100.8
+      },
+      "variantName": "Property 1=Variant4"
+    }
+  ]
+}

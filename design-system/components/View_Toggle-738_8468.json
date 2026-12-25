@@ -1,0 +1,81 @@
+{
+  "description": "",
+  "name": "View Toggle",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 10,
+              "left": 14,
+              "right": 53,
+              "top": 10
+            },
+            "asset": "../assets/elements-ee7d231c.svg",
+            "height": 24,
+            "name": "elements",
+            "type": "INSTANCE",
+            "width": 24
+          },
+          {
+            "absolutePosition": {
+              "bottom": 10,
+              "left": 53,
+              "right": 14,
+              "top": 10
+            },
+            "asset": "../assets/list-unordered-5-b2613921.svg",
+            "height": 24,
+            "name": "list-unordered-5",
+            "type": "INSTANCE",
+            "width": 24
+          }
+        ],
+        "height": 44,
+        "name": "Property 1=Default",
+        "type": "COMPONENT",
+        "width": 91
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 10,
+              "left": 14,
+              "right": 53,
+              "top": 10
+            },
+            "asset": "../assets/elements-bc679c6c.svg",
+            "height": 24,
+            "name": "elements",
+            "type": "INSTANCE",
+            "width": 24
+          },
+          {
+            "absolutePosition": {
+              "bottom": 10,
+              "left": 52,
+              "right": 15,
+              "top": 10
+            },
+            "asset": "../assets/list-unordered-5-59e221ff.svg",
+            "height": 24,
+            "name": "list-unordered-5",
+            "type": "INSTANCE",
+            "width": 24
+          }
+        ],
+        "height": 44,
+        "name": "Property 1=Variant2",
+        "type": "COMPONENT",
+        "width": 91
+      },
+      "variantName": "Property 1=Variant2"
+    }
+  ]
+}

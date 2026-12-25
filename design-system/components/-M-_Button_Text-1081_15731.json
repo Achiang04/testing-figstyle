@@ -1,0 +1,1050 @@
+{
+  "description": "",
+  "name": "(M) Button Text",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 16,
+                "name": "Image",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Image",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.5)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "letterSpacing": "0%",
+                      "text": "Image"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 33
+              },
+              {
+                "children": [
+                  {
+                    "asset": "../assets/media-63f1587e.png",
+                    "height": 258,
+                    "name": "Media",
+                    "styles": {
+                      "backgroundColor": "[Image Asset: Media]"
+                    },
+                    "type": "INSTANCE",
+                    "width": 345
+                  }
+                ],
+                "height": 258,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 16,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Big Media",
+                "type": "FRAME",
+                "width": 345
+              }
+            ],
+            "height": 282,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003161",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "height": 60,
+            "name": "Porem ipsum dolor sit amet, consectetur adipiscing elit. Porem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Porem ipsum dolor sit amet, consectetur adipiscing elit. Porem ipsum dolor sit amet, consectetur adipiscing elit.",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Porem ipsum dolor sit amet, consectetur adipiscing elit. Porem ipsum dolor sit amet, consectetur adipiscing elit."
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 340
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/comment-2-dots-c309f518.svg",
+                "height": 24,
+                "name": "comment-2-dots",
+                "type": "INSTANCE",
+                "width": 24
+              },
+              {
+                "height": 16,
+                "name": "10",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "10",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "10"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 14
+              }
+            ],
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Comment",
+            "type": "FRAME",
+            "width": 42
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/line-5-4800c0a4.svg",
+                "height": 0,
+                "name": "Line 5",
+                "type": "LINE",
+                "width": 345
+              }
+            ],
+            "component": {
+              "file": "components/-M-_Divider-934_14003.json",
+              "name": "(M) Divider",
+              "properties": {
+                "Property 1": "Normal Spacing"
+              }
+            },
+            "height": 16,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 16,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "(M) Divider",
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 430,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Image",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Image"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 16,
+                "name": "Audio",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Audio",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.5)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "letterSpacing": "0%",
+                      "text": "Audio"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 32
+              },
+              {
+                "children": [
+                  {
+                    "asset": "../assets/play-0ddffcaa.svg",
+                    "height": 24,
+                    "name": "play",
+                    "type": "INSTANCE",
+                    "width": 24
+                  },
+                  {
+                    "height": 16,
+                    "name": "Expert Insight Vol.1",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Expert Insight Vol.1",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "Expert Insight Vol.1"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 273
+                  },
+                  {
+                    "absolutePosition": {
+                      "bottom": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0
+                    },
+                    "asset": "../assets/line-11-ee099dec.svg",
+                    "height": 0,
+                    "name": "Line 11",
+                    "type": "VECTOR",
+                    "width": 273
+                  }
+                ],
+                "component": {
+                  "file": "components/Post-5959_45188.json",
+                  "name": "Post",
+                  "properties": {
+                    "Property 1": "Audio"
+                  }
+                },
+                "height": 56,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 16,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 16,
+                    "left": 16,
+                    "right": 16,
+                    "top": 16
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Post",
+                "styles": {
+                  "backgroundColor": "#12274D",
+                  "borderRadius": 10
+                },
+                "type": "INSTANCE",
+                "width": 345
+              }
+            ],
+            "height": 80,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003160",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/comment-2-dots-1de2eb70.svg",
+                "height": 16,
+                "name": "comment-2-dots",
+                "type": "INSTANCE",
+                "width": 16
+              },
+              {
+                "height": 16,
+                "name": "10",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "10",
+                  "segments": [
+                    {
+                      "color": "#C4AE00",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "10"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 14
+              }
+            ],
+            "height": 16,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Comment",
+            "type": "FRAME",
+            "width": 34
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/line-5-4800c0a4.svg",
+                "height": 0,
+                "name": "Line 5",
+                "type": "LINE",
+                "width": 345
+              }
+            ],
+            "component": {
+              "file": "components/-M-_Divider-934_14003.json",
+              "name": "(M) Divider",
+              "properties": {
+                "Property 1": "Normal Spacing"
+              }
+            },
+            "height": 16,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 16,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "(M) Divider",
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 144,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Audio",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Audio"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/lucide-plus-ba7fb49c.svg",
+                "height": 24,
+                "name": "lucide/plus",
+                "type": "FRAME",
+                "width": 24
+              },
+              {
+                "height": 20,
+                "name": "Create New Collection",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Create New Collection",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Create New Collection"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 152
+              }
+            ],
+            "component": {
+              "file": "components/Button_Text-1008_20921.json",
+              "name": "Button Text",
+              "properties": {
+                "Property 1": "Regular"
+              }
+            },
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Button Text",
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 40,
+        "layout": {
+          "alignItems": "center",
+          "gap": 0,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "height": 16,
+                    "name": "External URL",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "External URL",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "External URL"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 71
+                  },
+                  {
+                    "height": 40,
+                    "name": "Triscupid Regurgitation Therapy Retreat (TR2) : Innovation and Cases",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Triscupid Regurgitation Therapy Retreat (TR2) : Innovation and Cases",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Triscupid Regurgitation Therapy Retreat (TR2) : Innovation and Cases"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 345
+                  }
+                ],
+                "height": 60,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 4,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000003138",
+                "type": "FRAME",
+                "width": 345
+              },
+              {
+                "children": [
+                  {
+                    "asset": "../assets/comment-2-dots-c309f518.svg",
+                    "height": 24,
+                    "name": "comment-2-dots",
+                    "type": "INSTANCE",
+                    "width": 24
+                  },
+                  {
+                    "height": 16,
+                    "name": "10",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "10",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "10"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 14
+                  }
+                ],
+                "height": 24,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Comment",
+                "type": "FRAME",
+                "width": 42
+              }
+            ],
+            "height": 100,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 16,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003139",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/line-5-4800c0a4.svg",
+                "height": 0,
+                "name": "Line 5",
+                "type": "LINE",
+                "width": 345
+              }
+            ],
+            "component": {
+              "file": "components/-M-_Divider-934_14003.json",
+              "name": "(M) Divider",
+              "properties": {
+                "Property 1": "Normal Spacing"
+              }
+            },
+            "height": 16,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 16,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "(M) Divider",
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 132,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Library",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Library"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "asset": "../assets/checkbox-45c6e88e.svg",
+                    "height": 16,
+                    "name": "Checkbox",
+                    "type": "INSTANCE",
+                    "width": 16
+                  },
+                  {
+                    "children": [
+                      {
+                        "height": 16,
+                        "name": "External URL",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "External URL",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 700,
+                              "letterSpacing": "0%",
+                              "text": "External URL"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 71
+                      },
+                      {
+                        "height": 40,
+                        "name": "Triscupid Regurgitation Therapy Retreat (TR2) : Innovation and Cases",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Triscupid Regurgitation Therapy Retreat (TR2) : Innovation and Cases",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.8)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 15,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Triscupid Regurgitation Therapy Retreat (TR2) : Innovation and Cases"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 313
+                      }
+                    ],
+                    "height": 60,
+                    "layout": {
+                      "alignItems": "flex-start",
+                      "gap": 4,
+                      "horizontalSizing": "HUG",
+                      "justifyContent": "flex-start",
+                      "mode": "COLUMN",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "HUG",
+                      "wrap": false
+                    },
+                    "name": "Frame 1000003162",
+                    "type": "FRAME",
+                    "width": 313
+                  }
+                ],
+                "height": 60,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 16,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000003163",
+                "type": "FRAME",
+                "width": 345
+              },
+              {
+                "children": [
+                  {
+                    "asset": "../assets/line-5-89dde0f1.svg",
+                    "height": 0,
+                    "name": "Line 5",
+                    "type": "LINE",
+                    "width": 313
+                  }
+                ],
+                "component": {
+                  "file": "components/-M-_Divider-934_14003.json",
+                  "name": "(M) Divider",
+                  "properties": {
+                    "Property 1": "Normal Spacing"
+                  }
+                },
+                "height": 16,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 16,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "(M) Divider",
+                "type": "INSTANCE",
+                "width": 313
+              }
+            ],
+            "height": 92,
+            "layout": {
+              "alignItems": "flex-end",
+              "gap": 16,
+              "horizontalSizing": "HUG",
+              "justifyContent": "center",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003139",
+            "type": "FRAME",
+            "width": 345
+          }
+        ],
+        "height": 92,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Variant6",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Variant6"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "asset": "../assets/preferences-bdc3b307.svg",
+                    "height": 24,
+                    "name": "Preferences",
+                    "type": "INSTANCE",
+                    "width": 24
+                  },
+                  {
+                    "height": 20,
+                    "name": "Create New Collection",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Speciality",
+                      "segments": [
+                        {
+                          "color": "#F2C94C",
+                          "fontFamily": "Outfit",
+                          "fontSize": 16,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Speciality"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 69
+                  }
+                ],
+                "component": {
+                  "file": "components/Button_Text-1008_20921.json",
+                  "name": "Button Text",
+                  "properties": {
+                    "Property 1": "White"
+                  }
+                },
+                "height": 24,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Button Text",
+                "type": "INSTANCE",
+                "width": 345
+              }
+            ],
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Icon + Text",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/line-5-4800c0a4.svg",
+                "height": 0,
+                "name": "Line 5",
+                "type": "LINE",
+                "width": 345
+              }
+            ],
+            "component": {
+              "file": "components/-M-_Divider-934_14003.json",
+              "name": "(M) Divider",
+              "properties": {
+                "Property 1": "Normal Spacing"
+              }
+            },
+            "height": 16,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 16,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "(M) Divider",
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 56,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=settings",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=settings"
+    }
+  ]
+}

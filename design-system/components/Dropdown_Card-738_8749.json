@@ -1,0 +1,245 @@
+{
+  "description": "",
+  "name": "Dropdown Card",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 2,
+                  "left": 0,
+                  "right": 0,
+                  "top": 2
+                },
+                "height": 20,
+                "name": "Faculty",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Faculty",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 700,
+                      "letterSpacing": "0%",
+                      "text": "Faculty"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 312.6
+              },
+              {
+                "absolutePosition": {
+                  "left": 289,
+                  "right": 0,
+                  "top": 24
+                },
+                "asset": "../assets/chevron-down-c0f076b0.svg",
+                "height": 24,
+                "name": "chevron-down",
+                "type": "INSTANCE",
+                "width": 24
+              }
+            ],
+            "height": 24,
+            "name": "Group 1000002827",
+            "type": "GROUP",
+            "width": 313
+          },
+          {
+            "height": 20,
+            "name": "Moderators",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Moderators",
+              "segments": [
+                {
+                  "color": "#FFFFFF",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Moderators"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 312.6
+          },
+          {
+            "height": 32,
+            "name": "Raj Makkar Patrick Myers",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Raj Makkar\nPatrick Myers",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.6)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Raj Makkar\nPatrick Myers"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 309
+          },
+          {
+            "height": 20,
+            "name": "Disscussants",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Disscussants",
+              "segments": [
+                {
+                  "color": "#FFFFFF",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Disscussants"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 312.6
+          },
+          {
+            "height": 96,
+            "name": "Vinay Badhwar Linda D. Gillam Kendra J. Grubb Howard C. Herrmann Matthew Williams Steven J. Yakubov",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Vinay Badhwar\nLinda D. Gillam\nKendra J. Grubb\nHoward C. Herrmann\nMatthew Williams\nSteven J. Yakubov",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.6)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Vinay Badhwar\nLinda D. Gillam\nKendra J. Grubb\nHoward C. Herrmann\nMatthew Williams\nSteven J. Yakubov"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 309
+          }
+        ],
+        "height": 320,
+        "layout": {
+          "alignItems": "center",
+          "gap": 24,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 16,
+            "right": 16,
+            "top": 16
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "styles": {
+          "backgroundColor": "#12274D",
+          "borderRadius": 11,
+          "overflow": "hidden"
+        },
+        "type": "COMPONENT",
+        "width": 345
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Faculty",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Faculty",
+                  "segments": [
+                    {
+                      "color": "#1E6BE6",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 700,
+                      "letterSpacing": "0%",
+                      "text": "Faculty"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 289
+              },
+              {
+                "asset": "../assets/chevron-down-e73eb271.svg",
+                "height": 24,
+                "name": "chevron-down",
+                "type": "INSTANCE",
+                "width": 24
+              }
+            ],
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 0,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-end",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002827",
+            "type": "FRAME",
+            "width": 313
+          }
+        ],
+        "height": 56,
+        "layout": {
+          "alignItems": "center",
+          "gap": 24,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 16,
+            "right": 16,
+            "top": 16
+          },
+          "verticalSizing": "FIXED",
+          "wrap": false
+        },
+        "name": "Property 1=Variant2",
+        "styles": {
+          "backgroundColor": "#12274D",
+          "borderRadius": 11,
+          "overflow": "hidden"
+        },
+        "type": "COMPONENT",
+        "width": 345
+      },
+      "variantName": "Property 1=Variant2"
+    }
+  ]
+}
