@@ -1,15 +1,19 @@
-# Screen: Home - New Full Screen (393x1668)
+# Screen: Home - New Full Screen — For You · PEER · Dr. Paul Sorajja (393x1668)
 
-Build this screen using the project's existing framework and conventions.
+One of 8 look-alike states of one screen. See ../../index.md.
+
+Build this screen using the project's existing framework and conventions. Start from ../../BUILD.md.
 - Use the values in this spec exactly. Don't guess spacing, fonts or colors.
-- Reuse the project's existing components and tokens first (tokens: ../../tokens/). For each component
-  listed below, read its file and build it only if it doesn't exist.
+- A layer with a `component` is built from that component's file. Only what differs here (texts, icons,
+  nested components, overridden styles or size) is listed under it.
 - Use the icon and image files at the given `asset` paths. No placeholders.
 - Compare your result with [Home_-_New_Full_Screen-16006_122080.png](Home_-_New_Full_Screen-16006_122080.png). If they disagree, this spec wins for
   values; report the difference.
 
 ## Components
 - [iPhone Status bar](../../components/iPhone_Status_bar-738_8410.json)
+- [(M) Top Nav](../../components/-M-_Top_Nav-738_8463.json)
+- [Header](../../components/Header-1037_15338.json)
 - [(M) Home Tab Bar](../../components/-M-_Home_Tab_Bar-794_10656.json)
 - [list article](../../components/list_article-5235_52027.json)
 - [Card](../../components/Card-738_8592.json)
@@ -22,8 +26,8 @@ Build this screen using the project's existing framework and conventions.
 - [MoNC Air](../../components/MoNC_Air-1038_24776.json)
 - [Users](../../components/Users-1038_26385.json)
 
-## Modals opened from here
-None found.
+## Interactions
+None in the prototype. Ask what each control does; don't guess.
 
 ## Layout
 ```json
@@ -53,17 +57,6 @@ None found.
         "file": "components/iPhone_Status_bar-738_8410.json",
         "properties": {}
       },
-      "layout": {
-        "direction": "row",
-        "gap": "232px",
-        "padding": "16px 24px 24px 24px",
-        "justifyContent": "space-between",
-        "alignItems": "center",
-        "sizing": "H:FIXED V:HUG"
-      },
-      "styles": {
-        "overflow": "hidden"
-      },
       "children": [
         {
           "layer": "time",
@@ -87,7 +80,7 @@ None found.
           "layer": "reception",
           "type": "BOOLEAN_OPERATION",
           "size": "17.2x10.4",
-          "asset": "../../assets/reception-56b5376b.svg"
+          "asset": "../../assets/reception-6d957110.svg"
         },
         {
           "layer": "wifi",
@@ -107,7 +100,51 @@ None found.
       "layer": "(M) Top Nav",
       "type": "INSTANCE",
       "size": "393x46",
-      "asset": "../../assets/m-top-nav-7181de1b.png"
+      "component": {
+        "name": "(M) Top Nav",
+        "file": "components/-M-_Top_Nav-738_8463.json",
+        "properties": {}
+      },
+      "children": [
+        {
+          "layer": "Header",
+          "type": "INSTANCE",
+          "size": "345x22",
+          "component": {
+            "name": "Header",
+            "file": "components/Header-1037_15338.json",
+            "properties": {
+              "Property 1": "Default"
+            }
+          },
+          "children": [
+            {
+              "layer": "MONC",
+              "type": "FRAME",
+              "size": "92.4x22",
+              "asset": "../../assets/monc-44b80e60.png"
+            },
+            {
+              "layer": "SVG",
+              "type": "FRAME",
+              "size": "21x21",
+              "asset": "../../assets/svg-043c546b.svg"
+            },
+            {
+              "layer": "SVG",
+              "type": "FRAME",
+              "size": "21x21",
+              "asset": "../../assets/svg-1b3fecd8.svg"
+            },
+            {
+              "layer": "SVG",
+              "type": "FRAME",
+              "size": "21x21",
+              "asset": "../../assets/svg-6af24b6f.svg"
+            }
+          ]
+        }
+      ]
     },
     {
       "layer": "(M) Home Tab Bar",
@@ -116,15 +153,11 @@ None found.
       "component": {
         "name": "(M) Home Tab Bar",
         "file": "components/-M-_Home_Tab_Bar-794_10656.json",
-        "properties": {}
-      },
-      "layout": {
-        "direction": "row",
-        "gap": "16px",
-        "padding": "0px 24px 24px 24px",
-        "justifyContent": "flex-end",
-        "alignItems": "flex-start",
-        "sizing": "H:FIXED V:HUG"
+        "properties": {},
+        "hidden": [
+          "plus-rec",
+          "lucide/settings-2"
+        ]
       },
       "children": [
         {
@@ -200,14 +233,6 @@ None found.
           "Property 1": "Default"
         }
       },
-      "layout": {
-        "direction": "column",
-        "gap": "0px",
-        "padding": "0px 24px 16px 24px",
-        "justifyContent": "flex-start",
-        "alignItems": "flex-start",
-        "sizing": "H:FIXED V:HUG"
-      },
       "children": [
         {
           "layer": "Card",
@@ -219,14 +244,6 @@ None found.
             "properties": {
               "Property 1": "Regulatory"
             }
-          },
-          "layout": {
-            "direction": "column",
-            "gap": "8px",
-            "padding": "16px 16px 16px 16px",
-            "justifyContent": "flex-start",
-            "alignItems": "flex-start",
-            "sizing": "H:FILL V:HUG"
           },
           "styles": {
             "backgroundColor": "#12274D",
@@ -284,22 +301,37 @@ None found.
               }
             },
             {
-              "layer": "FDA",
-              "type": "TEXT",
+              "layer": "Frame 1000002979",
+              "type": "FRAME",
               "size": "184x17",
-              "typography": {
-                "text": "U.S. Food and Drug Administr...",
-                "textAlign": "left",
-                "segments": [
-                  {
-                    "font": "Hanken Grotesk 700 13px",
-                    "lineHeight": "normal",
-                    "letterSpacing": "0%",
-                    "color": "rgba(255, 255, 255, 0.6)",
-                    "text": "U.S. Food and Drug Administr..."
+              "layout": {
+                "direction": "column",
+                "gap": "0px",
+                "padding": "0px 0px 0px 0px",
+                "justifyContent": "flex-start",
+                "alignItems": "flex-start",
+                "sizing": "H:FILL V:HUG"
+              },
+              "children": [
+                {
+                  "layer": "FDA",
+                  "type": "TEXT",
+                  "size": "184x17",
+                  "typography": {
+                    "text": "U.S. Food and Drug Administr...",
+                    "textAlign": "left",
+                    "segments": [
+                      {
+                        "font": "Hanken Grotesk 700 13px",
+                        "lineHeight": "normal",
+                        "letterSpacing": "0%",
+                        "color": "rgba(255, 255, 255, 0.6)",
+                        "text": "U.S. Food and Drug Administr..."
+                      }
+                    ]
                   }
-                ]
-              }
+                }
+              ]
             },
             {
               "layer": "Apr 7 2026",
@@ -490,14 +522,6 @@ None found.
           "Property 1": "Default"
         }
       },
-      "layout": {
-        "direction": "column",
-        "gap": "0px",
-        "padding": "0px 24px 16px 24px",
-        "justifyContent": "flex-start",
-        "alignItems": "flex-start",
-        "sizing": "H:FIXED V:HUG"
-      },
       "children": [
         {
           "layer": "Card",
@@ -509,20 +533,6 @@ None found.
             "properties": {
               "Property 1": "MONC Air"
             }
-          },
-          "layout": {
-            "direction": "column",
-            "gap": "8px",
-            "padding": "16px 16px 16px 16px",
-            "justifyContent": "flex-start",
-            "alignItems": "flex-start",
-            "sizing": "H:FILL V:HUG"
-          },
-          "styles": {
-            "backgroundColor": "#12274D",
-            "border": "1px solid rgba(255, 255, 255, 0.1)",
-            "borderRadius": 10,
-            "overflow": "hidden"
           },
           "children": [
             {
@@ -661,14 +671,6 @@ None found.
                 "properties": {
                   "Property 1": "Video"
                 }
-              },
-              "layout": {
-                "direction": "column",
-                "gap": "10px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "flex-start",
-                "sizing": "H:FILL V:HUG"
               },
               "children": [
                 {
@@ -865,14 +867,6 @@ None found.
           "Property 1": "Default"
         }
       },
-      "layout": {
-        "direction": "column",
-        "gap": "0px",
-        "padding": "0px 24px 16px 24px",
-        "justifyContent": "flex-start",
-        "alignItems": "flex-start",
-        "sizing": "H:FIXED V:HUG"
-      },
       "children": [
         {
           "layer": "Card",
@@ -884,20 +878,6 @@ None found.
             "properties": {
               "Property 1": "MONC Air"
             }
-          },
-          "layout": {
-            "direction": "column",
-            "gap": "8px",
-            "padding": "16px 16px 16px 16px",
-            "justifyContent": "flex-start",
-            "alignItems": "flex-start",
-            "sizing": "H:FILL V:HUG"
-          },
-          "styles": {
-            "backgroundColor": "#12274D",
-            "border": "1px solid rgba(255, 255, 255, 0.1)",
-            "borderRadius": 10,
-            "overflow": "hidden"
           },
           "children": [
             {
@@ -1037,14 +1017,6 @@ None found.
                   "Property 1": "Multiple"
                 }
               },
-              "layout": {
-                "direction": "column",
-                "gap": "10px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "flex-start",
-                "sizing": "H:FILL V:HUG"
-              },
               "children": [
                 {
                   "layer": "Rectangle 4573",
@@ -1056,7 +1028,7 @@ None found.
                   "layer": "Rectangle 4576",
                   "type": "RECTANGLE",
                   "size": "73x65.1",
-                  "asset": "../../assets/rectangle-4576-3e3c4ccd.png"
+                  "asset": "../../assets/rectangle-4576-d14fd5a5.png"
                 },
                 {
                   "layer": "Rectangle 4577",
@@ -1225,14 +1197,6 @@ None found.
           "Property 1": "Default"
         }
       },
-      "layout": {
-        "direction": "column",
-        "gap": "0px",
-        "padding": "0px 24px 16px 24px",
-        "justifyContent": "flex-start",
-        "alignItems": "flex-start",
-        "sizing": "H:FIXED V:HUG"
-      },
       "children": [
         {
           "layer": "Card",
@@ -1244,20 +1208,6 @@ None found.
             "properties": {
               "Property 1": "MONC Air"
             }
-          },
-          "layout": {
-            "direction": "column",
-            "gap": "8px",
-            "padding": "16px 16px 16px 16px",
-            "justifyContent": "flex-start",
-            "alignItems": "flex-start",
-            "sizing": "H:FILL V:HUG"
-          },
-          "styles": {
-            "backgroundColor": "#12274D",
-            "border": "1px solid rgba(255, 255, 255, 0.1)",
-            "borderRadius": 10,
-            "overflow": "hidden"
           },
           "children": [
             {
@@ -1396,14 +1346,6 @@ None found.
                 "properties": {
                   "Property 1": "Multiple"
                 }
-              },
-              "layout": {
-                "direction": "column",
-                "gap": "10px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "flex-start",
-                "sizing": "H:FILL V:HUG"
               },
               "children": [
                 {
@@ -1597,9 +1539,6 @@ None found.
         "alignItems": "center",
         "sizing": "H:FIXED V:HUG"
       },
-      "styles": {
-        "backgroundColor": "#08142C"
-      },
       "children": [
         {
           "layer": "Bottom Navbar",
@@ -1612,14 +1551,6 @@ None found.
               "Property 1": "5 Tabs"
             }
           },
-          "layout": {
-            "direction": "row",
-            "gap": "37px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "space-between",
-            "alignItems": "center",
-            "sizing": "H:FIXED V:HUG"
-          },
           "children": [
             {
               "layer": "Home",
@@ -1631,14 +1562,6 @@ None found.
                 "properties": {
                   "Property 1": "Selected"
                 }
-              },
-              "layout": {
-                "direction": "column",
-                "gap": "4px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:HUG"
               },
               "children": [
                 {
@@ -1678,14 +1601,6 @@ None found.
                   "Property 1": "Default"
                 }
               },
-              "layout": {
-                "direction": "column",
-                "gap": "4px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:HUG"
-              },
               "children": [
                 {
                   "layer": "SVG",
@@ -1723,14 +1638,6 @@ None found.
                 "properties": {
                   "Property 1": "Default"
                 }
-              },
-              "layout": {
-                "direction": "column",
-                "gap": "4px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:HUG"
               },
               "children": [
                 {
@@ -1770,14 +1677,6 @@ None found.
                   "Property 1": "Default"
                 }
               },
-              "layout": {
-                "direction": "column",
-                "gap": "4px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:HUG"
-              },
               "children": [
                 {
                   "layer": "SVG",
@@ -1815,14 +1714,6 @@ None found.
                 "properties": {
                   "Property 1": "Default"
                 }
-              },
-              "layout": {
-                "direction": "column",
-                "gap": "4px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:HUG"
               },
               "children": [
                 {

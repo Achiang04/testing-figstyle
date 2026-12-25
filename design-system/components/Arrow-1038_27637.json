@@ -1,0 +1,156 @@
+{
+  "description": "",
+  "name": "Arrow",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 8,
+              "left": 11,
+              "right": 13,
+              "top": 8
+            },
+            "asset": "../assets/vector-6e3e0392.svg",
+            "height": 16,
+            "name": "Vector",
+            "type": "VECTOR",
+            "width": 8
+          }
+        ],
+        "height": 32,
+        "name": "Property 1=Filled Left",
+        "styles": {
+          "backgroundColor": "#12274D",
+          "borderRadius": 8
+        },
+        "type": "COMPONENT",
+        "width": 32
+      },
+      "variantName": "Property 1=Filled Left"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 6,
+              "left": 8,
+              "right": 10,
+              "top": 6
+            },
+            "asset": "../assets/vector-afc0ae3f.svg",
+            "height": 12,
+            "name": "Vector",
+            "type": "VECTOR",
+            "width": 6
+          }
+        ],
+        "height": 24,
+        "name": "Property 1=Left",
+        "type": "COMPONENT",
+        "width": 24
+      },
+      "variantName": "Property 1=Left"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "left": 6,
+              "right": 12,
+              "top": 15
+            },
+            "asset": "../assets/vector-782b4be3.svg",
+            "height": 12,
+            "name": "Vector",
+            "type": "VECTOR",
+            "width": 6
+          }
+        ],
+        "height": 24,
+        "name": "Property 1=Down",
+        "type": "COMPONENT",
+        "width": 24
+      },
+      "variantName": "Property 1=Down"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "left": 15,
+              "right": 3,
+              "top": 18
+            },
+            "asset": "../assets/vector-2ed00991.svg",
+            "height": 12,
+            "name": "Vector",
+            "type": "VECTOR",
+            "width": 6
+          }
+        ],
+        "height": 24,
+        "name": "Property 1=Right",
+        "type": "COMPONENT",
+        "width": 24
+      },
+      "variantName": "Property 1=Right"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "left": 20,
+              "right": 4,
+              "top": 24
+            },
+            "asset": "../assets/vector-a537449a.svg",
+            "height": 16,
+            "name": "Vector",
+            "type": "VECTOR",
+            "width": 8
+          }
+        ],
+        "height": 32,
+        "name": "Property 1=Filled Right",
+        "styles": {
+          "backgroundColor": "#12274D",
+          "borderRadius": 8
+        },
+        "type": "COMPONENT",
+        "width": 32
+      },
+      "variantName": "Property 1=Filled Right"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 3,
+              "left": 18,
+              "right": 0,
+              "top": 9
+            },
+            "asset": "../assets/vector-21c3f7fd.svg",
+            "height": 12,
+            "name": "Vector",
+            "type": "VECTOR",
+            "width": 6
+          }
+        ],
+        "height": 24,
+        "name": "Property 1=top",
+        "type": "COMPONENT",
+        "width": 24
+      },
+      "variantName": "Property 1=top"
+    }
+  ]
+}

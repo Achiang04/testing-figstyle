@@ -9,6 +9,24 @@
           {
             "children": [
               {
+                "absolutePosition": {
+                  "bottom": 0,
+                  "left": 0,
+                  "right": 0,
+                  "top": 0
+                },
+                "children": [],
+                "height": 44,
+                "name": "Rectangle 1",
+                "styles": {
+                  "backgroundColor": "#1E6BE6",
+                  "border": "1px solid #1E6BE6",
+                  "borderRadius": 8
+                },
+                "type": "RECTANGLE",
+                "width": 345
+              },
+              {
                 "height": 20,
                 "name": "Login",
                 "type": "TEXT",
@@ -37,21 +55,6 @@
               }
             },
             "height": 44,
-            "layout": {
-              "alignItems": "center",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "center",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 10,
-                "left": 16,
-                "right": 16,
-                "top": 10
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "Button",
             "type": "INSTANCE",
             "width": 345
@@ -88,6 +91,24 @@
           {
             "children": [
               {
+                "absolutePosition": {
+                  "bottom": 0,
+                  "left": 0,
+                  "right": 0,
+                  "top": 0
+                },
+                "children": [],
+                "height": 44,
+                "name": "Rectangle 1",
+                "styles": {
+                  "backgroundColor": "#1E6BE6",
+                  "border": "1px solid #1E6BE6",
+                  "borderRadius": 8
+                },
+                "type": "RECTANGLE",
+                "width": 345
+              },
+              {
                 "height": 20,
                 "name": "Login",
                 "type": "TEXT",
@@ -116,21 +137,6 @@
               }
             },
             "height": 44,
-            "layout": {
-              "alignItems": "center",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "center",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 10,
-                "left": 16,
-                "right": 16,
-                "top": 10
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "Button",
             "type": "INSTANCE",
             "width": 345
@@ -202,26 +208,7 @@
               }
             },
             "height": 24,
-            "layout": {
-              "alignItems": "center",
-              "gap": 10,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "center",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 0,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "Button",
-            "styles": {
-              "borderRadius": 10,
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 344
           }
@@ -285,21 +272,6 @@
               }
             },
             "height": 44,
-            "layout": {
-              "alignItems": "center",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "center",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 10,
-                "left": 17,
-                "right": 17,
-                "top": 10
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "Button",
             "styles": {
               "border": "1px solid rgba(255, 255, 255, 0.2)",
@@ -310,6 +282,24 @@
           },
           {
             "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 0,
+                  "left": 0,
+                  "right": 0,
+                  "top": 0
+                },
+                "children": [],
+                "height": 44,
+                "name": "Rectangle 1",
+                "styles": {
+                  "backgroundColor": "#1E6BE6",
+                  "border": "1px solid #1E6BE6",
+                  "borderRadius": 8
+                },
+                "type": "RECTANGLE",
+                "width": 345
+              },
               {
                 "height": 20,
                 "name": "Login",
@@ -339,21 +329,6 @@
               }
             },
             "height": 44,
-            "layout": {
-              "alignItems": "center",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "center",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 10,
-                "left": 16,
-                "right": 16,
-                "top": 10
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "Button",
             "type": "INSTANCE",
             "width": 345
@@ -441,12 +416,6 @@
               "wrap": false
             },
             "name": "Button",
-            "styles": {
-              "backgroundColor": "#1E6BE6",
-              "border": "1px solid #1E6BE6",
-              "borderRadius": 10,
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 242
           },
@@ -551,21 +520,6 @@
               }
             },
             "height": 44,
-            "layout": {
-              "alignItems": "center",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "center",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 10,
-                "left": 16,
-                "right": 16,
-                "top": 10
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "Button",
             "type": "INSTANCE",
             "width": 166.5
@@ -601,21 +555,6 @@
               }
             },
             "height": 44,
-            "layout": {
-              "alignItems": "center",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "center",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 10,
-                "left": 17,
-                "right": 17,
-                "top": 10
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "Button",
             "styles": {
               "border": "1px solid rgba(255, 255, 255, 0.2)",
@@ -696,21 +635,6 @@
               "properties": {}
             },
             "height": 24,
-            "layout": {
-              "alignItems": "center",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Bottom Navbar/File Uploaded",
             "type": "INSTANCE",
             "width": 345
@@ -862,21 +786,6 @@
               }
             },
             "height": 100,
-            "layout": {
-              "alignItems": "center",
-              "gap": 16,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Button",
             "type": "INSTANCE",
             "width": 345

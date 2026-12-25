@@ -1,0 +1,79 @@
+{
+  "description": "",
+  "name": "(M) Top Nav",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/monc-44b80e60.png",
+                "height": 22,
+                "name": "MONC",
+                "styles": {
+                  "backgroundColor": "[Image Asset: MONC]"
+                },
+                "type": "FRAME",
+                "width": 92.4
+              },
+              {
+                "asset": "../assets/svg-02aa3db0.svg",
+                "height": 21,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 21
+              },
+              {
+                "asset": "../assets/svg-1b3fecd8.svg",
+                "height": 21,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 21
+              },
+              {
+                "asset": "../assets/svg-6af24b6f.svg",
+                "height": 21,
+                "name": "SVG",
+                "type": "FRAME",
+                "width": 21
+              }
+            ],
+            "component": {
+              "file": "components/Header-1037_15338.json",
+              "name": "Header",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 22,
+            "name": "Header",
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 46,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 10,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "(M) Top Nav",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "(M) Top Nav"
+    }
+  ]
+}

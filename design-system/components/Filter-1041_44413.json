@@ -272,11 +272,27 @@
       "spec": {
         "children": [
           {
-            "asset": "../assets/svg-247ecc62.png",
+            "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 3,
+                  "left": 3,
+                  "right": 3,
+                  "top": 3
+                },
+                "height": 7.6,
+                "name": "Vector",
+                "styles": {
+                  "border": "1.0833333730697632px solid rgba(255, 255, 255, 0.8)"
+                },
+                "type": "VECTOR",
+                "width": 7.6
+              }
+            ],
             "height": 13,
             "name": "SVG",
             "styles": {
-              "backgroundColor": "[Image Asset: SVG]"
+              "overflow": "hidden"
             },
             "type": "FRAME",
             "width": 13
@@ -332,11 +348,42 @@
       "spec": {
         "children": [
           {
-            "asset": "../assets/svg-247ecc62.png",
+            "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 3,
+                  "left": 3,
+                  "right": 3,
+                  "top": 3
+                },
+                "height": 10,
+                "name": "Vector",
+                "styles": {
+                  "border": "1.0625px solid rgba(255, 255, 255, 0.8)"
+                },
+                "type": "VECTOR",
+                "width": 10
+              },
+              {
+                "absolutePosition": {
+                  "bottom": 3,
+                  "left": 6,
+                  "right": 6,
+                  "top": 3
+                },
+                "height": 10,
+                "name": "Vector",
+                "styles": {
+                  "border": "1.0625px solid rgba(255, 255, 255, 0.8)"
+                },
+                "type": "VECTOR",
+                "width": 2.3
+              }
+            ],
             "height": 15,
             "name": "SVG",
             "styles": {
-              "backgroundColor": "[Image Asset: SVG]"
+              "overflow": "hidden"
             },
             "type": "FRAME",
             "width": 15

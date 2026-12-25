@@ -1,0 +1,177 @@
+{
+  "description": "",
+  "name": "chevron-down",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 9,
+              "left": 6,
+              "right": 6,
+              "top": 9
+            },
+            "asset": "../assets/vector-4065b3b5.svg",
+            "height": 6,
+            "name": "Vector",
+            "type": "VECTOR",
+            "width": 12
+          }
+        ],
+        "height": 24,
+        "name": "Style=Line",
+        "type": "COMPONENT",
+        "width": 24
+      },
+      "variantName": "Style=Line"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 9,
+              "left": 6,
+              "right": 6,
+              "top": 9
+            },
+            "asset": "../assets/vector-7316f7c2.svg",
+            "height": 6,
+            "name": "Vector",
+            "type": "VECTOR",
+            "width": 12
+          }
+        ],
+        "height": 24,
+        "name": "Style=Gestalt",
+        "type": "COMPONENT",
+        "width": 24
+      },
+      "variantName": "Style=Gestalt"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 12,
+              "left": 15,
+              "right": 6,
+              "top": 9
+            },
+            "asset": "../assets/accent-86cd698e.svg",
+            "height": 3,
+            "name": "Accent",
+            "type": "VECTOR",
+            "width": 3
+          },
+          {
+            "absolutePosition": {
+              "bottom": 9,
+              "left": 6,
+              "right": 9,
+              "top": 9
+            },
+            "asset": "../assets/vector-773ca112.svg",
+            "height": 6,
+            "name": "Vector",
+            "type": "VECTOR",
+            "width": 9
+          }
+        ],
+        "height": 24,
+        "name": "Style=Duocolor",
+        "type": "COMPONENT",
+        "width": 24
+      },
+      "variantName": "Style=Duocolor"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 8,
+              "left": 5,
+              "right": 5,
+              "top": 9
+            },
+            "asset": "../assets/fill-d12f2f1e.svg",
+            "height": 7,
+            "name": "Fill",
+            "type": "VECTOR",
+            "width": 14
+          },
+          {
+            "absolutePosition": {
+              "bottom": 8,
+              "left": 5,
+              "right": 5,
+              "top": 9
+            },
+            "asset": "../assets/vector-60298d52.svg",
+            "height": 7,
+            "name": "Vector",
+            "type": "VECTOR",
+            "width": 14
+          }
+        ],
+        "height": 24,
+        "name": "Style=Duotone",
+        "type": "COMPONENT",
+        "width": 24
+      },
+      "variantName": "Style=Duotone"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 8,
+              "left": 5,
+              "right": 5,
+              "top": 9
+            },
+            "asset": "../assets/part-e708d633.svg",
+            "height": 7,
+            "name": "Part",
+            "type": "VECTOR",
+            "width": 14
+          }
+        ],
+        "height": 24,
+        "name": "Style=Mono",
+        "type": "COMPONENT",
+        "width": 24
+      },
+      "variantName": "Style=Mono"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 8,
+              "left": 5,
+              "right": 5,
+              "top": 9
+            },
+            "asset": "../assets/vector-14a88772.svg",
+            "height": 7,
+            "name": "Vector",
+            "type": "VECTOR",
+            "width": 14
+          }
+        ],
+        "height": 24,
+        "name": "Style=Filled",
+        "type": "COMPONENT",
+        "width": 24
+      },
+      "variantName": "Style=Filled"
+    }
+  ]
+}

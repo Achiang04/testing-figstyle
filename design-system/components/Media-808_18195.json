@@ -74,21 +74,6 @@
               "properties": {}
             },
             "height": 33,
-            "layout": {
-              "alignItems": "center",
-              "gap": 8,
-              "horizontalSizing": "HUG",
-              "justifyContent": "center",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 8,
-                "left": 16,
-                "right": 16,
-                "top": 8
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Desc",
             "styles": {
               "backgroundColor": "rgba(0, 0, 0, 0.7)",
@@ -290,7 +275,7 @@
                       {
                         "children": [
                           {
-                            "asset": "../assets/rectangle-4576-59cc3368.png",
+                            "asset": "../assets/rectangle-4576-f569b0cb.png",
                             "height": 65.1,
                             "name": "Rectangle 4576",
                             "styles": {
@@ -517,6 +502,9 @@
                 ],
                 "component": {
                   "file": "components/MoNC_Logo-4142_33566.json",
+                  "hidden": [
+                    "Be the Medical Expert"
+                  ],
                   "name": "MoNC Logo",
                   "properties": {
                     "Property 1": "small"

@@ -11,236 +11,243 @@
               {
                 "children": [
                   {
-                    "absolutePosition": {
-                      "bottom": 0,
-                      "left": 0,
-                      "right": 0,
-                      "top": 0
+                    "children": [
+                      {
+                        "absolutePosition": {
+                          "bottom": 0,
+                          "left": 0,
+                          "right": 0,
+                          "top": 0
+                        },
+                        "asset": "../assets/ellipse-8-1b5cf005.png",
+                        "height": 38,
+                        "name": "Ellipse 8",
+                        "styles": {
+                          "backgroundColor": "[Image Asset: Ellipse 8]"
+                        },
+                        "type": "ELLIPSE",
+                        "width": 38
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Avatar-1390_6256.json",
+                      "name": "Avatar",
+                      "properties": {
+                        "Property 1": "38"
+                      }
                     },
-                    "asset": "../assets/ellipse-8-1b5cf005.png",
                     "height": 38,
-                    "name": "Ellipse 8",
-                    "styles": {
-                      "backgroundColor": "[Image Asset: Ellipse 8]"
-                    },
-                    "type": "ELLIPSE",
+                    "name": "Avatar",
+                    "type": "INSTANCE",
                     "width": 38
+                  },
+                  {
+                    "height": 16,
+                    "name": "Benjamin Matthews",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Benjamin Matthews",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "Benjamin Matthews"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 107
+                  },
+                  {
+                    "height": 16,
+                    "name": "2m",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "2m",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "2m"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 17
+                  },
+                  {
+                    "height": 32,
+                    "name": "This article was very insightful and I suggest you guys read it too!",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "This article was very insightful and I suggest you guys read it too!",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "This article was very insightful and I suggest you guys read it too!"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 299
+                  },
+                  {
+                    "children": [
+                      {
+                        "asset": "../assets/thumbs-up-0551961c.svg",
+                        "height": 16,
+                        "name": "thumbs-up",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "24",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "24",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "24"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 14
+                      },
+                      {
+                        "asset": "../assets/comment-2-dots-8ec48988.svg",
+                        "height": 16,
+                        "name": "comment-2-dots",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "10",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "10",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "10"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 14
+                      },
+                      {
+                        "asset": "../assets/send-2-8c3cab98.svg",
+                        "height": 16,
+                        "name": "send-2",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "2",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "2",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "2"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 7
+                      },
+                      {
+                        "height": 17,
+                        "name": "↑ 14",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "↑ 14",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "↑ 14"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 25
+                      },
+                      {
+                        "height": 17,
+                        "name": "Reply",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Reply",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Reply"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 33
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Stats_Icon_Stack-808_18242.json",
+                      "hidden": [
+                        "Retweet"
+                      ],
+                      "name": "Stats Icon Stack",
+                      "properties": {
+                        "Property 1": "Small"
+                      }
+                    },
+                    "height": 17,
+                    "name": "Stats Icon Stack",
+                    "type": "INSTANCE",
+                    "width": 299
                   }
                 ],
-                "component": {
-                  "file": "components/Avatar-1390_6256.json",
-                  "name": "Avatar",
-                  "properties": {
-                    "Property 1": "38"
-                  }
-                },
-                "height": 38,
-                "name": "Avatar",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "borderRadius": 38
-                },
-                "type": "INSTANCE",
-                "width": 38
-              },
-              {
-                "height": 16,
-                "name": "Benjamin Matthews",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Benjamin Matthews",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 700,
-                      "letterSpacing": "0%",
-                      "text": "Benjamin Matthews"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 107
-              },
-              {
-                "height": 16,
-                "name": "2m",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "2m",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "2m"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 17
-              },
-              {
-                "height": 32,
-                "name": "This article was very insightful and I suggest you guys read it too!",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "This article was very insightful and I suggest you guys read it too!",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "This article was very insightful and I suggest you guys read it too!"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 299
-              },
-              {
-                "children": [
-                  {
-                    "asset": "../assets/thumbs-up-0551961c.svg",
-                    "height": 16,
-                    "name": "thumbs-up",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "24",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "24",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "24"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 14
-                  },
-                  {
-                    "asset": "../assets/comment-2-dots-8ec48988.svg",
-                    "height": 16,
-                    "name": "comment-2-dots",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "10",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "10",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "10"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 14
-                  },
-                  {
-                    "asset": "../assets/send-2-8c3cab98.svg",
-                    "height": 16,
-                    "name": "send-2",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "2",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "2",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "2"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 7
-                  },
-                  {
-                    "height": 17,
-                    "name": "↑ 14",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "↑ 14",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "↑ 14"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 25
-                  },
-                  {
-                    "height": 17,
-                    "name": "Reply",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "Reply",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "Reply"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 33
-                  }
-                ],
-                "component": {
-                  "file": "components/Stats_Icon_Stack-808_18242.json",
-                  "name": "Stats Icon Stack",
-                  "properties": {
-                    "Property 1": "Small"
-                  }
-                },
-                "height": 17,
+                "height": 95,
                 "layout": {
                   "alignItems": "flex-start",
-                  "gap": 16,
+                  "gap": 0,
                   "horizontalSizing": "FILL",
                   "justifyContent": "flex-start",
-                  "mode": "ROW",
+                  "mode": "COLUMN",
                   "padding": {
                     "bottom": 0,
                     "left": 0,
@@ -250,34 +257,22 @@
                   "verticalSizing": "HUG",
                   "wrap": false
                 },
-                "name": "Stats Icon Stack",
-                "type": "INSTANCE",
-                "width": 299
+                "name": "Frame 11",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/Comments-10205_60694.json",
+              "hidden": [
+                "Retweet"
+              ],
               "name": "Comments",
               "properties": {
                 "Property 1": "Colored"
               }
             },
             "height": 95,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Comments",
             "type": "INSTANCE",
             "width": 345
@@ -313,174 +308,166 @@
               {
                 "children": [
                   {
-                    "height": 19,
-                    "name": "DP",
+                    "children": [
+                      {
+                        "height": 19,
+                        "name": "DP",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "DP",
+                          "segments": [
+                            {
+                              "color": "#FFFFFF",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 14,
+                              "fontWeight": 700,
+                              "letterSpacing": "0%",
+                              "text": "DP"
+                            }
+                          ],
+                          "textAlign": "center"
+                        },
+                        "width": 18
+                      }
+                    ],
+                    "component": {
+                      "file": "components/NEW_AVATAR-16131_24874.json",
+                      "name": "NEW AVATAR",
+                      "properties": {
+                        "Property 1": "Default"
+                      }
+                    },
+                    "height": 38,
+                    "name": "NEW AVATAR",
+                    "type": "INSTANCE",
+                    "width": 38
+                  },
+                  {
+                    "height": 16,
+                    "name": "Dr. Douglas Packer",
                     "type": "TEXT",
                     "typography": {
-                      "characters": "DP",
+                      "characters": "Dr. Douglas Packer",
                       "segments": [
                         {
-                          "color": "#FFFFFF",
+                          "color": "rgba(255, 255, 255, 0.8)",
                           "fontFamily": "Hanken Grotesk",
-                          "fontSize": 14,
+                          "fontSize": 12,
                           "fontWeight": 700,
                           "letterSpacing": "0%",
-                          "text": "DP"
-                        }
-                      ],
-                      "textAlign": "center"
-                    },
-                    "width": 18
-                  }
-                ],
-                "component": {
-                  "file": "components/NEW_AVATAR-16131_24874.json",
-                  "name": "NEW AVATAR",
-                  "properties": {
-                    "Property 1": "Default"
-                  }
-                },
-                "height": 38,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 0,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
-                "name": "NEW AVATAR",
-                "styles": {
-                  "borderRadius": 22.5625,
-                  "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)"
-                },
-                "type": "INSTANCE",
-                "width": 38
-              },
-              {
-                "height": 16,
-                "name": "Dr. Douglas Packer",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Dr. Douglas Packer",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.8)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 700,
-                      "letterSpacing": "0%",
-                      "text": "Dr. Douglas Packer"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 103
-              },
-              {
-                "height": 16,
-                "name": "Electrophysiology · Mayo Clinic",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Electrophysiology · Mayo Clinic",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "Electrophysiology · Mayo Clinic"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 299
-              },
-              {
-                "height": 60,
-                "name": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients.",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.8)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 15,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients."
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 299
-              },
-              {
-                "children": [
-                  {
-                    "height": 17,
-                    "name": "↑ 14",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "↑ 14",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "↑ 14"
+                          "text": "Dr. Douglas Packer"
                         }
                       ],
                       "textAlign": "left"
                     },
-                    "width": 25
+                    "width": 103
                   },
                   {
-                    "height": 17,
-                    "name": "Reply",
+                    "height": 16,
+                    "name": "Electrophysiology · Mayo Clinic",
                     "type": "TEXT",
                     "typography": {
-                      "characters": "Reply",
+                      "characters": "Electrophysiology · Mayo Clinic",
                       "segments": [
                         {
                           "color": "rgba(255, 255, 255, 0.6)",
                           "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
+                          "fontSize": 12,
                           "fontWeight": 400,
                           "letterSpacing": "0%",
-                          "text": "Reply"
+                          "text": "Electrophysiology · Mayo Clinic"
                         }
                       ],
                       "textAlign": "left"
                     },
-                    "width": 33
+                    "width": 299
+                  },
+                  {
+                    "height": 60,
+                    "name": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients.",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients."
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 299
+                  },
+                  {
+                    "children": [
+                      {
+                        "height": 17,
+                        "name": "↑ 14",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "↑ 14",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "↑ 14"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 25
+                      },
+                      {
+                        "height": 17,
+                        "name": "Reply",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Reply",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Reply"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 33
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Stats_Icon_Stack-808_18242.json",
+                      "hidden": [
+                        "Retweet"
+                      ],
+                      "name": "Stats Icon Stack",
+                      "properties": {
+                        "Property 1": "Small"
+                      }
+                    },
+                    "height": 17,
+                    "name": "Stats Icon Stack",
+                    "type": "INSTANCE",
+                    "width": 299
                   }
                 ],
-                "component": {
-                  "file": "components/Stats_Icon_Stack-808_18242.json",
-                  "name": "Stats Icon Stack",
-                  "properties": {
-                    "Property 1": "Small"
-                  }
-                },
-                "height": 17,
+                "height": 127,
                 "layout": {
                   "alignItems": "flex-start",
-                  "gap": 16,
+                  "gap": 0,
                   "horizontalSizing": "FILL",
                   "justifyContent": "flex-start",
-                  "mode": "ROW",
+                  "mode": "COLUMN",
                   "padding": {
                     "bottom": 0,
                     "left": 0,
@@ -490,34 +477,22 @@
                   "verticalSizing": "HUG",
                   "wrap": false
                 },
-                "name": "Stats Icon Stack",
-                "type": "INSTANCE",
-                "width": 299
+                "name": "Frame 11",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/Comments-10205_60694.json",
+              "hidden": [
+                "Retweet"
+              ],
               "name": "Comments",
               "properties": {
                 "Property 1": "White"
               }
             },
             "height": 127,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Comments",
             "type": "INSTANCE",
             "width": 345
@@ -553,174 +528,166 @@
               {
                 "children": [
                   {
-                    "height": 19,
-                    "name": "DP",
+                    "children": [
+                      {
+                        "height": 19,
+                        "name": "DP",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "DP",
+                          "segments": [
+                            {
+                              "color": "#FFFFFF",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 14,
+                              "fontWeight": 700,
+                              "letterSpacing": "0%",
+                              "text": "DP"
+                            }
+                          ],
+                          "textAlign": "center"
+                        },
+                        "width": 18
+                      }
+                    ],
+                    "component": {
+                      "file": "components/NEW_AVATAR-16131_24874.json",
+                      "name": "NEW AVATAR",
+                      "properties": {
+                        "Property 1": "Default"
+                      }
+                    },
+                    "height": 38,
+                    "name": "NEW AVATAR",
+                    "type": "INSTANCE",
+                    "width": 38
+                  },
+                  {
+                    "height": 16,
+                    "name": "Dr. Douglas Packer",
                     "type": "TEXT",
                     "typography": {
-                      "characters": "DP",
+                      "characters": "Dr. Douglas Packer",
                       "segments": [
                         {
-                          "color": "#FFFFFF",
+                          "color": "rgba(255, 255, 255, 0.8)",
                           "fontFamily": "Hanken Grotesk",
-                          "fontSize": 14,
+                          "fontSize": 12,
                           "fontWeight": 700,
                           "letterSpacing": "0%",
-                          "text": "DP"
-                        }
-                      ],
-                      "textAlign": "center"
-                    },
-                    "width": 18
-                  }
-                ],
-                "component": {
-                  "file": "components/NEW_AVATAR-16131_24874.json",
-                  "name": "NEW AVATAR",
-                  "properties": {
-                    "Property 1": "Default"
-                  }
-                },
-                "height": 38,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 0,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
-                "name": "NEW AVATAR",
-                "styles": {
-                  "borderRadius": 22.5625,
-                  "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)"
-                },
-                "type": "INSTANCE",
-                "width": 38
-              },
-              {
-                "height": 16,
-                "name": "Dr. Douglas Packer",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Dr. Douglas Packer",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.8)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 700,
-                      "letterSpacing": "0%",
-                      "text": "Dr. Douglas Packer"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 103
-              },
-              {
-                "height": 16,
-                "name": "Electrophysiology · Mayo Clinic",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Electrophysiology · Mayo Clinic",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "Electrophysiology · Mayo Clinic"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 299
-              },
-              {
-                "height": 60,
-                "name": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients.",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.8)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 15,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients."
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 299
-              },
-              {
-                "children": [
-                  {
-                    "height": 17,
-                    "name": "↑ 14",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "↑ 14",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "↑ 14"
+                          "text": "Dr. Douglas Packer"
                         }
                       ],
                       "textAlign": "left"
                     },
-                    "width": 25
+                    "width": 103
                   },
                   {
-                    "height": 17,
-                    "name": "Reply",
+                    "height": 16,
+                    "name": "Electrophysiology · Mayo Clinic",
                     "type": "TEXT",
                     "typography": {
-                      "characters": "Reply",
+                      "characters": "Electrophysiology · Mayo Clinic",
                       "segments": [
                         {
                           "color": "rgba(255, 255, 255, 0.6)",
                           "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
+                          "fontSize": 12,
                           "fontWeight": 400,
                           "letterSpacing": "0%",
-                          "text": "Reply"
+                          "text": "Electrophysiology · Mayo Clinic"
                         }
                       ],
                       "textAlign": "left"
                     },
-                    "width": 33
+                    "width": 299
+                  },
+                  {
+                    "height": 60,
+                    "name": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients.",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "The pacemaker signal is what I keep coming\nback to when counseling younger low-risk\npatients."
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 299
+                  },
+                  {
+                    "children": [
+                      {
+                        "height": 17,
+                        "name": "↑ 14",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "↑ 14",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "↑ 14"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 25
+                      },
+                      {
+                        "height": 17,
+                        "name": "Reply",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Reply",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Reply"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 33
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Stats_Icon_Stack-808_18242.json",
+                      "hidden": [
+                        "Retweet"
+                      ],
+                      "name": "Stats Icon Stack",
+                      "properties": {
+                        "Property 1": "Small"
+                      }
+                    },
+                    "height": 17,
+                    "name": "Stats Icon Stack",
+                    "type": "INSTANCE",
+                    "width": 299
                   }
                 ],
-                "component": {
-                  "file": "components/Stats_Icon_Stack-808_18242.json",
-                  "name": "Stats Icon Stack",
-                  "properties": {
-                    "Property 1": "Small"
-                  }
-                },
-                "height": 17,
+                "height": 127,
                 "layout": {
                   "alignItems": "flex-start",
-                  "gap": 16,
+                  "gap": 0,
                   "horizontalSizing": "FILL",
                   "justifyContent": "flex-start",
-                  "mode": "ROW",
+                  "mode": "COLUMN",
                   "padding": {
                     "bottom": 0,
                     "left": 0,
@@ -730,13 +697,16 @@
                   "verticalSizing": "HUG",
                   "wrap": false
                 },
-                "name": "Stats Icon Stack",
-                "type": "INSTANCE",
-                "width": 299
+                "name": "Frame 11",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/Comments-10205_60694.json",
+              "hidden": [
+                "Retweet"
+              ],
               "name": "Comments",
               "properties": {
                 "Property 1": "White"
@@ -767,120 +737,129 @@
               {
                 "children": [
                   {
-                    "height": 19,
-                    "name": "DP",
+                    "children": [
+                      {
+                        "height": 19,
+                        "name": "DP",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "DP",
+                          "segments": [
+                            {
+                              "color": "#FFFFFF",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 14,
+                              "fontWeight": 700,
+                              "letterSpacing": "0%",
+                              "text": "DP"
+                            }
+                          ],
+                          "textAlign": "center"
+                        },
+                        "width": 18
+                      }
+                    ],
+                    "component": {
+                      "file": "components/NEW_AVATAR-16131_24874.json",
+                      "name": "NEW AVATAR",
+                      "properties": {
+                        "Property 1": "Default"
+                      }
+                    },
+                    "height": 38,
+                    "name": "NEW AVATAR",
+                    "type": "INSTANCE",
+                    "width": 38
+                  },
+                  {
+                    "height": 16,
+                    "name": "Dr. Douglas Packer",
                     "type": "TEXT",
                     "typography": {
-                      "characters": "DP",
+                      "characters": "Dr. Douglas Packer",
                       "segments": [
                         {
-                          "color": "#FFFFFF",
+                          "color": "rgba(255, 255, 255, 0.8)",
                           "fontFamily": "Hanken Grotesk",
-                          "fontSize": 14,
+                          "fontSize": 12,
                           "fontWeight": 700,
                           "letterSpacing": "0%",
-                          "text": "DP"
+                          "text": "Dr. Douglas Packer"
                         }
                       ],
-                      "textAlign": "center"
+                      "textAlign": "left"
                     },
-                    "width": 18
+                    "width": 103
+                  },
+                  {
+                    "height": 16,
+                    "name": "Electrophysiology · Mayo Clinic",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Electrophysiology · Mayo Clinic",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Electrophysiology · Mayo Clinic"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 267
+                  },
+                  {
+                    "height": 60,
+                    "name": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients."
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 267
                   }
                 ],
-                "component": {
-                  "file": "components/NEW_AVATAR-16131_24874.json",
-                  "name": "NEW AVATAR",
-                  "properties": {
-                    "Property 1": "Default"
-                  }
-                },
-                "height": 38,
+                "height": 102,
                 "layout": {
-                  "alignItems": "center",
+                  "alignItems": "flex-start",
                   "gap": 0,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
                   "padding": {
                     "bottom": 0,
                     "left": 0,
                     "right": 0,
                     "top": 0
                   },
-                  "verticalSizing": "FIXED",
+                  "verticalSizing": "HUG",
                   "wrap": false
                 },
-                "name": "NEW AVATAR",
-                "styles": {
-                  "borderRadius": 22.5625,
-                  "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)"
-                },
-                "type": "INSTANCE",
-                "width": 38
-              },
-              {
-                "height": 16,
-                "name": "Dr. Douglas Packer",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Dr. Douglas Packer",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.8)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 700,
-                      "letterSpacing": "0%",
-                      "text": "Dr. Douglas Packer"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 103
-              },
-              {
-                "height": 16,
-                "name": "Electrophysiology · Mayo Clinic",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Electrophysiology · Mayo Clinic",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "Electrophysiology · Mayo Clinic"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 267
-              },
-              {
-                "height": 60,
-                "name": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.8)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 15,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients."
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 267
+                "name": "Frame 11",
+                "type": "FRAME",
+                "width": 313
               }
             ],
             "component": {
               "file": "components/Comments-10205_60694.json",
+              "hidden": [
+                "Stats Icon Stack",
+                "Container",
+                "Retweet"
+              ],
               "name": "Comments",
               "properties": {
                 "Property 1": "White"
@@ -911,120 +890,129 @@
               {
                 "children": [
                   {
-                    "height": 19,
-                    "name": "DP",
+                    "children": [
+                      {
+                        "height": 19,
+                        "name": "DP",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "DP",
+                          "segments": [
+                            {
+                              "color": "#FFFFFF",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 14,
+                              "fontWeight": 700,
+                              "letterSpacing": "0%",
+                              "text": "DP"
+                            }
+                          ],
+                          "textAlign": "center"
+                        },
+                        "width": 18
+                      }
+                    ],
+                    "component": {
+                      "file": "components/NEW_AVATAR-16131_24874.json",
+                      "name": "NEW AVATAR",
+                      "properties": {
+                        "Property 1": "Default"
+                      }
+                    },
+                    "height": 38,
+                    "name": "NEW AVATAR",
+                    "type": "INSTANCE",
+                    "width": 38
+                  },
+                  {
+                    "height": 16,
+                    "name": "Dr. Douglas Packer",
                     "type": "TEXT",
                     "typography": {
-                      "characters": "DP",
+                      "characters": "Dr. Douglas Packer",
                       "segments": [
                         {
-                          "color": "#FFFFFF",
+                          "color": "rgba(255, 255, 255, 0.8)",
                           "fontFamily": "Hanken Grotesk",
-                          "fontSize": 14,
+                          "fontSize": 12,
                           "fontWeight": 700,
                           "letterSpacing": "0%",
-                          "text": "DP"
+                          "text": "Dr. Douglas Packer"
                         }
                       ],
-                      "textAlign": "center"
+                      "textAlign": "left"
                     },
-                    "width": 18
+                    "width": 103
+                  },
+                  {
+                    "height": 16,
+                    "name": "Electrophysiology · Mayo Clinic",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Electrophysiology · Mayo Clinic",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Electrophysiology · Mayo Clinic"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 267
+                  },
+                  {
+                    "height": 60,
+                    "name": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients."
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 267
                   }
                 ],
-                "component": {
-                  "file": "components/NEW_AVATAR-16131_24874.json",
-                  "name": "NEW AVATAR",
-                  "properties": {
-                    "Property 1": "Default"
-                  }
-                },
-                "height": 38,
+                "height": 102,
                 "layout": {
-                  "alignItems": "center",
+                  "alignItems": "flex-start",
                   "gap": 0,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
                   "padding": {
                     "bottom": 0,
                     "left": 0,
                     "right": 0,
                     "top": 0
                   },
-                  "verticalSizing": "FIXED",
+                  "verticalSizing": "HUG",
                   "wrap": false
                 },
-                "name": "NEW AVATAR",
-                "styles": {
-                  "borderRadius": 22.5625,
-                  "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)"
-                },
-                "type": "INSTANCE",
-                "width": 38
-              },
-              {
-                "height": 16,
-                "name": "Dr. Douglas Packer",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Dr. Douglas Packer",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.8)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 700,
-                      "letterSpacing": "0%",
-                      "text": "Dr. Douglas Packer"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 103
-              },
-              {
-                "height": 16,
-                "name": "Electrophysiology · Mayo Clinic",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Electrophysiology · Mayo Clinic",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "Electrophysiology · Mayo Clinic"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 267
-              },
-              {
-                "height": 60,
-                "name": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients.",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.8)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 15,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "The pacemaker signal is what I keep coming back to when counseling younger low-risk patients."
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 267
+                "name": "Frame 11",
+                "type": "FRAME",
+                "width": 313
               }
             ],
             "component": {
               "file": "components/Comments-10205_60694.json",
+              "hidden": [
+                "Stats Icon Stack",
+                "Container",
+                "Retweet"
+              ],
               "name": "Comments",
               "properties": {
                 "Property 1": "White"
@@ -1107,236 +1095,243 @@
               {
                 "children": [
                   {
-                    "absolutePosition": {
-                      "bottom": 0,
-                      "left": 0,
-                      "right": 0,
-                      "top": 0
+                    "children": [
+                      {
+                        "absolutePosition": {
+                          "bottom": 0,
+                          "left": 0,
+                          "right": 0,
+                          "top": 0
+                        },
+                        "asset": "../assets/ellipse-8-1b5cf005.png",
+                        "height": 38,
+                        "name": "Ellipse 8",
+                        "styles": {
+                          "backgroundColor": "[Image Asset: Ellipse 8]"
+                        },
+                        "type": "ELLIPSE",
+                        "width": 38
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Avatar-1390_6256.json",
+                      "name": "Avatar",
+                      "properties": {
+                        "Property 1": "38"
+                      }
                     },
-                    "asset": "../assets/ellipse-8-1b5cf005.png",
                     "height": 38,
-                    "name": "Ellipse 8",
-                    "styles": {
-                      "backgroundColor": "[Image Asset: Ellipse 8]"
-                    },
-                    "type": "ELLIPSE",
+                    "name": "Avatar",
+                    "type": "INSTANCE",
                     "width": 38
+                  },
+                  {
+                    "height": 16,
+                    "name": "Benjamin Matthews",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Benjamin Matthews",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "Benjamin Matthews"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 107
+                  },
+                  {
+                    "height": 16,
+                    "name": "2m",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "2m",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "2m"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 17
+                  },
+                  {
+                    "height": 32,
+                    "name": "This article was very insightful and I suggest you guys read it too!",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "This article was very insightful and I suggest you guys read it too!",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "This article was very insightful and I suggest you guys read it too!"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 299
+                  },
+                  {
+                    "children": [
+                      {
+                        "asset": "../assets/thumbs-up-0551961c.svg",
+                        "height": 16,
+                        "name": "thumbs-up",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "24",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "24",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "24"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 14
+                      },
+                      {
+                        "asset": "../assets/comment-2-dots-8ec48988.svg",
+                        "height": 16,
+                        "name": "comment-2-dots",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "10",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "10",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "10"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 14
+                      },
+                      {
+                        "asset": "../assets/send-2-8c3cab98.svg",
+                        "height": 16,
+                        "name": "send-2",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "2",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "2",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "2"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 7
+                      },
+                      {
+                        "height": 17,
+                        "name": "↑ 14",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "↑ 14",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "↑ 14"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 25
+                      },
+                      {
+                        "height": 17,
+                        "name": "Reply",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Reply",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Reply"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 33
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Stats_Icon_Stack-808_18242.json",
+                      "hidden": [
+                        "Retweet"
+                      ],
+                      "name": "Stats Icon Stack",
+                      "properties": {
+                        "Property 1": "Small"
+                      }
+                    },
+                    "height": 17,
+                    "name": "Stats Icon Stack",
+                    "type": "INSTANCE",
+                    "width": 299
                   }
                 ],
-                "component": {
-                  "file": "components/Avatar-1390_6256.json",
-                  "name": "Avatar",
-                  "properties": {
-                    "Property 1": "38"
-                  }
-                },
-                "height": 38,
-                "name": "Avatar",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "borderRadius": 38
-                },
-                "type": "INSTANCE",
-                "width": 38
-              },
-              {
-                "height": 16,
-                "name": "Benjamin Matthews",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Benjamin Matthews",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 700,
-                      "letterSpacing": "0%",
-                      "text": "Benjamin Matthews"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 107
-              },
-              {
-                "height": 16,
-                "name": "2m",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "2m",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "2m"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 17
-              },
-              {
-                "height": 32,
-                "name": "This article was very insightful and I suggest you guys read it too!",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "This article was very insightful and I suggest you guys read it too!",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "This article was very insightful and I suggest you guys read it too!"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 299
-              },
-              {
-                "children": [
-                  {
-                    "asset": "../assets/thumbs-up-0551961c.svg",
-                    "height": 16,
-                    "name": "thumbs-up",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "24",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "24",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "24"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 14
-                  },
-                  {
-                    "asset": "../assets/comment-2-dots-8ec48988.svg",
-                    "height": 16,
-                    "name": "comment-2-dots",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "10",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "10",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "10"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 14
-                  },
-                  {
-                    "asset": "../assets/send-2-8c3cab98.svg",
-                    "height": 16,
-                    "name": "send-2",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "2",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "2",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "2"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 7
-                  },
-                  {
-                    "height": 17,
-                    "name": "↑ 14",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "↑ 14",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "↑ 14"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 25
-                  },
-                  {
-                    "height": 17,
-                    "name": "Reply",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "Reply",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "Reply"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 33
-                  }
-                ],
-                "component": {
-                  "file": "components/Stats_Icon_Stack-808_18242.json",
-                  "name": "Stats Icon Stack",
-                  "properties": {
-                    "Property 1": "Small"
-                  }
-                },
-                "height": 17,
+                "height": 95,
                 "layout": {
                   "alignItems": "flex-start",
-                  "gap": 16,
+                  "gap": 0,
                   "horizontalSizing": "FILL",
                   "justifyContent": "flex-start",
-                  "mode": "ROW",
+                  "mode": "COLUMN",
                   "padding": {
                     "bottom": 0,
                     "left": 0,
@@ -1346,34 +1341,22 @@
                   "verticalSizing": "HUG",
                   "wrap": false
                 },
-                "name": "Stats Icon Stack",
-                "type": "INSTANCE",
-                "width": 299
+                "name": "Frame 11",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/Comments-10205_60694.json",
+              "hidden": [
+                "Retweet"
+              ],
               "name": "Comments",
               "properties": {
                 "Property 1": "Colored"
               }
             },
             "height": 95,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Comments",
             "type": "INSTANCE",
             "width": 345
@@ -1472,236 +1455,243 @@
               {
                 "children": [
                   {
-                    "absolutePosition": {
-                      "bottom": 0,
-                      "left": 0,
-                      "right": 0,
-                      "top": 0
+                    "children": [
+                      {
+                        "absolutePosition": {
+                          "bottom": 0,
+                          "left": 0,
+                          "right": 0,
+                          "top": 0
+                        },
+                        "asset": "../assets/ellipse-8-1b5cf005.png",
+                        "height": 38,
+                        "name": "Ellipse 8",
+                        "styles": {
+                          "backgroundColor": "[Image Asset: Ellipse 8]"
+                        },
+                        "type": "ELLIPSE",
+                        "width": 38
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Avatar-1390_6256.json",
+                      "name": "Avatar",
+                      "properties": {
+                        "Property 1": "38"
+                      }
                     },
-                    "asset": "../assets/ellipse-8-1b5cf005.png",
                     "height": 38,
-                    "name": "Ellipse 8",
-                    "styles": {
-                      "backgroundColor": "[Image Asset: Ellipse 8]"
-                    },
-                    "type": "ELLIPSE",
+                    "name": "Avatar",
+                    "type": "INSTANCE",
                     "width": 38
+                  },
+                  {
+                    "height": 16,
+                    "name": "Benjamin Matthews",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Benjamin Matthews",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "Benjamin Matthews"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 107
+                  },
+                  {
+                    "height": 16,
+                    "name": "2m",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "2m",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "2m"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 17
+                  },
+                  {
+                    "height": 32,
+                    "name": "This article was very insightful and I suggest you guys read it too!",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "This article was very insightful and I suggest you guys read it too!",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "This article was very insightful and I suggest you guys read it too!"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 299
+                  },
+                  {
+                    "children": [
+                      {
+                        "asset": "../assets/thumbs-up-0551961c.svg",
+                        "height": 16,
+                        "name": "thumbs-up",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "24",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "24",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "24"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 14
+                      },
+                      {
+                        "asset": "../assets/comment-2-dots-8ec48988.svg",
+                        "height": 16,
+                        "name": "comment-2-dots",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "10",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "10",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "10"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 14
+                      },
+                      {
+                        "asset": "../assets/send-2-8c3cab98.svg",
+                        "height": 16,
+                        "name": "send-2",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "2",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "2",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "2"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 7
+                      },
+                      {
+                        "height": 17,
+                        "name": "↑ 14",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "↑ 14",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "↑ 14"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 25
+                      },
+                      {
+                        "height": 17,
+                        "name": "Reply",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Reply",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Reply"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 33
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Stats_Icon_Stack-808_18242.json",
+                      "hidden": [
+                        "Retweet"
+                      ],
+                      "name": "Stats Icon Stack",
+                      "properties": {
+                        "Property 1": "Small"
+                      }
+                    },
+                    "height": 17,
+                    "name": "Stats Icon Stack",
+                    "type": "INSTANCE",
+                    "width": 299
                   }
                 ],
-                "component": {
-                  "file": "components/Avatar-1390_6256.json",
-                  "name": "Avatar",
-                  "properties": {
-                    "Property 1": "38"
-                  }
-                },
-                "height": 38,
-                "name": "Avatar",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "borderRadius": 38
-                },
-                "type": "INSTANCE",
-                "width": 38
-              },
-              {
-                "height": 16,
-                "name": "Benjamin Matthews",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Benjamin Matthews",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 700,
-                      "letterSpacing": "0%",
-                      "text": "Benjamin Matthews"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 107
-              },
-              {
-                "height": 16,
-                "name": "2m",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "2m",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "2m"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 17
-              },
-              {
-                "height": 32,
-                "name": "This article was very insightful and I suggest you guys read it too!",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "This article was very insightful and I suggest you guys read it too!",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "This article was very insightful and I suggest you guys read it too!"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 299
-              },
-              {
-                "children": [
-                  {
-                    "asset": "../assets/thumbs-up-0551961c.svg",
-                    "height": 16,
-                    "name": "thumbs-up",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "24",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "24",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "24"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 14
-                  },
-                  {
-                    "asset": "../assets/comment-2-dots-8ec48988.svg",
-                    "height": 16,
-                    "name": "comment-2-dots",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "10",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "10",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "10"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 14
-                  },
-                  {
-                    "asset": "../assets/send-2-8c3cab98.svg",
-                    "height": 16,
-                    "name": "send-2",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "2",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "2",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "2"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 7
-                  },
-                  {
-                    "height": 17,
-                    "name": "↑ 14",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "↑ 14",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "↑ 14"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 25
-                  },
-                  {
-                    "height": 17,
-                    "name": "Reply",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "Reply",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "Reply"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 33
-                  }
-                ],
-                "component": {
-                  "file": "components/Stats_Icon_Stack-808_18242.json",
-                  "name": "Stats Icon Stack",
-                  "properties": {
-                    "Property 1": "Small"
-                  }
-                },
-                "height": 17,
+                "height": 95,
                 "layout": {
                   "alignItems": "flex-start",
-                  "gap": 16,
+                  "gap": 0,
                   "horizontalSizing": "FILL",
                   "justifyContent": "flex-start",
-                  "mode": "ROW",
+                  "mode": "COLUMN",
                   "padding": {
                     "bottom": 0,
                     "left": 0,
@@ -1711,34 +1701,22 @@
                   "verticalSizing": "HUG",
                   "wrap": false
                 },
-                "name": "Stats Icon Stack",
-                "type": "INSTANCE",
-                "width": 299
+                "name": "Frame 11",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/Comments-10205_60694.json",
+              "hidden": [
+                "Retweet"
+              ],
               "name": "Comments",
               "properties": {
                 "Property 1": "Colored"
               }
             },
             "height": 95,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Comments",
             "type": "INSTANCE",
             "width": 345
@@ -1748,244 +1726,251 @@
               {
                 "children": [
                   {
-                    "absolutePosition": {
-                      "bottom": 0,
-                      "left": 0,
-                      "right": 0,
-                      "top": 0
+                    "children": [
+                      {
+                        "absolutePosition": {
+                          "bottom": 0,
+                          "left": 0,
+                          "right": 0,
+                          "top": 0
+                        },
+                        "asset": "../assets/ellipse-8-1b5cf005.png",
+                        "height": 38,
+                        "name": "Ellipse 8",
+                        "styles": {
+                          "backgroundColor": "[Image Asset: Ellipse 8]"
+                        },
+                        "type": "ELLIPSE",
+                        "width": 38
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Avatar-1390_6256.json",
+                      "name": "Avatar",
+                      "properties": {
+                        "Property 1": "38"
+                      }
                     },
-                    "asset": "../assets/ellipse-8-1b5cf005.png",
                     "height": 38,
-                    "name": "Ellipse 8",
-                    "styles": {
-                      "backgroundColor": "[Image Asset: Ellipse 8]"
-                    },
-                    "type": "ELLIPSE",
+                    "name": "Avatar",
+                    "type": "INSTANCE",
                     "width": 38
+                  },
+                  {
+                    "height": 16,
+                    "name": "Benjamin Matthews",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Lebron James",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "Lebron James"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 77
+                  },
+                  {
+                    "height": 16,
+                    "name": "2m",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "2m",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "2m"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 17
+                  },
+                  {
+                    "height": 32,
+                    "name": "This article was very insightful and I suggest you guys read it too!",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Benjamin Matthews This article was very insightful and I suggest you guys read it too!",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Halcom",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "Benjamin Matthews "
+                        },
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "This article was very insightful and I suggest you guys read it too!"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 267
+                  },
+                  {
+                    "children": [
+                      {
+                        "asset": "../assets/thumbs-up-0551961c.svg",
+                        "height": 16,
+                        "name": "thumbs-up",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "24",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "24",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "24"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 14
+                      },
+                      {
+                        "asset": "../assets/comment-2-dots-8ec48988.svg",
+                        "height": 16,
+                        "name": "comment-2-dots",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "10",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "10",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "10"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 14
+                      },
+                      {
+                        "asset": "../assets/send-2-8c3cab98.svg",
+                        "height": 16,
+                        "name": "send-2",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "2",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "2",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "2"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 7
+                      },
+                      {
+                        "height": 17,
+                        "name": "↑ 14",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "↑ 14",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "↑ 14"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 25
+                      },
+                      {
+                        "height": 17,
+                        "name": "Reply",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Reply",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Reply"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 33
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Stats_Icon_Stack-808_18242.json",
+                      "hidden": [
+                        "Retweet"
+                      ],
+                      "name": "Stats Icon Stack",
+                      "properties": {
+                        "Property 1": "Small"
+                      }
+                    },
+                    "height": 17,
+                    "name": "Stats Icon Stack",
+                    "type": "INSTANCE",
+                    "width": 267
                   }
                 ],
-                "component": {
-                  "file": "components/Avatar-1390_6256.json",
-                  "name": "Avatar",
-                  "properties": {
-                    "Property 1": "38"
-                  }
-                },
-                "height": 38,
-                "name": "Avatar",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "borderRadius": 38
-                },
-                "type": "INSTANCE",
-                "width": 38
-              },
-              {
-                "height": 16,
-                "name": "Benjamin Matthews",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Lebron James",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 700,
-                      "letterSpacing": "0%",
-                      "text": "Lebron James"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 77
-              },
-              {
-                "height": 16,
-                "name": "2m",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "2m",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "2m"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 17
-              },
-              {
-                "height": 32,
-                "name": "This article was very insightful and I suggest you guys read it too!",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Benjamin Matthews This article was very insightful and I suggest you guys read it too!",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Halcom",
-                      "fontSize": 12,
-                      "fontWeight": 700,
-                      "letterSpacing": "0%",
-                      "text": "Benjamin Matthews "
-                    },
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "This article was very insightful and I suggest you guys read it too!"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 267
-              },
-              {
-                "children": [
-                  {
-                    "asset": "../assets/thumbs-up-0551961c.svg",
-                    "height": 16,
-                    "name": "thumbs-up",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "24",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "24",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "24"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 14
-                  },
-                  {
-                    "asset": "../assets/comment-2-dots-8ec48988.svg",
-                    "height": 16,
-                    "name": "comment-2-dots",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "10",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "10",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "10"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 14
-                  },
-                  {
-                    "asset": "../assets/send-2-8c3cab98.svg",
-                    "height": 16,
-                    "name": "send-2",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "2",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "2",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "2"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 7
-                  },
-                  {
-                    "height": 17,
-                    "name": "↑ 14",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "↑ 14",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "↑ 14"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 25
-                  },
-                  {
-                    "height": 17,
-                    "name": "Reply",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "Reply",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "Reply"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 33
-                  }
-                ],
-                "component": {
-                  "file": "components/Stats_Icon_Stack-808_18242.json",
-                  "name": "Stats Icon Stack",
-                  "properties": {
-                    "Property 1": "Small"
-                  }
-                },
-                "height": 17,
+                "height": 95,
                 "layout": {
                   "alignItems": "flex-start",
-                  "gap": 16,
+                  "gap": 0,
                   "horizontalSizing": "FILL",
                   "justifyContent": "flex-start",
-                  "mode": "ROW",
+                  "mode": "COLUMN",
                   "padding": {
                     "bottom": 0,
                     "left": 0,
@@ -1995,13 +1980,16 @@
                   "verticalSizing": "HUG",
                   "wrap": false
                 },
-                "name": "Stats Icon Stack",
-                "type": "INSTANCE",
-                "width": 267
+                "name": "Frame 11",
+                "type": "FRAME",
+                "width": 313
               }
             ],
             "component": {
               "file": "components/Comments-10205_60694.json",
+              "hidden": [
+                "Retweet"
+              ],
               "name": "Comments",
               "properties": {
                 "Property 1": "Colored"
@@ -2058,244 +2046,251 @@
               {
                 "children": [
                   {
-                    "absolutePosition": {
-                      "bottom": 0,
-                      "left": 0,
-                      "right": 0,
-                      "top": 0
+                    "children": [
+                      {
+                        "absolutePosition": {
+                          "bottom": 0,
+                          "left": 0,
+                          "right": 0,
+                          "top": 0
+                        },
+                        "asset": "../assets/ellipse-8-1b5cf005.png",
+                        "height": 38,
+                        "name": "Ellipse 8",
+                        "styles": {
+                          "backgroundColor": "[Image Asset: Ellipse 8]"
+                        },
+                        "type": "ELLIPSE",
+                        "width": 38
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Avatar-1390_6256.json",
+                      "name": "Avatar",
+                      "properties": {
+                        "Property 1": "38"
+                      }
                     },
-                    "asset": "../assets/ellipse-8-1b5cf005.png",
                     "height": 38,
-                    "name": "Ellipse 8",
-                    "styles": {
-                      "backgroundColor": "[Image Asset: Ellipse 8]"
-                    },
-                    "type": "ELLIPSE",
+                    "name": "Avatar",
+                    "type": "INSTANCE",
                     "width": 38
+                  },
+                  {
+                    "height": 16,
+                    "name": "Benjamin Matthews",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Luka Doncic",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "Luka Doncic"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 67
+                  },
+                  {
+                    "height": 16,
+                    "name": "2m",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "2m",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "2m"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 17
+                  },
+                  {
+                    "height": 16,
+                    "name": "This article was very insightful and I suggest you guys read it too!",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Lebron James i agree with him",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Halcom",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": "0%",
+                          "text": "Lebron James "
+                        },
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "i agree with him"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 267
+                  },
+                  {
+                    "children": [
+                      {
+                        "asset": "../assets/thumbs-up-0551961c.svg",
+                        "height": 16,
+                        "name": "thumbs-up",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "24",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "24",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "24"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 14
+                      },
+                      {
+                        "asset": "../assets/comment-2-dots-8ec48988.svg",
+                        "height": 16,
+                        "name": "comment-2-dots",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "10",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "10",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "10"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 14
+                      },
+                      {
+                        "asset": "../assets/send-2-8c3cab98.svg",
+                        "height": 16,
+                        "name": "send-2",
+                        "type": "INSTANCE",
+                        "width": 16
+                      },
+                      {
+                        "height": 16,
+                        "name": "2",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "2",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 12,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "2"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 7
+                      },
+                      {
+                        "height": 17,
+                        "name": "↑ 14",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "↑ 14",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "↑ 14"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 25
+                      },
+                      {
+                        "height": 17,
+                        "name": "Reply",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Reply",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.6)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 13,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Reply"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 33
+                      }
+                    ],
+                    "component": {
+                      "file": "components/Stats_Icon_Stack-808_18242.json",
+                      "hidden": [
+                        "Retweet"
+                      ],
+                      "name": "Stats Icon Stack",
+                      "properties": {
+                        "Property 1": "Small"
+                      }
+                    },
+                    "height": 17,
+                    "name": "Stats Icon Stack",
+                    "type": "INSTANCE",
+                    "width": 267
                   }
                 ],
-                "component": {
-                  "file": "components/Avatar-1390_6256.json",
-                  "name": "Avatar",
-                  "properties": {
-                    "Property 1": "38"
-                  }
-                },
-                "height": 38,
-                "name": "Avatar",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "borderRadius": 38
-                },
-                "type": "INSTANCE",
-                "width": 38
-              },
-              {
-                "height": 16,
-                "name": "Benjamin Matthews",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Luka Doncic",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 700,
-                      "letterSpacing": "0%",
-                      "text": "Luka Doncic"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 67
-              },
-              {
-                "height": 16,
-                "name": "2m",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "2m",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "2m"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 17
-              },
-              {
-                "height": 16,
-                "name": "This article was very insightful and I suggest you guys read it too!",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Lebron James i agree with him",
-                  "segments": [
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Halcom",
-                      "fontSize": 12,
-                      "fontWeight": 700,
-                      "letterSpacing": "0%",
-                      "text": "Lebron James "
-                    },
-                    {
-                      "color": "rgba(255, 255, 255, 0.6)",
-                      "fontFamily": "Hanken Grotesk",
-                      "fontSize": 12,
-                      "fontWeight": 400,
-                      "letterSpacing": "0%",
-                      "text": "i agree with him"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 267
-              },
-              {
-                "children": [
-                  {
-                    "asset": "../assets/thumbs-up-0551961c.svg",
-                    "height": 16,
-                    "name": "thumbs-up",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "24",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "24",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "24"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 14
-                  },
-                  {
-                    "asset": "../assets/comment-2-dots-8ec48988.svg",
-                    "height": 16,
-                    "name": "comment-2-dots",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "10",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "10",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "10"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 14
-                  },
-                  {
-                    "asset": "../assets/send-2-8c3cab98.svg",
-                    "height": 16,
-                    "name": "send-2",
-                    "type": "INSTANCE",
-                    "width": 16
-                  },
-                  {
-                    "height": 16,
-                    "name": "2",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "2",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 12,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "2"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 7
-                  },
-                  {
-                    "height": 17,
-                    "name": "↑ 14",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "↑ 14",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "↑ 14"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 25
-                  },
-                  {
-                    "height": 17,
-                    "name": "Reply",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "Reply",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.6)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 13,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "Reply"
-                        }
-                      ],
-                      "textAlign": "left"
-                    },
-                    "width": 33
-                  }
-                ],
-                "component": {
-                  "file": "components/Stats_Icon_Stack-808_18242.json",
-                  "name": "Stats Icon Stack",
-                  "properties": {
-                    "Property 1": "Small"
-                  }
-                },
-                "height": 17,
+                "height": 79,
                 "layout": {
                   "alignItems": "flex-start",
-                  "gap": 16,
+                  "gap": 0,
                   "horizontalSizing": "FILL",
                   "justifyContent": "flex-start",
-                  "mode": "ROW",
+                  "mode": "COLUMN",
                   "padding": {
                     "bottom": 0,
                     "left": 0,
@@ -2305,13 +2300,16 @@
                   "verticalSizing": "HUG",
                   "wrap": false
                 },
-                "name": "Stats Icon Stack",
-                "type": "INSTANCE",
-                "width": 267
+                "name": "Frame 11",
+                "type": "FRAME",
+                "width": 313
               }
             ],
             "component": {
               "file": "components/Comments-10205_60694.json",
+              "hidden": [
+                "Retweet"
+              ],
               "name": "Comments",
               "properties": {
                 "Property 1": "Colored"

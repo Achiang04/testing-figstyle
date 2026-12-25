@@ -19,31 +19,54 @@
           {
             "children": [
               {
-                "height": 22,
-                "name": "Topics",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Topics",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Newsreader",
-                      "fontSize": 22,
-                      "fontWeight": 600,
-                      "letterSpacing": "-1%",
-                      "text": "Topics"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 313
-              },
-              {
-                "asset": "../assets/cross-c119107f.svg",
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Topics",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Topics"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 313
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
                 "height": 24,
-                "name": "cross",
-                "type": "INSTANCE",
-                "width": 24
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 345
               },
               {
                 "height": 20,
@@ -126,27 +149,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -159,21 +162,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -211,21 +199,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "type": "INSTANCE",
                 "width": 345
@@ -239,25 +212,7 @@
               }
             },
             "height": 68,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 12
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           }
@@ -304,35 +259,61 @@
           {
             "children": [
               {
-                "height": 22,
-                "name": "Topics",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Your Birthday",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Newsreader",
-                      "fontSize": 22,
-                      "fontWeight": 600,
-                      "letterSpacing": "-1%",
-                      "text": "Your Birthday"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 313
-              },
-              {
-                "asset": "../assets/cross-c119107f.svg",
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Your Birthday",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Your Birthday"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 313
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
                 "height": 24,
-                "name": "cross",
-                "type": "INSTANCE",
-                "width": 24
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_Pop_Up_Title-806_12704.json",
+              "hidden": [
+                "Help others find your post · 3 of 5 selected"
+              ],
               "name": "(M) Pop Up Title",
               "properties": {
                 "Property 1": "w/ text"
@@ -663,21 +644,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "type": "INSTANCE",
                 "width": 345
@@ -691,25 +657,7 @@
               }
             },
             "height": 68,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 12
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           }
@@ -756,31 +704,54 @@
           {
             "children": [
               {
-                "height": 22,
-                "name": "Topics",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Topics",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Newsreader",
-                      "fontSize": 22,
-                      "fontWeight": 600,
-                      "letterSpacing": "-1%",
-                      "text": "Topics"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 313
-              },
-              {
-                "asset": "../assets/cross-c119107f.svg",
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Topics",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Topics"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 313
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
                 "height": 24,
-                "name": "cross",
-                "type": "INSTANCE",
-                "width": 24
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 345
               },
               {
                 "height": 20,
@@ -870,21 +841,6 @@
                       "properties": {}
                     },
                     "height": 44,
-                    "layout": {
-                      "alignItems": "center",
-                      "gap": 8,
-                      "horizontalSizing": "FILL",
-                      "justifyContent": "flex-start",
-                      "mode": "ROW",
-                      "padding": {
-                        "bottom": 24,
-                        "left": 0,
-                        "right": 0,
-                        "top": 0
-                      },
-                      "verticalSizing": "HUG",
-                      "wrap": false
-                    },
                     "name": "Checkbox",
                     "type": "INSTANCE",
                     "width": 345
@@ -896,21 +852,6 @@
                   "properties": {}
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "flex-start",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 24,
-                    "right": 24,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "(M) Checkbox + Button",
                 "type": "INSTANCE",
                 "width": 393
@@ -953,21 +894,6 @@
                       "properties": {}
                     },
                     "height": 44,
-                    "layout": {
-                      "alignItems": "center",
-                      "gap": 8,
-                      "horizontalSizing": "FILL",
-                      "justifyContent": "flex-start",
-                      "mode": "ROW",
-                      "padding": {
-                        "bottom": 24,
-                        "left": 0,
-                        "right": 0,
-                        "top": 0
-                      },
-                      "verticalSizing": "HUG",
-                      "wrap": false
-                    },
                     "name": "Checkbox",
                     "type": "INSTANCE",
                     "width": 345
@@ -979,21 +905,6 @@
                   "properties": {}
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "flex-start",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 24,
-                    "right": 24,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "(M) Checkbox + Button",
                 "type": "INSTANCE",
                 "width": 393
@@ -1036,21 +947,6 @@
                       "properties": {}
                     },
                     "height": 44,
-                    "layout": {
-                      "alignItems": "center",
-                      "gap": 8,
-                      "horizontalSizing": "FILL",
-                      "justifyContent": "flex-start",
-                      "mode": "ROW",
-                      "padding": {
-                        "bottom": 24,
-                        "left": 0,
-                        "right": 0,
-                        "top": 0
-                      },
-                      "verticalSizing": "HUG",
-                      "wrap": false
-                    },
                     "name": "Checkbox",
                     "type": "INSTANCE",
                     "width": 345
@@ -1062,21 +958,6 @@
                   "properties": {}
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "flex-start",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 24,
-                    "right": 24,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "(M) Checkbox + Button",
                 "type": "INSTANCE",
                 "width": 393
@@ -1121,21 +1002,6 @@
                       }
                     },
                     "height": 24,
-                    "layout": {
-                      "alignItems": "center",
-                      "gap": 8,
-                      "horizontalSizing": "FILL",
-                      "justifyContent": "flex-start",
-                      "mode": "ROW",
-                      "padding": {
-                        "bottom": 0,
-                        "left": 0,
-                        "right": 0,
-                        "top": 0
-                      },
-                      "verticalSizing": "HUG",
-                      "wrap": false
-                    },
                     "name": "Button Text",
                     "type": "INSTANCE",
                     "width": 345
@@ -1149,21 +1015,6 @@
                   }
                 },
                 "height": 40,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 0,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 16,
-                    "left": 24,
-                    "right": 24,
-                    "top": 0
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "(M) Button Text",
                 "type": "INSTANCE",
                 "width": 393
@@ -1177,21 +1028,6 @@
               }
             },
             "height": 172,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 0,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Checkbox Stack",
             "type": "INSTANCE",
             "width": 393
@@ -1229,21 +1065,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "type": "INSTANCE",
                 "width": 345
@@ -1257,25 +1078,7 @@
               }
             },
             "height": 68,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 12
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           }
@@ -1322,56 +1125,67 @@
           {
             "children": [
               {
-                "height": 22,
-                "name": "Topics",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Topics",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Newsreader",
-                      "fontSize": 22,
-                      "fontWeight": 600,
-                      "letterSpacing": "-1%",
-                      "text": "Topics"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 313
-              },
-              {
-                "asset": "../assets/cross-c119107f.svg",
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Topics",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Topics"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 313
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
                 "height": 24,
-                "name": "cross",
-                "type": "INSTANCE",
-                "width": 24
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_Pop_Up_Title-806_12704.json",
+              "hidden": [
+                "Help others find your post · 3 of 5 selected"
+              ],
               "name": "(M) Pop Up Title",
               "properties": {
                 "Property 1": "w/ text"
               }
             },
             "height": 40,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 0,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 16,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Pop Up Title",
             "type": "INSTANCE",
             "width": 393
@@ -1397,21 +1211,6 @@
               }
             },
             "height": 274,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 16,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 16,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Card Media Big",
             "type": "INSTANCE",
             "width": 393
@@ -1460,25 +1259,13 @@
             ],
             "component": {
               "file": "components/-M-_Suggestion_Input-738_8544.json",
+              "hidden": [
+                "Do you have any other suggestions or feedback to make the application better?"
+              ],
               "name": "(M) Suggestion Input",
               "properties": {}
             },
             "height": 216,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 16,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Suggestion Input",
             "type": "INSTANCE",
             "width": 396
@@ -1516,21 +1303,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "type": "INSTANCE",
                 "width": 345
@@ -1544,25 +1316,7 @@
               }
             },
             "height": 68,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 12
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           }
@@ -1609,31 +1363,54 @@
           {
             "children": [
               {
-                "height": 22,
-                "name": "Topics",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Thank you for choosing our app!",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Newsreader",
-                      "fontSize": 22,
-                      "fontWeight": 600,
-                      "letterSpacing": "-1%",
-                      "text": "Thank you for choosing our app!"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 313
-              },
-              {
-                "asset": "../assets/cross-c119107f.svg",
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Thank you for choosing our app!",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Thank you for choosing our app!"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 313
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
                 "height": 24,
-                "name": "cross",
-                "type": "INSTANCE",
-                "width": 24
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 345
               },
               {
                 "height": 40,
@@ -1749,21 +1526,6 @@
                   "properties": {}
                 },
                 "height": 68,
-                "layout": {
-                  "alignItems": "flex-start",
-                  "gap": 16,
-                  "horizontalSizing": "HUG",
-                  "justifyContent": "flex-start",
-                  "mode": "COLUMN",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Rating",
                 "type": "INSTANCE",
                 "width": 343
@@ -1775,21 +1537,6 @@
               "properties": {}
             },
             "height": 92,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 0,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 24,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Rating",
             "type": "INSTANCE",
             "width": 393
@@ -1860,21 +1607,6 @@
                   "properties": {}
                 },
                 "height": 68,
-                "layout": {
-                  "alignItems": "flex-start",
-                  "gap": 16,
-                  "horizontalSizing": "HUG",
-                  "justifyContent": "flex-start",
-                  "mode": "COLUMN",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Rating",
                 "type": "INSTANCE",
                 "width": 343
@@ -1886,21 +1618,6 @@
               "properties": {}
             },
             "height": 92,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 0,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 24,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Rating",
             "type": "INSTANCE",
             "width": 393
@@ -1973,21 +1690,6 @@
               "properties": {}
             },
             "height": 266,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 16,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Suggestion Input",
             "type": "INSTANCE",
             "width": 396
@@ -2025,21 +1727,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "type": "INSTANCE",
                 "width": 345
@@ -2053,25 +1740,7 @@
               }
             },
             "height": 68,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 12
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           }
@@ -2118,35 +1787,61 @@
           {
             "children": [
               {
-                "height": 22,
-                "name": "Topics",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Add Personal Details",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Newsreader",
-                      "fontSize": 22,
-                      "fontWeight": 600,
-                      "letterSpacing": "-1%",
-                      "text": "Add Personal Details"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 317
-              },
-              {
-                "asset": "../assets/cross-c119107f.svg",
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Add Personal Details",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Add Personal Details"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 317
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
                 "height": 24,
-                "name": "cross",
-                "type": "INSTANCE",
-                "width": 24
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 349
               }
             ],
             "component": {
               "file": "components/-M-_Pop_Up_Title-806_12704.json",
+              "hidden": [
+                "Help others find your post · 3 of 5 selected"
+              ],
               "name": "(M) Pop Up Title",
               "properties": {
                 "Property 1": "w/ text"
@@ -2205,27 +1900,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -2238,21 +1913,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -2290,27 +1950,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -2323,21 +1963,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -2375,27 +2000,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -2408,21 +2013,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -2476,11 +2066,6 @@
                   "wrap": false
                 },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -2493,21 +2078,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -2586,12 +2156,6 @@
                 },
                 "height": 44,
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10,
-                  "overflow": "hidden"
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -2604,21 +2168,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -2657,60 +2206,31 @@
                 ],
                 "component": {
                   "file": "components/input_field-738_8419.json",
+                  "hidden": [
+                    "Eye"
+                  ],
                   "name": "input field",
                   "properties": {
                     "Property 1": "with icon"
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 16,
-                    "right": 16,
-                    "top": 0
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "#12274D",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_input_field-745_14659.json",
+              "hidden": [
+                "Eye"
+              ],
               "name": "(M) input field",
               "properties": {
                 "Property 1": "Icon"
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -2748,27 +2268,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -2781,21 +2281,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -2833,27 +2318,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -2866,21 +2331,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -2937,21 +2387,6 @@
               }
             },
             "height": 184,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -2989,27 +2424,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -3022,21 +2437,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -3074,27 +2474,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -3107,21 +2487,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -3159,27 +2524,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -3192,21 +2537,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -3236,27 +2566,15 @@
             ],
             "component": {
               "file": "components/Title_+_Desc-1081_16528.json",
+              "hidden": [
+                "Rorem ipsum dolor sit amet, consectetur adipiscing elit."
+              ],
               "name": "Title + Desc",
               "properties": {
                 "Property 1": "Colored"
               }
             },
             "height": 44,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 24,
-                "left": 24,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Title + Desc",
             "type": "INSTANCE",
             "width": 393
@@ -3335,12 +2653,6 @@
                 },
                 "height": 44,
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10,
-                  "overflow": "hidden"
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -3353,21 +2665,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -3423,21 +2720,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "type": "INSTANCE",
                 "width": 345
@@ -3467,9 +2749,6 @@
               "wrap": false
             },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 397
           }
@@ -3516,35 +2795,61 @@
           {
             "children": [
               {
-                "height": 22,
-                "name": "Topics",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Add Personal Details",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Newsreader",
-                      "fontSize": 22,
-                      "fontWeight": 600,
-                      "letterSpacing": "-1%",
-                      "text": "Add Personal Details"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 313
-              },
-              {
-                "asset": "../assets/cross-c119107f.svg",
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Add Personal Details",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Add Personal Details"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 313
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
                 "height": 24,
-                "name": "cross",
-                "type": "INSTANCE",
-                "width": 24
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_Pop_Up_Title-806_12704.json",
+              "hidden": [
+                "Help others find your post · 3 of 5 selected"
+              ],
               "name": "(M) Pop Up Title",
               "properties": {
                 "Property 1": "w/ text"
@@ -3610,59 +2915,23 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 10,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "COLUMN",
-                  "padding": {
-                    "bottom": 13,
-                    "left": 136,
-                    "right": 136,
-                    "top": 13
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
-                "styles": {
-                  "backgroundColor": "#1E6BE6",
-                  "border": "1px solid #1E6BE6",
-                  "borderRadius": 10,
-                  "overflow": "hidden"
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_Button-899_10231.json",
+              "hidden": [
+                "Button"
+              ],
               "name": "(M) Button",
               "properties": {
                 "Property 1": "2 Button Vert"
               }
             },
             "height": 68,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 16,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 24,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           },
@@ -3699,27 +2968,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -3732,21 +2981,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -3784,21 +3018,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "type": "INSTANCE",
                 "width": 345
@@ -3812,25 +3031,7 @@
               }
             },
             "height": 68,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 12
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           }
@@ -3877,35 +3078,61 @@
           {
             "children": [
               {
-                "height": 22,
-                "name": "Topics",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Add CV or Resume",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Newsreader",
-                      "fontSize": 22,
-                      "fontWeight": 600,
-                      "letterSpacing": "-1%",
-                      "text": "Add CV or Resume"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 313
-              },
-              {
-                "asset": "../assets/cross-c119107f.svg",
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Add CV or Resume",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Add CV or Resume"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 313
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
                 "height": 24,
-                "name": "cross",
-                "type": "INSTANCE",
-                "width": 24
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_Pop_Up_Title-806_12704.json",
+              "hidden": [
+                "Help others find your post · 3 of 5 selected"
+              ],
               "name": "(M) Pop Up Title",
               "properties": {
                 "Property 1": "w/ text"
@@ -3976,21 +3203,6 @@
                   "properties": {}
                 },
                 "height": 24,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Bottom Navbar/File Uploaded",
                 "type": "INSTANCE",
                 "width": 345
@@ -4004,21 +3216,6 @@
               }
             },
             "height": 48,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 24,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
             "type": "INSTANCE",
             "width": 393
@@ -4056,27 +3253,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -4089,21 +3266,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -4141,21 +3303,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "type": "INSTANCE",
                 "width": 345
@@ -4169,25 +3316,7 @@
               }
             },
             "height": 68,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 12
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           }
@@ -4234,35 +3363,61 @@
           {
             "children": [
               {
-                "height": 22,
-                "name": "Topics",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Add Education",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Newsreader",
-                      "fontSize": 22,
-                      "fontWeight": 600,
-                      "letterSpacing": "-1%",
-                      "text": "Add Education"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 313
-              },
-              {
-                "asset": "../assets/cross-c119107f.svg",
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Add Education",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Add Education"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 313
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
                 "height": 24,
-                "name": "cross",
-                "type": "INSTANCE",
-                "width": 24
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_Pop_Up_Title-806_12704.json",
+              "hidden": [
+                "Help others find your post · 3 of 5 selected"
+              ],
               "name": "(M) Pop Up Title",
               "properties": {
                 "Property 1": "w/ text"
@@ -4328,59 +3483,23 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 10,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "COLUMN",
-                  "padding": {
-                    "bottom": 13,
-                    "left": 136,
-                    "right": 136,
-                    "top": 13
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
-                "styles": {
-                  "backgroundColor": "#1E6BE6",
-                  "border": "1px solid #1E6BE6",
-                  "borderRadius": 10,
-                  "overflow": "hidden"
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_Button-899_10231.json",
+              "hidden": [
+                "Button"
+              ],
               "name": "(M) Button",
               "properties": {
                 "Property 1": "2 Button Vert"
               }
             },
             "height": 68,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 16,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 24,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           },
@@ -4417,27 +3536,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -4450,21 +3549,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -4502,27 +3586,7 @@
                   }
                 },
                 "height": 52,
-                "layout": {
-                  "alignItems": "flex-start",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 16,
-                    "left": 17,
-                    "right": 17,
-                    "top": 16
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -4535,21 +3599,6 @@
               }
             },
             "height": 64,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -4587,27 +3636,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -4620,21 +3649,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -4672,21 +3686,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "type": "INSTANCE",
                 "width": 345
@@ -4700,25 +3699,7 @@
               }
             },
             "height": 68,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 12
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           }
@@ -4765,35 +3746,61 @@
           {
             "children": [
               {
-                "height": 22,
-                "name": "Topics",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Add Practice Experience",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Newsreader",
-                      "fontSize": 22,
-                      "fontWeight": 600,
-                      "letterSpacing": "-1%",
-                      "text": "Add Practice Experience"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 313
-              },
-              {
-                "asset": "../assets/cross-c119107f.svg",
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Add Practice Experience",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Add Practice Experience"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 313
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
                 "height": 24,
-                "name": "cross",
-                "type": "INSTANCE",
-                "width": 24
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_Pop_Up_Title-806_12704.json",
+              "hidden": [
+                "Help others find your post · 3 of 5 selected"
+              ],
               "name": "(M) Pop Up Title",
               "properties": {
                 "Property 1": "w/ text"
@@ -4859,59 +3866,23 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 10,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "COLUMN",
-                  "padding": {
-                    "bottom": 13,
-                    "left": 136,
-                    "right": 136,
-                    "top": 13
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
-                "styles": {
-                  "backgroundColor": "#1E6BE6",
-                  "border": "1px solid #1E6BE6",
-                  "borderRadius": 10,
-                  "overflow": "hidden"
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_Button-899_10231.json",
+              "hidden": [
+                "Button"
+              ],
               "name": "(M) Button",
               "properties": {
                 "Property 1": "2 Button Vert"
               }
             },
             "height": 68,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 16,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 24,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           },
@@ -4948,27 +3919,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -4981,21 +3932,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -5033,27 +3969,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -5066,21 +3982,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -5110,88 +4011,76 @@
               {
                 "children": [
                   {
-                    "height": 20,
-                    "name": "Email",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "Month",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.8)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 15,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "Month"
-                        }
-                      ],
-                      "textAlign": "left"
+                    "children": [
+                      {
+                        "height": 20,
+                        "name": "Email",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Month",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.8)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 15,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Month"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 136.5
+                      }
+                    ],
+                    "component": {
+                      "file": "components/input_field-738_8419.json",
+                      "name": "input field",
+                      "properties": {
+                        "Property 1": "Default"
+                      }
                     },
-                    "width": 136.5
-                  }
-                ],
-                "component": {
-                  "file": "components/input_field-738_8419.json",
-                  "name": "input field",
-                  "properties": {
-                    "Property 1": "Default"
-                  }
-                },
-                "height": 52,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 16,
-                    "left": 16,
-                    "right": 16,
-                    "top": 16
+                    "height": 52,
+                    "name": "input field",
+                    "type": "INSTANCE",
+                    "width": 168.5
                   },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
-                "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
-                "type": "INSTANCE",
-                "width": 168.5
-              },
-              {
-                "children": [
                   {
-                    "height": 20,
-                    "name": "Email",
-                    "type": "TEXT",
-                    "typography": {
-                      "characters": "Year",
-                      "segments": [
-                        {
-                          "color": "rgba(255, 255, 255, 0.8)",
-                          "fontFamily": "Hanken Grotesk",
-                          "fontSize": 15,
-                          "fontWeight": 400,
-                          "letterSpacing": "0%",
-                          "text": "Year"
-                        }
-                      ],
-                      "textAlign": "left"
+                    "children": [
+                      {
+                        "height": 20,
+                        "name": "Email",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Year",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.8)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 15,
+                              "fontWeight": 400,
+                              "letterSpacing": "0%",
+                              "text": "Year"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 136.5
+                      }
+                    ],
+                    "component": {
+                      "file": "components/input_field-738_8419.json",
+                      "name": "input field",
+                      "properties": {
+                        "Property 1": "Default"
+                      }
                     },
-                    "width": 136.5
+                    "height": 52,
+                    "name": "input field",
+                    "type": "INSTANCE",
+                    "width": 168.5
                   }
                 ],
-                "component": {
-                  "file": "components/input_field-738_8419.json",
-                  "name": "input field",
-                  "properties": {
-                    "Property 1": "Default"
-                  }
-                },
                 "height": 52,
                 "layout": {
                   "alignItems": "center",
@@ -5200,22 +4089,17 @@
                   "justifyContent": "flex-start",
                   "mode": "ROW",
                   "padding": {
-                    "bottom": 16,
-                    "left": 16,
-                    "right": 16,
-                    "top": 16
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
                   },
                   "verticalSizing": "HUG",
                   "wrap": false
                 },
-                "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
-                "type": "INSTANCE",
-                "width": 168.5
+                "name": "Dual Input",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
@@ -5226,21 +4110,6 @@
               }
             },
             "height": 92,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 0,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -5298,27 +4167,7 @@
                   }
                 },
                 "height": 52,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 16,
-                    "left": 16,
-                    "right": 16,
-                    "top": 16
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 167.5
               },
@@ -5353,27 +4202,7 @@
                   }
                 },
                 "height": 52,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 16,
-                    "left": 16,
-                    "right": 16,
-                    "top": 16
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 167.5
               }
@@ -5386,21 +4215,6 @@
               }
             },
             "height": 92,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 0,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -5438,27 +4252,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -5471,21 +4265,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -5523,21 +4302,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "type": "INSTANCE",
                 "width": 345
@@ -5551,25 +4315,7 @@
               }
             },
             "height": 68,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 12
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           }
@@ -5616,35 +4362,61 @@
           {
             "children": [
               {
-                "height": 22,
-                "name": "Topics",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Edit Publication",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Newsreader",
-                      "fontSize": 22,
-                      "fontWeight": 600,
-                      "letterSpacing": "-1%",
-                      "text": "Edit Publication"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 313
-              },
-              {
-                "asset": "../assets/cross-c119107f.svg",
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Edit Publication",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Edit Publication"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 313
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
                 "height": 24,
-                "name": "cross",
-                "type": "INSTANCE",
-                "width": 24
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_Pop_Up_Title-806_12704.json",
+              "hidden": [
+                "Help others find your post · 3 of 5 selected"
+              ],
               "name": "(M) Pop Up Title",
               "properties": {
                 "Property 1": "w/ text"
@@ -5715,21 +4487,6 @@
                   "properties": {}
                 },
                 "height": 24,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Bottom Navbar/File Uploaded",
                 "type": "INSTANCE",
                 "width": 345
@@ -5743,21 +4500,6 @@
               }
             },
             "height": 48,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 24,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Button",
             "type": "INSTANCE",
             "width": 393
@@ -5795,27 +4537,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "flex-start",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "center",
-                  "mode": "COLUMN",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 16,
-                    "right": 16,
-                    "top": 0
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -5828,21 +4550,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -5896,11 +4603,6 @@
                   "wrap": false
                 },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -5913,21 +4615,6 @@
               }
             },
             "height": 184,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -5965,26 +4652,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 17,
-                    "right": 17,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
-                "styles": {
-                  "border": "1px solid rgba(255, 255, 255, 0.2)",
-                  "borderRadius": 8
-                },
                 "type": "INSTANCE",
                 "width": 345
               },
@@ -6019,21 +4687,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "type": "INSTANCE",
                 "width": 345
@@ -6063,9 +4716,6 @@
               "wrap": false
             },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 393
           }
@@ -6112,35 +4762,61 @@
           {
             "children": [
               {
-                "height": 22,
-                "name": "Topics",
-                "type": "TEXT",
-                "typography": {
-                  "characters": "Add Personal Details",
-                  "segments": [
-                    {
-                      "color": "#FFFFFF",
-                      "fontFamily": "Newsreader",
-                      "fontSize": 22,
-                      "fontWeight": 600,
-                      "letterSpacing": "-1%",
-                      "text": "Add Personal Details"
-                    }
-                  ],
-                  "textAlign": "left"
-                },
-                "width": 313
-              },
-              {
-                "asset": "../assets/cross-c119107f.svg",
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "Topics",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Add Personal Details",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "Add Personal Details"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 313
+                  },
+                  {
+                    "asset": "../assets/cross-c119107f.svg",
+                    "height": 24,
+                    "name": "cross",
+                    "type": "INSTANCE",
+                    "width": 24
+                  }
+                ],
                 "height": 24,
-                "name": "cross",
-                "type": "INSTANCE",
-                "width": 24
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002802",
+                "type": "FRAME",
+                "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_Pop_Up_Title-806_12704.json",
+              "hidden": [
+                "Help others find your post · 3 of 5 selected"
+              ],
               "name": "(M) Pop Up Title",
               "properties": {
                 "Property 1": "w/ text"
@@ -6199,27 +4875,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -6232,21 +4888,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -6284,27 +4925,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -6317,21 +4938,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -6369,27 +4975,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -6402,21 +4988,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -6470,11 +5041,6 @@
                   "wrap": false
                 },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -6487,21 +5053,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -6580,12 +5131,6 @@
                 },
                 "height": 44,
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10,
-                  "overflow": "hidden"
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -6598,21 +5143,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -6651,60 +5181,31 @@
                 ],
                 "component": {
                   "file": "components/input_field-738_8419.json",
+                  "hidden": [
+                    "Eye"
+                  ],
                   "name": "input field",
                   "properties": {
                     "Property 1": "with icon"
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 16,
-                    "right": 16,
-                    "top": 0
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "#12274D",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
             ],
             "component": {
               "file": "components/-M-_input_field-745_14659.json",
+              "hidden": [
+                "Eye"
+              ],
               "name": "(M) input field",
               "properties": {
                 "Property 1": "Icon"
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 10,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -6758,11 +5259,6 @@
                   "wrap": false
                 },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -6775,21 +5271,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -6843,11 +5324,6 @@
                   "wrap": false
                 },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -6860,21 +5336,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -6931,21 +5392,6 @@
               }
             },
             "height": 184,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -6999,11 +5445,6 @@
                   "wrap": false
                 },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -7016,21 +5457,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -7084,11 +5510,6 @@
                   "wrap": false
                 },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -7101,21 +5522,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -7169,11 +5575,6 @@
                   "wrap": false
                 },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -7186,21 +5587,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -7238,27 +5624,7 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 12,
-                    "left": 16,
-                    "right": 16,
-                    "top": 12
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -7271,21 +5637,6 @@
               }
             },
             "height": 56,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 12,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) input field",
             "type": "INSTANCE",
             "width": 393
@@ -7346,21 +5697,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "type": "INSTANCE",
                 "width": 345
@@ -7390,9 +5726,6 @@
               "wrap": false
             },
             "name": "(M) Button",
-            "styles": {
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 397
           }

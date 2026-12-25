@@ -46,21 +46,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 4,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "flex-start",
-                  "mode": "COLUMN",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Home",
                 "type": "INSTANCE",
                 "width": 40
@@ -103,21 +88,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 4,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "flex-start",
-                  "mode": "COLUMN",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Event",
                 "type": "INSTANCE",
                 "width": 40
@@ -160,21 +130,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 4,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "flex-start",
-                  "mode": "COLUMN",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Library",
                 "type": "INSTANCE",
                 "width": 40
@@ -217,21 +172,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 4,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "flex-start",
-                  "mode": "COLUMN",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "MoNC Air",
                 "type": "INSTANCE",
                 "width": 40
@@ -274,21 +214,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 4,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "flex-start",
-                  "mode": "COLUMN",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Users",
                 "type": "INSTANCE",
                 "width": 40
@@ -302,21 +227,6 @@
               }
             },
             "height": 44,
-            "layout": {
-              "alignItems": "center",
-              "gap": 37,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "space-between",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Bottom Navbar",
             "type": "INSTANCE",
             "width": 338.6

@@ -42,27 +42,15 @@
             ],
             "component": {
               "file": "components/Header-1037_15338.json",
+              "hidden": [
+                "more-vert"
+              ],
               "name": "Header",
               "properties": {
                 "Property 1": "Default"
               }
             },
             "height": 22,
-            "layout": {
-              "alignItems": "center",
-              "gap": 153,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "space-between",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Header",
             "type": "INSTANCE",
             "width": 345

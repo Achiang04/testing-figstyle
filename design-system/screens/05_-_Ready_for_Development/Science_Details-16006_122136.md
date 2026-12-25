@@ -1,9 +1,12 @@
-# Screen: Science Details (393x1197)
+# Screen: Science Details — Five-Year Outcomes of
+TAVR vs Surgery i… · No discussions yet · Be the first to share your thoughts on … (393x1197)
 
-Build this screen using the project's existing framework and conventions.
+One of 2 look-alike states of one screen. See ../../index.md.
+
+Build this screen using the project's existing framework and conventions. Start from ../../BUILD.md.
 - Use the values in this spec exactly. Don't guess spacing, fonts or colors.
-- Reuse the project's existing components and tokens first (tokens: ../../tokens/). For each component
-  listed below, read its file and build it only if it doesn't exist.
+- A layer with a `component` is built from that component's file. Only what differs here (texts, icons,
+  nested components, overridden styles or size) is listed under it.
 - Use the icon and image files at the given `asset` paths. No placeholders.
 - Compare your result with [Science_Details-16006_122136.png](Science_Details-16006_122136.png). If they disagree, this spec wins for
   values; report the difference.
@@ -20,8 +23,8 @@ Build this screen using the project's existing framework and conventions.
 - [(M) Comments Section](../../components/-M-_Comments_Section-13390_50806.json)
 - [(M) Divider](../../components/-M-_Divider-934_14003.json)
 
-## Modals opened from here
-None found.
+## Interactions
+None in the prototype. Ask what each control does; don't guess.
 
 ## Layout
 ```json
@@ -51,17 +54,6 @@ None found.
         "file": "components/iPhone_Status_bar-738_8410.json",
         "properties": {}
       },
-      "layout": {
-        "direction": "row",
-        "gap": "232px",
-        "padding": "16px 24px 24px 24px",
-        "justifyContent": "space-between",
-        "alignItems": "center",
-        "sizing": "H:FIXED V:HUG"
-      },
-      "styles": {
-        "overflow": "hidden"
-      },
       "children": [
         {
           "layer": "time",
@@ -85,7 +77,7 @@ None found.
           "layer": "reception",
           "type": "BOOLEAN_OPERATION",
           "size": "17.2x10.4",
-          "asset": "../../assets/reception-56b5376b.svg"
+          "asset": "../../assets/reception-6d957110.svg"
         },
         {
           "layer": "wifi",
@@ -110,15 +102,11 @@ None found.
         "file": "components/-M-_Header-745_10233.json",
         "properties": {
           "Property 1": "Default"
-        }
-      },
-      "layout": {
-        "direction": "column",
-        "gap": "10px",
-        "padding": "0px 24px 24px 24px",
-        "justifyContent": "flex-start",
-        "alignItems": "flex-start",
-        "sizing": "H:HUG V:HUG"
+        },
+        "hidden": [
+          "heart",
+          "log-out"
+        ]
       },
       "children": [
         {
@@ -130,15 +118,11 @@ None found.
             "file": "components/Header-1037_15338.json",
             "properties": {
               "Property 1": "Backward + Logo"
-            }
-          },
-          "layout": {
-            "direction": "column",
-            "gap": "4px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "center",
-            "alignItems": "flex-start",
-            "sizing": "H:FIXED V:FIXED"
+            },
+            "hidden": [
+              "heart",
+              "log-out"
+            ]
           },
           "children": [
             {
@@ -178,15 +162,11 @@ None found.
         "file": "components/-M-Card_Details_Title-6802_37191.json",
         "properties": {
           "Property 1": "Default"
-        }
-      },
-      "layout": {
-        "direction": "column",
-        "gap": "14px",
-        "padding": "0px 24px 24px 24px",
-        "justifyContent": "flex-start",
-        "alignItems": "flex-start",
-        "sizing": "H:FIXED V:HUG"
+        },
+        "hidden": [
+          "★",
+          "Tag"
+        ]
       },
       "children": [
         {
@@ -290,14 +270,6 @@ None found.
               "Property 1": "Title"
             }
           },
-          "layout": {
-            "direction": "row",
-            "gap": "8px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "center",
-            "alignItems": "center",
-            "sizing": "H:HUG V:HUG"
-          },
           "children": [
             {
               "layer": "Title",
@@ -348,15 +320,10 @@ None found.
         "file": "components/-M-_Text-1081_15681.json",
         "properties": {
           "Property 1": "Regular + See more"
-        }
-      },
-      "layout": {
-        "direction": "column",
-        "gap": "16px",
-        "padding": "0px 24px 16px 24px",
-        "justifyContent": "center",
-        "alignItems": "center",
-        "sizing": "H:FIXED V:HUG"
+        },
+        "hidden": [
+          "Read More"
+        ]
       },
       "children": [
         {
@@ -407,14 +374,6 @@ None found.
         "properties": {
           "Property 1": "Abstract (small)"
         }
-      },
-      "layout": {
-        "direction": "column",
-        "gap": "8px",
-        "padding": "0px 24px 16px 24px",
-        "justifyContent": "center",
-        "alignItems": "center",
-        "sizing": "H:FIXED V:HUG"
       },
       "children": [
         {
@@ -528,9 +487,6 @@ None found.
         "alignItems": "center",
         "sizing": "H:HUG V:HUG"
       },
-      "styles": {
-        "overflow": "hidden"
-      },
       "children": [
         {
           "layer": "Button",
@@ -542,20 +498,6 @@ None found.
             "properties": {
               "Property 1": "Read More"
             }
-          },
-          "layout": {
-            "direction": "column",
-            "gap": "10px",
-            "padding": "13px 136px 13px 136px",
-            "justifyContent": "center",
-            "alignItems": "center",
-            "sizing": "H:FIXED V:FIXED"
-          },
-          "styles": {
-            "backgroundColor": "rgba(30, 107, 230, 0.16)",
-            "border": "1px solid rgba(255, 255, 255, 0.1)",
-            "borderRadius": 10,
-            "overflow": "hidden"
           },
           "children": [
             {
@@ -596,14 +538,6 @@ None found.
         "properties": {
           "Property 1": "Empty"
         }
-      },
-      "layout": {
-        "direction": "column",
-        "gap": "16px",
-        "padding": "0px 24px 16px 24px",
-        "justifyContent": "flex-start",
-        "alignItems": "flex-start",
-        "sizing": "H:FIXED V:HUG"
       },
       "children": [
         {
@@ -671,14 +605,6 @@ None found.
               "Property 1": "Normal Spacing"
             }
           },
-          "layout": {
-            "direction": "column",
-            "gap": "8px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "flex-start",
-            "alignItems": "flex-start",
-            "sizing": "H:FILL V:HUG"
-          },
           "children": [
             {
               "layer": "Line 5",
@@ -741,7 +667,10 @@ None found.
         "file": "components/-M-_Button-899_10231.json",
         "properties": {
           "Property 1": "Default"
-        }
+        },
+        "hidden": [
+          "Replying to Benjamin Mathews"
+        ]
       },
       "layout": {
         "direction": "column",
@@ -765,7 +694,10 @@ None found.
             "file": "components/Button-738_8393.json",
             "properties": {
               "Property 1": "Comments"
-            }
+            },
+            "hidden": [
+              "Replying to Benjamin Mathews"
+            ]
           },
           "layout": {
             "direction": "column",
@@ -804,18 +736,6 @@ None found.
                 "properties": {
                   "Property 1": "Default"
                 }
-              },
-              "layout": {
-                "direction": "row",
-                "gap": "8px",
-                "padding": "10px 16px 10px 16px",
-                "justifyContent": "center",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:FIXED"
-              },
-              "styles": {
-                "borderRadius": 100,
-                "overflow": "hidden"
               },
               "children": [
                 {

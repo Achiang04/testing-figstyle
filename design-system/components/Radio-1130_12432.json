@@ -1,0 +1,74 @@
+{
+  "description": "",
+  "name": "Radio",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "height": 24,
+            "name": "Ellipse 97",
+            "styles": {
+              "border": "1px solid rgba(255, 255, 255, 0.6)"
+            },
+            "type": "ELLIPSE",
+            "width": 24
+          }
+        ],
+        "height": 24,
+        "name": "Property 1=Default",
+        "type": "COMPONENT",
+        "width": 24
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "height": 24,
+            "name": "Ellipse 97",
+            "styles": {
+              "backgroundColor": "#1E6BE6"
+            },
+            "type": "ELLIPSE",
+            "width": 24
+          },
+          {
+            "absolutePosition": {
+              "bottom": 7,
+              "left": 7,
+              "right": 7,
+              "top": 7
+            },
+            "height": 10,
+            "name": "Ellipse 98",
+            "styles": {
+              "backgroundColor": "rgba(255, 255, 255, 0.95)"
+            },
+            "type": "ELLIPSE",
+            "width": 10
+          }
+        ],
+        "height": 24,
+        "name": "Property 1=Selected",
+        "type": "COMPONENT",
+        "width": 24
+      },
+      "variantName": "Property 1=Selected"
+    }
+  ]
+}
