@@ -1,0 +1,1033 @@
+{
+  "description": "",
+  "name": "Stats Icon Stack",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/thumbs-up-497f38fc.svg",
+                "height": 24,
+                "name": "thumbs-up",
+                "type": "INSTANCE",
+                "width": 24
+              },
+              {
+                "height": 16,
+                "name": "24",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "24",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "24"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 14
+              }
+            ],
+            "component": {
+              "file": "components/Like-10225_89338.json",
+              "name": "Like",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Like",
+            "type": "INSTANCE",
+            "width": 42
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/comment-2-dots-c309f518.svg",
+                "height": 24,
+                "name": "comment-2-dots",
+                "type": "INSTANCE",
+                "width": 24
+              },
+              {
+                "height": 16,
+                "name": "10",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "10",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "10"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 14
+              }
+            ],
+            "component": {
+              "file": "components/Comments-10225_89339.json",
+              "name": "Comments",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Comments",
+            "type": "INSTANCE",
+            "width": 42
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/repeat-c30acaa1.svg",
+                "height": 24,
+                "name": "repeat",
+                "type": "INSTANCE",
+                "width": 24
+              },
+              {
+                "height": 16,
+                "name": "3",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "3",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "3"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 7
+              }
+            ],
+            "component": {
+              "file": "components/Repost-10225_89340.json",
+              "name": "Repost",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Repost",
+            "type": "INSTANCE",
+            "width": 35
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/send-2-c8a43873.svg",
+                "height": 24,
+                "name": "send-2",
+                "type": "INSTANCE",
+                "width": 24
+              },
+              {
+                "height": 16,
+                "name": "2",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "2",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "2"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 7
+              }
+            ],
+            "component": {
+              "file": "components/Share-10225_89341.json",
+              "name": "Share",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Share",
+            "type": "INSTANCE",
+            "width": 35
+          }
+        ],
+        "height": 24,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Black",
+        "type": "COMPONENT",
+        "width": 305
+      },
+      "variantName": "Property 1=Black"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/thumbs-up-4c55c243.svg",
+                "height": 16,
+                "name": "thumbs-up",
+                "type": "INSTANCE",
+                "width": 16
+              },
+              {
+                "height": 16,
+                "name": "24",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "24",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "24"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 14
+              }
+            ],
+            "height": 16,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Like",
+            "type": "FRAME",
+            "width": 34
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/comment-2-dots-1d4ac2ab.svg",
+                "height": 16,
+                "name": "comment-2-dots",
+                "type": "INSTANCE",
+                "width": 16
+              },
+              {
+                "height": 16,
+                "name": "10",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "10",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "10"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 14
+              }
+            ],
+            "height": 16,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Comment",
+            "type": "FRAME",
+            "width": 34
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/repeat-82c18e7c.svg",
+                "height": 16,
+                "name": "repeat",
+                "type": "INSTANCE",
+                "width": 16
+              },
+              {
+                "height": 16,
+                "name": "3",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "3",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "3"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 7
+              }
+            ],
+            "height": 16,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Retweet",
+            "type": "FRAME",
+            "width": 27
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/send-2-4255670c.svg",
+                "height": 16,
+                "name": "send-2",
+                "type": "INSTANCE",
+                "width": 16
+              },
+              {
+                "height": 16,
+                "name": "2",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "2",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "2"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 7
+              }
+            ],
+            "height": 16,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Share",
+            "type": "FRAME",
+            "width": 27
+          },
+          {
+            "children": [
+              {
+                "height": 17,
+                "name": "↑ 14",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "↑ 14",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "↑ 14"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 25
+              }
+            ],
+            "height": 17,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 0,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "FILL",
+              "wrap": false
+            },
+            "name": "Container",
+            "type": "FRAME",
+            "width": 25
+          },
+          {
+            "children": [
+              {
+                "height": 17,
+                "name": "Reply",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Reply",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Reply"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 33
+              }
+            ],
+            "height": 17,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 0,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "FILL",
+              "wrap": false
+            },
+            "name": "Container",
+            "type": "FRAME",
+            "width": 33
+          }
+        ],
+        "height": 17,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Small",
+        "type": "COMPONENT",
+        "width": 305
+      },
+      "variantName": "Property 1=Small"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/thumbs-up-4c55c243.svg",
+                "height": 16,
+                "name": "thumbs-up",
+                "type": "INSTANCE",
+                "width": 16
+              },
+              {
+                "height": 16,
+                "name": "24",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "24",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "24"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 14
+              }
+            ],
+            "height": 16,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Like",
+            "type": "FRAME",
+            "width": 34
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/send-2-4255670c.svg",
+                "height": 16,
+                "name": "send-2",
+                "type": "INSTANCE",
+                "width": 16
+              },
+              {
+                "height": 16,
+                "name": "2",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "2",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "2"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 7
+              }
+            ],
+            "height": 16,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Share",
+            "type": "FRAME",
+            "width": 27
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/comment-2-dots-1d4ac2ab.svg",
+                "height": 16,
+                "name": "comment-2-dots",
+                "type": "INSTANCE",
+                "width": 16
+              },
+              {
+                "height": 16,
+                "name": "Reply",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Reply",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Reply"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 30
+              }
+            ],
+            "height": 16,
+            "layout": {
+              "alignItems": "center",
+              "gap": 4,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Comment",
+            "type": "FRAME",
+            "width": 50
+          }
+        ],
+        "height": 16,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Variant4",
+        "type": "COMPONENT",
+        "width": 305
+      },
+      "variantName": "Property 1=Variant4"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "asset": "../assets/thumbs-up-497f38fc.svg",
+                    "height": 24,
+                    "name": "thumbs-up",
+                    "type": "INSTANCE",
+                    "width": 24
+                  },
+                  {
+                    "height": 16,
+                    "name": "24",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "24",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "24"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 14
+                  }
+                ],
+                "component": {
+                  "file": "components/Like-10225_89338.json",
+                  "name": "Like",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 24,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Like",
+                "type": "INSTANCE",
+                "width": 42
+              },
+              {
+                "children": [
+                  {
+                    "asset": "../assets/comment-2-dots-c309f518.svg",
+                    "height": 24,
+                    "name": "comment-2-dots",
+                    "type": "INSTANCE",
+                    "width": 24
+                  },
+                  {
+                    "height": 16,
+                    "name": "10",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "10",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "10"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 14
+                  }
+                ],
+                "component": {
+                  "file": "components/Comments-10225_89339.json",
+                  "name": "Comments",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 24,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Comments",
+                "type": "INSTANCE",
+                "width": 42
+              },
+              {
+                "children": [
+                  {
+                    "asset": "../assets/repeat-c30acaa1.svg",
+                    "height": 24,
+                    "name": "repeat",
+                    "type": "INSTANCE",
+                    "width": 24
+                  },
+                  {
+                    "height": 16,
+                    "name": "3",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "3",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "3"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 7
+                  }
+                ],
+                "component": {
+                  "file": "components/Repost-10225_89340.json",
+                  "name": "Repost",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 24,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Repost",
+                "type": "INSTANCE",
+                "width": 35
+              },
+              {
+                "children": [
+                  {
+                    "asset": "../assets/send-2-c8a43873.svg",
+                    "height": 24,
+                    "name": "send-2",
+                    "type": "INSTANCE",
+                    "width": 24
+                  },
+                  {
+                    "height": 16,
+                    "name": "2",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "2",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.6)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "2"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 7
+                  }
+                ],
+                "component": {
+                  "file": "components/Share-10225_89341.json",
+                  "name": "Share",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 24,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Share",
+                "type": "INSTANCE",
+                "width": 35
+              }
+            ],
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 16,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003203",
+            "type": "FRAME",
+            "width": 265
+          },
+          {
+            "asset": "../assets/comment-alert-a03bff6b.svg",
+            "height": 24,
+            "name": "comment-alert",
+            "type": "INSTANCE",
+            "width": 24
+          }
+        ],
+        "height": 24,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=White",
+        "type": "COMPONENT",
+        "width": 305
+      },
+      "variantName": "Property 1=White"
+    }
+  ]
+}

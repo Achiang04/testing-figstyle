@@ -1,0 +1,304 @@
+{
+  "description": "",
+  "name": "Post",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/monc-7f4e9cf2.png",
+            "height": 24,
+            "name": "MONC",
+            "styles": {
+              "backgroundColor": "[Image Asset: MONC]"
+            },
+            "type": "INSTANCE",
+            "width": 24
+          },
+          {
+            "height": 34,
+            "name": "Aortic Stenosis: Pathophysiology, Diagnosis, and Therapy",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Aortic Stenosis: Pathophysiology, Diagnosis, and Therapy",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "letterSpacing": "0px",
+                  "text": "Aortic Stenosis: Pathophysiology, Diagnosis, and Therapy"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 233
+          },
+          {
+            "asset": "../assets/cross-2758eae0.svg",
+            "height": 24,
+            "name": "cross",
+            "type": "INSTANCE",
+            "width": 24
+          }
+        ],
+        "height": 66,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 16,
+            "left": 16,
+            "right": 16,
+            "top": 16
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Monc",
+        "styles": {
+          "backgroundColor": "#12274D",
+          "borderRadius": 10
+        },
+        "type": "COMPONENT",
+        "width": 345
+      },
+      "variantName": "Property 1=Monc"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/play-20396573.svg",
+            "height": 24,
+            "name": "play",
+            "type": "INSTANCE",
+            "width": 24
+          },
+          {
+            "children": [
+              {
+                "height": 16,
+                "name": "Expert Insight Vol.1",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Expert Insight Vol.1",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "letterSpacing": "0%",
+                      "text": "Expert Insight Vol.1"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 273
+              },
+              {
+                "children": [
+                  {
+                    "absolutePosition": {
+                      "bottom": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0
+                    },
+                    "asset": "../assets/line-11-ee099dec.svg",
+                    "height": 0,
+                    "name": "Line 11",
+                    "type": "VECTOR",
+                    "width": 273
+                  },
+                  {
+                    "absolutePosition": {
+                      "left": 22,
+                      "right": 240,
+                      "top": -5
+                    },
+                    "height": 11,
+                    "name": "Ellipse 107",
+                    "styles": {
+                      "backgroundColor": "#FF382B"
+                    },
+                    "type": "ELLIPSE",
+                    "width": 11
+                  }
+                ],
+                "height": 0,
+                "name": "Frame 1000003090",
+                "type": "FRAME",
+                "width": 273
+              }
+            ],
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "center",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003089",
+            "type": "FRAME",
+            "width": 273
+          }
+        ],
+        "height": 56,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 16,
+            "left": 16,
+            "right": 16,
+            "top": 16
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Audio",
+        "styles": {
+          "backgroundColor": "#12274D",
+          "borderRadius": 10
+        },
+        "type": "COMPONENT",
+        "width": 345
+      },
+      "variantName": "Property 1=Audio"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/pause-9a22b56e.svg",
+            "height": 24,
+            "name": "pause",
+            "type": "INSTANCE",
+            "width": 24
+          },
+          {
+            "children": [
+              {
+                "height": 16,
+                "name": "Expert Insight Vol.1",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Expert Insight Vol.1",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "letterSpacing": "0%",
+                      "text": "Expert Insight Vol.1"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 273
+              },
+              {
+                "children": [
+                  {
+                    "absolutePosition": {
+                      "bottom": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0
+                    },
+                    "asset": "../assets/line-11-ee099dec.svg",
+                    "height": 0,
+                    "name": "Line 11",
+                    "type": "VECTOR",
+                    "width": 273
+                  },
+                  {
+                    "absolutePosition": {
+                      "left": 22,
+                      "right": 240,
+                      "top": -5
+                    },
+                    "height": 11,
+                    "name": "Ellipse 107",
+                    "styles": {
+                      "backgroundColor": "#FF382B"
+                    },
+                    "type": "ELLIPSE",
+                    "width": 11
+                  }
+                ],
+                "height": 0,
+                "name": "Frame 1000003090",
+                "type": "FRAME",
+                "width": 273
+              }
+            ],
+            "height": 24,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "center",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003089",
+            "type": "FRAME",
+            "width": 273
+          }
+        ],
+        "height": 56,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 16,
+            "left": 16,
+            "right": 16,
+            "top": 16
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Variant3",
+        "styles": {
+          "backgroundColor": "#12274D",
+          "borderRadius": 10
+        },
+        "type": "COMPONENT",
+        "width": 345
+      },
+      "variantName": "Property 1=Variant3"
+    }
+  ]
+}

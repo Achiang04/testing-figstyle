@@ -1,0 +1,175 @@
+{
+  "description": "",
+  "name": "Avatar",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "asset": "../assets/ellipse-8-1b5cf005.png",
+            "height": 38,
+            "name": "Ellipse 8",
+            "styles": {
+              "backgroundColor": "[Image Asset: Ellipse 8]"
+            },
+            "type": "ELLIPSE",
+            "width": 38
+          }
+        ],
+        "height": 38,
+        "name": "Property 1=38",
+        "styles": {
+          "backgroundColor": "rgba(255, 255, 255, 0.06)",
+          "borderRadius": 38
+        },
+        "type": "COMPONENT",
+        "width": 38
+      },
+      "variantName": "Property 1=38"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "asset": "../assets/b612_20230806_120839_986-1-ee5a996c.png",
+            "height": 94,
+            "name": "B612_20230806_120839_986 1",
+            "styles": {
+              "backgroundColor": "[Image Asset: B612_20230806_120839_986 1]"
+            },
+            "type": "RECTANGLE",
+            "width": 94
+          }
+        ],
+        "height": 94,
+        "name": "Property 1=94",
+        "type": "COMPONENT",
+        "width": 94
+      },
+      "variantName": "Property 1=94"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "asset": "../assets/avatar-49e891b2.png",
+            "height": 26,
+            "name": "Avatar",
+            "styles": {
+              "backgroundColor": "[Image Asset: Avatar]"
+            },
+            "type": "ELLIPSE",
+            "width": 26
+          }
+        ],
+        "height": 26,
+        "name": "Property 1=26",
+        "type": "COMPONENT",
+        "width": 26
+      },
+      "variantName": "Property 1=26"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 8,
+              "top": 0
+            },
+            "asset": "../assets/avatar-3283113c.png",
+            "height": 16,
+            "name": "Avatar",
+            "styles": {
+              "backgroundColor": "[Image Asset: Avatar]"
+            },
+            "type": "ELLIPSE",
+            "width": 16
+          },
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 4,
+              "top": 0
+            },
+            "asset": "../assets/avatar-263d54fe.png",
+            "height": 16,
+            "name": "Avatar",
+            "styles": {
+              "backgroundColor": "[Image Asset: Avatar]"
+            },
+            "type": "ELLIPSE",
+            "width": 16
+          },
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "asset": "../assets/avatar-1b721154.png",
+            "height": 16,
+            "name": "Avatar",
+            "styles": {
+              "backgroundColor": "[Image Asset: Avatar]"
+            },
+            "type": "ELLIPSE",
+            "width": 16
+          }
+        ],
+        "height": 16,
+        "name": "Property 1=Variant6",
+        "type": "COMPONENT",
+        "width": 16
+      },
+      "variantName": "Property 1=Variant6"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "asset": "../assets/ellipse-2-61889864.png",
+            "height": 122.4,
+            "name": "Ellipse 2",
+            "styles": {
+              "backgroundColor": "[Image Asset: Ellipse 2]"
+            },
+            "type": "ELLIPSE",
+            "width": 120
+          }
+        ],
+        "height": 120,
+        "name": "Property 1=160",
+        "type": "COMPONENT",
+        "width": 120
+      },
+      "variantName": "Property 1=160"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "description": "",
+  "name": "Library",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/svg-e70929dc.svg",
+            "height": 24,
+            "name": "SVG",
+            "type": "FRAME",
+            "width": 24
+          },
+          {
+            "height": 16,
+            "name": "Events",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Events",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Events"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 36
+          }
+        ],
+        "height": 44,
+        "layout": {
+          "alignItems": "center",
+          "gap": 4,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "type": "COMPONENT",
+        "width": 40
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/svg-541d8056.svg",
+            "height": 24,
+            "name": "SVG",
+            "type": "FRAME",
+            "width": 24
+          },
+          {
+            "height": 16,
+            "name": "Events",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Events",
+              "segments": [
+                {
+                  "color": "#F2C94C",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Events"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 36
+          }
+        ],
+        "height": 44,
+        "layout": {
+          "alignItems": "center",
+          "gap": 4,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Selected",
+        "type": "COMPONENT",
+        "width": 40
+      },
+      "variantName": "Property 1=Selected"
+    }
+  ]
+}

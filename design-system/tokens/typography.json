@@ -1,0 +1,210 @@
+{
+  "(N) Body Text/Abstract Text": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 17,
+    "fontStyle": "Regular",
+    "letterSpacing": "0%",
+    "lineHeight": "27.540000915527344px"
+  },
+  "(N) Body Text/Body & Dek Text (B)": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 15,
+    "fontStyle": "Bold",
+    "letterSpacing": "0%",
+    "lineHeight": "AUTO"
+  },
+  "(N) Body Text/Body & Dek Text (R)": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 15,
+    "fontStyle": "Regular",
+    "letterSpacing": "0%",
+    "lineHeight": "AUTO"
+  },
+  "(N) Small Text/Category": {
+    "description": "Author Name",
+    "fontFamily": "Halcom",
+    "fontSize": 11,
+    "fontStyle": "Regular",
+    "letterSpacing": "0.8799999952316284px",
+    "lineHeight": "AUTO"
+  },
+  "(N) Small Text/Filter": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 13,
+    "fontStyle": "SemiBold",
+    "letterSpacing": "0px",
+    "lineHeight": "AUTO"
+  },
+  "(N) Small Text/Meta Bold": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 12,
+    "fontStyle": "Bold",
+    "letterSpacing": "0%",
+    "lineHeight": "AUTO"
+  },
+  "(N) Small Text/Meta Regular": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 12,
+    "fontStyle": "Regular",
+    "letterSpacing": "0%",
+    "lineHeight": "AUTO"
+  },
+  "Account & NPI / Form heading": {
+    "description": "",
+    "fontFamily": "Newsreader",
+    "fontSize": 26,
+    "fontStyle": "SemiBold",
+    "letterSpacing": "0%",
+    "lineHeight": "30px"
+  },
+  "Account & NPI / Form introduction": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 13,
+    "fontStyle": "Regular",
+    "letterSpacing": "0%",
+    "lineHeight": "19px"
+  },
+  "Account & NPI / Help body": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 12,
+    "fontStyle": "Regular",
+    "letterSpacing": "0%",
+    "lineHeight": "17px"
+  },
+  "Account & NPI / Help overline": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 12,
+    "fontStyle": "Bold",
+    "letterSpacing": "0.6000000238418579px",
+    "lineHeight": "16px"
+  },
+  "Account & NPI / Help title": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 15,
+    "fontStyle": "Bold",
+    "letterSpacing": "0%",
+    "lineHeight": "20px"
+  },
+  "Account & NPI / Navigation title": {
+    "description": "",
+    "fontFamily": "Newsreader",
+    "fontSize": 26,
+    "fontStyle": "SemiBold",
+    "letterSpacing": "0%",
+    "lineHeight": "32px"
+  },
+  "Account & NPI / Row title": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 17,
+    "fontStyle": "Bold",
+    "letterSpacing": "0%",
+    "lineHeight": "22px"
+  },
+  "Account & NPI / Supporting text": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 12,
+    "fontStyle": "Regular",
+    "letterSpacing": "0%",
+    "lineHeight": "16px"
+  },
+  "Account & NPI / Verification section label": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 11,
+    "fontStyle": "Regular",
+    "letterSpacing": "1px",
+    "lineHeight": "14px"
+  },
+  "Big Text/Card Title": {
+    "description": "",
+    "fontFamily": "Newsreader",
+    "fontSize": 22,
+    "fontStyle": "SemiBold",
+    "letterSpacing": "-0.13199999928474426px",
+    "lineHeight": "27.280000686645508px"
+  },
+  "Big Text/Head Title": {
+    "description": "",
+    "fontFamily": "Newsreader",
+    "fontSize": 30,
+    "fontStyle": "SemiBold",
+    "letterSpacing": "0%",
+    "lineHeight": "35px"
+  },
+  "Big Text/Screen Title": {
+    "description": "",
+    "fontFamily": "Newsreader",
+    "fontSize": 26,
+    "fontStyle": "Medium",
+    "letterSpacing": "0%",
+    "lineHeight": "AUTO"
+  },
+  "Big Text/Section Title": {
+    "description": "",
+    "fontFamily": "Newsreader",
+    "fontSize": 22,
+    "fontStyle": "SemiBold",
+    "letterSpacing": "-1.5%",
+    "lineHeight": "AUTO"
+  },
+  "Button Small": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 11,
+    "fontStyle": "Bold",
+    "letterSpacing": "0%",
+    "lineHeight": "AUTO"
+  },
+  "Button/Button": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 15,
+    "fontStyle": "SemiBold",
+    "letterSpacing": "0%",
+    "lineHeight": "AUTO"
+  },
+  "Button/Tab & Emphasis": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 17,
+    "fontStyle": "SemiBold",
+    "letterSpacing": "0%",
+    "lineHeight": "AUTO"
+  },
+  "Info Text": {
+    "description": "",
+    "fontFamily": "Hanken Grotesk",
+    "fontSize": 10,
+    "fontStyle": "Regular",
+    "letterSpacing": "0%",
+    "lineHeight": "AUTO"
+  },
+  "LOGO/Big": {
+    "description": "",
+    "fontFamily": "Outfit",
+    "fontSize": 60,
+    "fontStyle": "Medium",
+    "letterSpacing": "0%",
+    "lineHeight": "AUTO"
+  },
+  "LOGO/Small": {
+    "description": "",
+    "fontFamily": "Outfit",
+    "fontSize": 28,
+    "fontStyle": "Medium",
+    "letterSpacing": "0%",
+    "lineHeight": "AUTO"
+  }
+}

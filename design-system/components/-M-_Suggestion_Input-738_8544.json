@@ -1,0 +1,92 @@
+{
+  "description": "",
+  "name": "(M) Suggestion Input",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 40,
+            "name": "Do you have any other suggestions or feedback to make the application better?",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Do you have any other suggestions or feedback to make the application better?",
+              "segments": [
+                {
+                  "color": "#000000",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Do you have any other suggestions or feedback to make the application better?"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 343
+          },
+          {
+            "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 165,
+                  "left": 17,
+                  "right": 21,
+                  "top": 15
+                },
+                "height": 20,
+                "name": "Email",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Email",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Email"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 310
+              }
+            ],
+            "component": {
+              "file": "components/Suggestion_Input-738_8541.json",
+              "name": "Suggestion Input",
+              "properties": {}
+            },
+            "height": 200,
+            "name": "Suggestion Input",
+            "type": "INSTANCE",
+            "width": 348
+          }
+        ],
+        "height": 266,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 10,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "(M) Suggestion Input",
+        "type": "COMPONENT",
+        "width": 396
+      },
+      "variantName": "(M) Suggestion Input"
+    }
+  ]
+}

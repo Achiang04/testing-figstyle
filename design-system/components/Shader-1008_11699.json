@@ -1,0 +1,31 @@
+{
+  "description": "",
+  "name": "Shader",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "asset": "../assets/rectangle-11-3f4fde04.svg",
+            "height": 852,
+            "name": "Rectangle 11",
+            "type": "VECTOR",
+            "width": 393
+          }
+        ],
+        "height": 852,
+        "name": "Shader",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Shader"
+    }
+  ]
+}

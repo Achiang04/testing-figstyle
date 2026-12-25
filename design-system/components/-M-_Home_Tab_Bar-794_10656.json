@@ -1,0 +1,280 @@
+{
+  "description": "",
+  "name": "(M) Home Tab Bar",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "height": 22,
+                        "name": "For You",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "For You",
+                          "segments": [
+                            {
+                              "color": "#FFFFFF",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 17,
+                              "fontWeight": 600,
+                              "letterSpacing": "0%",
+                              "text": "For You"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 59
+                      },
+                      {
+                        "height": 3,
+                        "name": "Rectangle 9",
+                        "styles": {
+                          "backgroundColor": "#F2C94C",
+                          "borderRadius": 5
+                        },
+                        "type": "RECTANGLE",
+                        "width": 59
+                      }
+                    ],
+                    "height": 33,
+                    "layout": {
+                      "alignItems": "flex-start",
+                      "gap": 8,
+                      "horizontalSizing": "HUG",
+                      "justifyContent": "flex-start",
+                      "mode": "COLUMN",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "HUG",
+                      "wrap": false
+                    },
+                    "name": "Frame 1000002968",
+                    "type": "FRAME",
+                    "width": 59
+                  },
+                  {
+                    "children": [
+                      {
+                        "height": 22,
+                        "name": "Featured",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Featured",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.8)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 17,
+                              "fontWeight": 600,
+                              "letterSpacing": "0%",
+                              "text": "Featured"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 69
+                      },
+                      {
+                        "height": 3,
+                        "name": "Rectangle 10",
+                        "styles": {
+                          "borderRadius": 5
+                        },
+                        "type": "RECTANGLE",
+                        "width": 69
+                      }
+                    ],
+                    "height": 33,
+                    "layout": {
+                      "alignItems": "flex-start",
+                      "gap": 8,
+                      "horizontalSizing": "HUG",
+                      "justifyContent": "flex-start",
+                      "mode": "COLUMN",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "HUG",
+                      "wrap": false
+                    },
+                    "name": "Frame 1000002967",
+                    "type": "FRAME",
+                    "width": 69
+                  },
+                  {
+                    "children": [
+                      {
+                        "height": 22,
+                        "name": "Following",
+                        "type": "TEXT",
+                        "typography": {
+                          "characters": "Following",
+                          "segments": [
+                            {
+                              "color": "rgba(255, 255, 255, 0.8)",
+                              "fontFamily": "Hanken Grotesk",
+                              "fontSize": 17,
+                              "fontWeight": 600,
+                              "letterSpacing": "0%",
+                              "text": "Following"
+                            }
+                          ],
+                          "textAlign": "left"
+                        },
+                        "width": 73
+                      },
+                      {
+                        "height": 3,
+                        "name": "Rectangle 10",
+                        "styles": {
+                          "borderRadius": 5
+                        },
+                        "type": "RECTANGLE",
+                        "width": 73
+                      }
+                    ],
+                    "height": 33,
+                    "layout": {
+                      "alignItems": "flex-start",
+                      "gap": 8,
+                      "horizontalSizing": "HUG",
+                      "justifyContent": "flex-start",
+                      "mode": "COLUMN",
+                      "padding": {
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "verticalSizing": "HUG",
+                      "wrap": false
+                    },
+                    "name": "Frame 1000002971",
+                    "type": "FRAME",
+                    "width": 73
+                  }
+                ],
+                "height": 33,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 16,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000003028",
+                "type": "FRAME",
+                "width": 226
+              },
+              {
+                "children": [
+                  {
+                    "asset": "../assets/plus-rec-2b296820.svg",
+                    "height": 24,
+                    "name": "plus-rec",
+                    "type": "INSTANCE",
+                    "width": 24
+                  },
+                  {
+                    "asset": "../assets/lucide-settings-2-b273e793.svg",
+                    "height": 24,
+                    "name": "lucide/settings-2",
+                    "type": "FRAME",
+                    "width": 24
+                  },
+                  {
+                    "asset": "../assets/svg-e00a7a91.svg",
+                    "height": 23,
+                    "name": "SVG",
+                    "type": "FRAME",
+                    "width": 23
+                  }
+                ],
+                "height": 33,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 16,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "FILL",
+                  "wrap": false
+                },
+                "name": "Icon Stack",
+                "type": "FRAME",
+                "width": 103
+              }
+            ],
+            "height": 33,
+            "layout": {
+              "alignItems": "center",
+              "gap": 16,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003027",
+            "type": "FRAME",
+            "width": 345
+          }
+        ],
+        "height": 57,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-end",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "(M) Home Tab Bar",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "(M) Home Tab Bar"
+    }
+  ]
+}

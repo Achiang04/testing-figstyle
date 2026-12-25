@@ -1,0 +1,116 @@
+{
+  "description": "",
+  "name": "(M) Rating",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Was the application easy to use?",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Was the application easy to use?",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Was the application easy to use?"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 343
+              },
+              {
+                "asset": "../assets/star-bf4540f9.svg",
+                "height": 32,
+                "name": "star",
+                "type": "INSTANCE",
+                "width": 32
+              },
+              {
+                "asset": "../assets/star-bf4540f9.svg",
+                "height": 32,
+                "name": "star",
+                "type": "INSTANCE",
+                "width": 32
+              },
+              {
+                "asset": "../assets/star-bf4540f9.svg",
+                "height": 32,
+                "name": "star",
+                "type": "INSTANCE",
+                "width": 32
+              },
+              {
+                "asset": "../assets/star-bf4540f9.svg",
+                "height": 32,
+                "name": "star",
+                "type": "INSTANCE",
+                "width": 32
+              },
+              {
+                "asset": "../assets/star-bf4540f9.svg",
+                "height": 32,
+                "name": "star",
+                "type": "INSTANCE",
+                "width": 32
+              }
+            ],
+            "component": {
+              "file": "components/Rating-738_8531.json",
+              "name": "Rating",
+              "properties": {}
+            },
+            "height": 68,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 16,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Rating",
+            "type": "INSTANCE",
+            "width": 343
+          }
+        ],
+        "height": 92,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 0,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "(M) Rating",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "(M) Rating"
+    }
+  ]
+}

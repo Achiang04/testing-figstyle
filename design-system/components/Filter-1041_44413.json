@@ -1,0 +1,438 @@
+{
+  "description": "",
+  "name": "Filter",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 17,
+            "name": "Last 14 days",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Last 14 days",
+              "segments": [
+                {
+                  "color": "#FFFFFF",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "letterSpacing": "0px",
+                  "text": "Last 14 days"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 74
+          }
+        ],
+        "height": 33,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "HUG",
+          "justifyContent": "center",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 8,
+            "left": 16,
+            "right": 16,
+            "top": 8
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Filter Selected",
+        "styles": {
+          "backgroundColor": "#1E6BE6",
+          "borderRadius": 16
+        },
+        "type": "COMPONENT",
+        "width": 106
+      },
+      "variantName": "Property 1=Filter Selected"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 16,
+            "name": "Following ✓",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Following ✓",
+              "segments": [
+                {
+                  "color": "#FFFFFF",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Following ✓"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 65
+          }
+        ],
+        "height": 24,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "HUG",
+          "justifyContent": "center",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 4,
+            "left": 16,
+            "right": 16,
+            "top": 4
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Followed",
+        "styles": {
+          "backgroundColor": "rgba(242, 201, 76, 0.2)",
+          "border": "1px solid #F2C94C",
+          "borderRadius": 16
+        },
+        "type": "COMPONENT",
+        "width": 97
+      },
+      "variantName": "Property 1=Followed"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 17,
+            "name": "Select Article",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Select Article",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Halcom",
+                  "fontSize": 14,
+                  "fontWeight": 400,
+                  "letterSpacing": "-2%",
+                  "text": "Select Article"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 90
+          },
+          {
+            "asset": "../assets/arrow-0dff8a3e.svg",
+            "height": 16,
+            "name": "Arrow",
+            "type": "INSTANCE",
+            "width": 16
+          }
+        ],
+        "height": 33,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "HUG",
+          "justifyContent": "center",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 8,
+            "left": 16,
+            "right": 8,
+            "top": 8
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Dropdown Selected",
+        "styles": {
+          "backgroundColor": "#F2C94C",
+          "borderRadius": 8
+        },
+        "type": "COMPONENT",
+        "width": 138
+      },
+      "variantName": "Property 1=Dropdown Selected"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 17,
+            "name": "Top Journals",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Top Journals",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "letterSpacing": "0px",
+                  "text": "Top Journals"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 77
+          }
+        ],
+        "height": 33,
+        "layout": {
+          "alignItems": "center",
+          "gap": 4,
+          "horizontalSizing": "HUG",
+          "justifyContent": "center",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 8,
+            "left": 16,
+            "right": 16,
+            "top": 8
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Filter",
+        "styles": {
+          "border": "1px solid rgba(255, 255, 255, 0.1)",
+          "borderRadius": 16
+        },
+        "type": "COMPONENT",
+        "width": 109
+      },
+      "variantName": "Property 1=Filter"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 17,
+            "name": "Select Article",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Select Article",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.6)",
+                  "fontFamily": "Halcom",
+                  "fontSize": 14,
+                  "fontWeight": 400,
+                  "letterSpacing": "-2%",
+                  "text": "Select Article"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 90
+          },
+          {
+            "asset": "../assets/arrow-f8d4d27c.svg",
+            "height": 16,
+            "name": "Arrow",
+            "type": "INSTANCE",
+            "width": 16
+          }
+        ],
+        "height": 33,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "HUG",
+          "justifyContent": "center",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 8,
+            "left": 16,
+            "right": 8,
+            "top": 8
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=W/ Dropdown",
+        "styles": {
+          "backgroundColor": "#12274D",
+          "borderRadius": 8
+        },
+        "type": "COMPONENT",
+        "width": 138
+      },
+      "variantName": "Property 1=W/ Dropdown"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/svg-247ecc62.png",
+            "height": 13,
+            "name": "SVG",
+            "styles": {
+              "backgroundColor": "[Image Asset: SVG]"
+            },
+            "type": "FRAME",
+            "width": 13
+          },
+          {
+            "height": 17,
+            "name": "Add",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Add",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "letterSpacing": "0px",
+                  "text": "Add"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 24
+          }
+        ],
+        "height": 31,
+        "layout": {
+          "alignItems": "center",
+          "gap": 6,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 6,
+            "left": 12,
+            "right": 12,
+            "top": 6
+          },
+          "verticalSizing": "FIXED",
+          "wrap": false
+        },
+        "name": "Property 1=Topic",
+        "styles": {
+          "border": "1px solid rgba(255, 255, 255, 0.32)",
+          "borderRadius": 999
+        },
+        "type": "COMPONENT",
+        "width": 69
+      },
+      "variantName": "Property 1=Topic"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/svg-247ecc62.png",
+            "height": 15,
+            "name": "SVG",
+            "styles": {
+              "backgroundColor": "[Image Asset: SVG]"
+            },
+            "type": "FRAME",
+            "width": 15
+          },
+          {
+            "height": 17,
+            "name": "Valvular Disease",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Valvular Disease",
+              "segments": [
+                {
+                  "color": "#FFFFFF",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 13,
+                  "fontWeight": 500,
+                  "letterSpacing": "0%",
+                  "text": "Valvular Disease"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 97
+          },
+          {
+            "children": [
+              {
+                "height": 17,
+                "name": "×",
+                "styles": {
+                  "opacity": 0.6
+                },
+                "type": "TEXT",
+                "typography": {
+                  "characters": "×",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 13,
+                      "fontWeight": 500,
+                      "letterSpacing": "0%",
+                      "text": "×"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 8
+              }
+            ],
+            "height": 17,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 0,
+              "horizontalSizing": "HUG",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 2,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Margin",
+            "type": "FRAME",
+            "width": 10
+          }
+        ],
+        "height": 31,
+        "layout": {
+          "alignItems": "center",
+          "gap": 6,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 6,
+            "left": 9,
+            "right": 12,
+            "top": 6
+          },
+          "verticalSizing": "FIXED",
+          "wrap": false
+        },
+        "name": "Property 1=Topic Removable",
+        "styles": {
+          "border": "1px solid rgba(255, 255, 255, 0.22)",
+          "borderRadius": 999
+        },
+        "type": "COMPONENT",
+        "width": 157
+      },
+      "variantName": "Property 1=Topic Removable"
+    }
+  ]
+}

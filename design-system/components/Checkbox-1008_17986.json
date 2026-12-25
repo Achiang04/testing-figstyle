@@ -1,0 +1,60 @@
+{
+  "description": "",
+  "name": "Checkbox",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/checkbox-45c6e88e.svg",
+            "height": 16,
+            "name": "Checkbox",
+            "type": "INSTANCE",
+            "width": 16
+          },
+          {
+            "height": 20,
+            "name": "Collection Name A",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Collection Name A",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Collection Name A"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 369
+          }
+        ],
+        "height": 44,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 24,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Checkbox",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Checkbox"
+    }
+  ]
+}

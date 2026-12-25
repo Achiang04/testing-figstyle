@@ -1,0 +1,270 @@
+{
+  "description": "",
+  "name": "(M) Text",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 17,
+            "name": "KEY POINTS",
+            "type": "TEXT",
+            "typography": {
+              "characters": "KEY POINTS",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.6)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "letterSpacing": "0px",
+                  "text": "KEY POINTS"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 31,
+                  "left": 0,
+                  "right": 339,
+                  "top": 8
+                },
+                "height": 6,
+                "name": "Background",
+                "styles": {
+                  "backgroundColor": "#25E9FF",
+                  "borderRadius": 3
+                },
+                "type": "RECTANGLE",
+                "width": 6
+              },
+              {
+                "absolutePosition": {
+                  "bottom": 3,
+                  "left": 16,
+                  "right": 37,
+                  "top": 2
+                },
+                "height": 40,
+                "name": "No significant difference in the composite of death or disabling stroke at five years.",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "No significant difference in the composite of\ndeath or disabling stroke at five years.",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "No significant difference in the composite of\ndeath or disabling stroke at five years."
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 292
+              }
+            ],
+            "height": 45,
+            "name": "Item",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 31,
+                  "left": 0,
+                  "right": 339,
+                  "top": 8
+                },
+                "height": 6,
+                "name": "Background",
+                "styles": {
+                  "backgroundColor": "#25E9FF",
+                  "borderRadius": 3
+                },
+                "type": "RECTANGLE",
+                "width": 6
+              },
+              {
+                "absolutePosition": {
+                  "bottom": 3,
+                  "left": 16,
+                  "right": 2,
+                  "top": 2
+                },
+                "height": 40,
+                "name": "Durable valve hemodynamics with low structural deterioration in both arms.",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Durable valve hemodynamics with low structural\ndeterioration in both arms.",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Durable valve hemodynamics with low structural\ndeterioration in both arms."
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 327
+              }
+            ],
+            "height": 45,
+            "name": "Item",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "absolutePosition": {
+                  "bottom": 31,
+                  "left": 0,
+                  "right": 339,
+                  "top": 8
+                },
+                "height": 6,
+                "name": "Background",
+                "styles": {
+                  "backgroundColor": "#25E9FF",
+                  "borderRadius": 3
+                },
+                "type": "RECTANGLE",
+                "width": 6
+              },
+              {
+                "absolutePosition": {
+                  "bottom": 3,
+                  "left": 16,
+                  "right": 4,
+                  "top": 2
+                },
+                "height": 40,
+                "name": "Permanent pacemaker implantation remained more frequent after the transcatheter approach.",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Permanent pacemaker implantation remained\nmore frequent after the transcatheter approach.",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Permanent pacemaker implantation remained\nmore frequent after the transcatheter approach."
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 325
+              }
+            ],
+            "height": 45,
+            "name": "Item",
+            "type": "FRAME",
+            "width": 345
+          }
+        ],
+        "height": 192,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Abstract (small)",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Abstract (small)"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 17,
+            "name": "Title",
+            "type": "TEXT",
+            "typography": {
+              "characters": "ABSTRACT",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.6)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "letterSpacing": "0px",
+                  "text": "ABSTRACT"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 345
+          },
+          {
+            "height": 221,
+            "name": "Body",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Among low-risk patients with severe aortic\nstenosis randomized to transcatheter or\nsurgical valve replacement, five-year all-\ncause mortality and disabling stroke\nremained statistically non-inferior between\nthe two arms. Valve hemodynamics stayed\ndurable, and rates of structural valve\ndeterioration were low in both groups.",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 17,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "lineHeight": "28px",
+                  "text": "Among low-risk patients with severe aortic\nstenosis randomized to transcatheter or\nsurgical valve replacement, five-year all-\ncause mortality and disabling stroke\nremained statistically non-inferior between\nthe two arms. Valve hemodynamics stayed\ndurable, and rates of structural valve\ndeterioration were low in both groups."
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 345
+          }
+        ],
+        "height": 270,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Regular + See more",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Regular + See more"
+    }
+  ]
+}

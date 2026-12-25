@@ -1,0 +1,188 @@
+{
+  "description": "",
+  "name": "(M) Card Media Big",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/media-12977b04.png",
+            "height": 294,
+            "name": "Media",
+            "styles": {
+              "backgroundColor": "[Image Asset: Media]"
+            },
+            "type": "INSTANCE",
+            "width": 393
+          }
+        ],
+        "height": 310,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=BIG",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=BIG"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/media-fc0031c9.png",
+                "height": 258,
+                "name": "Media",
+                "styles": {
+                  "backgroundColor": "[Image Asset: Media]"
+                },
+                "type": "INSTANCE",
+                "width": 345
+              }
+            ],
+            "height": 258,
+            "layout": {
+              "alignItems": "center",
+              "gap": 16,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003094",
+            "type": "FRAME",
+            "width": 345
+          }
+        ],
+        "height": 274,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=w/ padding",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=w/ padding"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/media-fc0031c9.png",
+            "height": 258,
+            "name": "Media",
+            "styles": {
+              "backgroundColor": "[Image Asset: Media]"
+            },
+            "type": "INSTANCE",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "height": 100,
+                "name": "Title",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Borem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Borem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos."
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 345
+              }
+            ],
+            "component": {
+              "file": "components/Text-933_22678.json",
+              "name": "Text",
+              "properties": {
+                "Property 1": "Body Text"
+              }
+            },
+            "height": 100,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "HUG",
+              "justifyContent": "center",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Text",
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 390,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Media + Text",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Media + Text"
+    }
+  ]
+}

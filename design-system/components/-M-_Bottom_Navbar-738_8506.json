@@ -1,0 +1,351 @@
+{
+  "description": "",
+  "name": "(M) Bottom Navbar",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "asset": "../assets/svg-fabfb404.svg",
+                    "height": 24,
+                    "name": "SVG",
+                    "type": "FRAME",
+                    "width": 24
+                  },
+                  {
+                    "height": 16,
+                    "name": "Home",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Home",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Home"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 40
+                  }
+                ],
+                "component": {
+                  "file": "components/Home-1038_17125.json",
+                  "name": "Home",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 44,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Home",
+                "type": "INSTANCE",
+                "width": 40
+              },
+              {
+                "children": [
+                  {
+                    "asset": "../assets/svg-087b9860.svg",
+                    "height": 24,
+                    "name": "SVG",
+                    "type": "FRAME",
+                    "width": 24
+                  },
+                  {
+                    "height": 16,
+                    "name": "Browse",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Browse",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Browse"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 40
+                  }
+                ],
+                "component": {
+                  "file": "components/Event-5202_33094.json",
+                  "name": "Event",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 44,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Event",
+                "type": "INSTANCE",
+                "width": 40
+              },
+              {
+                "children": [
+                  {
+                    "asset": "../assets/svg-e70929dc.svg",
+                    "height": 24,
+                    "name": "SVG",
+                    "type": "FRAME",
+                    "width": 24
+                  },
+                  {
+                    "height": 16,
+                    "name": "Events",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Events",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Events"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 36
+                  }
+                ],
+                "component": {
+                  "file": "components/Library-1038_22468.json",
+                  "name": "Library",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 44,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Library",
+                "type": "INSTANCE",
+                "width": 40
+              },
+              {
+                "children": [
+                  {
+                    "asset": "../assets/svg-f2de8334.svg",
+                    "height": 24,
+                    "name": "SVG",
+                    "type": "FRAME",
+                    "width": 24
+                  },
+                  {
+                    "height": 16,
+                    "name": "Library",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Library",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Library"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 60
+                  }
+                ],
+                "component": {
+                  "file": "components/MoNC_Air-1038_24776.json",
+                  "name": "MoNC Air",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 44,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "MoNC Air",
+                "type": "INSTANCE",
+                "width": 40
+              },
+              {
+                "children": [
+                  {
+                    "asset": "../assets/svg-145818b7.svg",
+                    "height": 24,
+                    "name": "SVG",
+                    "type": "FRAME",
+                    "width": 24
+                  },
+                  {
+                    "height": 16,
+                    "name": "Users",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Users",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 12,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Users"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 40
+                  }
+                ],
+                "component": {
+                  "file": "components/Users-1038_26385.json",
+                  "name": "Users",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 44,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Users",
+                "type": "INSTANCE",
+                "width": 40
+              }
+            ],
+            "component": {
+              "file": "components/Bottom_Navbar-1059_28396.json",
+              "name": "Bottom Navbar",
+              "properties": {
+                "Property 1": "5 Tabs"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 37,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "space-between",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Bottom Navbar",
+            "type": "INSTANCE",
+            "width": 338.6
+          }
+        ],
+        "height": 76,
+        "layout": {
+          "alignItems": "center",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 16
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "(M) Bottom Navbar",
+        "styles": {
+          "backgroundColor": "#08142C"
+        },
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "(M) Bottom Navbar"
+    }
+  ]
+}

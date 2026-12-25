@@ -1,0 +1,128 @@
+{
+  "description": "",
+  "name": "Wireframe",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "height": 50,
+            "name": "Rectangle 1",
+            "styles": {
+              "backgroundColor": "#FFFFFF",
+              "border": "1px solid #000000",
+              "borderRadius": 10
+            },
+            "type": "RECTANGLE",
+            "width": 350
+          },
+          {
+            "absolutePosition": {
+              "bottom": 15,
+              "left": 16,
+              "right": 16,
+              "top": 15
+            },
+            "height": 20,
+            "name": "Email",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Email",
+              "segments": [
+                {
+                  "color": "#000000",
+                  "fontFamily": "Outfit",
+                  "fontSize": 16,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Email"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 318
+          }
+        ],
+        "height": 50,
+        "name": "Property 1=Input",
+        "type": "COMPONENT",
+        "width": 350
+      },
+      "variantName": "Property 1=Input"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0
+            },
+            "height": 50,
+            "name": "Rectangle 1",
+            "styles": {
+              "backgroundColor": "#FFFFFF",
+              "border": "1px solid #000000",
+              "borderRadius": 10
+            },
+            "type": "RECTANGLE",
+            "width": 350
+          },
+          {
+            "absolutePosition": {
+              "bottom": 15,
+              "left": 57,
+              "right": 21,
+              "top": 15
+            },
+            "height": 20,
+            "name": "Search",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Search",
+              "segments": [
+                {
+                  "color": "#D9D9D9",
+                  "fontFamily": "Outfit",
+                  "fontSize": 16,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Search"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 272.3
+          },
+          {
+            "absolutePosition": {
+              "bottom": 13,
+              "left": 17,
+              "right": 309,
+              "top": 13
+            },
+            "asset": "../assets/search-eef904a8.svg",
+            "height": 24,
+            "name": "search",
+            "type": "INSTANCE",
+            "width": 24
+          }
+        ],
+        "height": 50,
+        "name": "Property 1=Search",
+        "type": "COMPONENT",
+        "width": 350
+      },
+      "variantName": "Property 1=Search"
+    }
+  ]
+}

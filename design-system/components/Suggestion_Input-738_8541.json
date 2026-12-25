@@ -1,0 +1,60 @@
+{
+  "description": "",
+  "name": "Suggestion Input",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "absolutePosition": {
+              "bottom": 0,
+              "left": 0,
+              "right": 1,
+              "top": 0
+            },
+            "height": 201,
+            "name": "Rectangle 1",
+            "styles": {
+              "border": "1px solid rgba(255, 255, 255, 0.2)",
+              "borderRadius": 10
+            },
+            "type": "RECTANGLE",
+            "width": 347
+          },
+          {
+            "absolutePosition": {
+              "bottom": 166,
+              "left": 17,
+              "right": 21,
+              "top": 15
+            },
+            "height": 20,
+            "name": "Email",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Email",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.6)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Email"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 310
+          }
+        ],
+        "height": 201,
+        "name": "Suggestion Input",
+        "type": "COMPONENT",
+        "width": 348
+      },
+      "variantName": "Suggestion Input"
+    }
+  ]
+}

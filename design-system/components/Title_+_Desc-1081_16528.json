@@ -1,0 +1,142 @@
+{
+  "description": "",
+  "name": "Title + Desc",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 20,
+            "name": "Dates",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Dates",
+              "segments": [
+                {
+                  "color": "#FFFFFF",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 700,
+                  "letterSpacing": "0%",
+                  "text": "Dates"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 39
+          },
+          {
+            "height": 40,
+            "name": "Rorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Rorem ipsum dolor sit amet, consectetur adipiscing elit.",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.6)",
+                  "fontFamily": "Outfit",
+                  "fontSize": 16,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Rorem ipsum dolor sit amet, consectetur adipiscing elit."
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 355
+          }
+        ],
+        "height": 92,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Colored",
+        "styles": {
+          "backgroundColor": "#FFFFFF"
+        },
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Colored"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 20,
+            "name": "Dates",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Dates",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 15,
+                  "fontWeight": 700,
+                  "letterSpacing": "0%",
+                  "text": "Dates"
+                }
+              ],
+              "textAlign": "center"
+            },
+            "width": 39
+          },
+          {
+            "height": 40,
+            "name": "Rorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Rorem ipsum dolor sit amet, consectetur adipiscing elit.",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.8)",
+                  "fontFamily": "Outfit",
+                  "fontSize": 16,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Rorem ipsum dolor sit amet, consectetur adipiscing elit."
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 355
+          }
+        ],
+        "height": 84,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=White",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=White"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "description": "",
+  "name": "Repost",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/repeat-30808a60.svg",
+            "height": 24,
+            "name": "repeat",
+            "type": "INSTANCE",
+            "width": 24
+          },
+          {
+            "height": 16,
+            "name": "3",
+            "type": "TEXT",
+            "typography": {
+              "characters": "3",
+              "segments": [
+                {
+                  "color": "#FFFFFF",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "3"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 7
+          }
+        ],
+        "height": 24,
+        "layout": {
+          "alignItems": "center",
+          "gap": 4,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "type": "COMPONENT",
+        "width": 35
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/repeat-dfc638cf.svg",
+            "height": 16,
+            "name": "repeat",
+            "type": "INSTANCE",
+            "width": 16
+          },
+          {
+            "height": 16,
+            "name": "3",
+            "type": "TEXT",
+            "typography": {
+              "characters": "3",
+              "segments": [
+                {
+                  "color": "#FFFFFF",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "3"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 7
+          }
+        ],
+        "height": 16,
+        "layout": {
+          "alignItems": "center",
+          "gap": 4,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Small",
+        "type": "COMPONENT",
+        "width": 27
+      },
+      "variantName": "Property 1=Small"
+    }
+  ]
+}

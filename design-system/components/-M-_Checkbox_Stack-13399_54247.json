@@ -1,0 +1,488 @@
+{
+  "description": "",
+  "name": "(M) Checkbox Stack",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "asset": "../assets/checkbox-45c6e88e.svg",
+                    "height": 16,
+                    "name": "Checkbox",
+                    "type": "INSTANCE",
+                    "width": 16
+                  },
+                  {
+                    "height": 20,
+                    "name": "Collection Name A",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Library Name A",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Library Name A"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 321
+                  }
+                ],
+                "component": {
+                  "file": "components/Checkbox-1008_17986.json",
+                  "name": "Checkbox",
+                  "properties": {}
+                },
+                "height": 44,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 24,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Checkbox",
+                "type": "INSTANCE",
+                "width": 345
+              }
+            ],
+            "component": {
+              "file": "components/-M-_Checkbox_+_Button-1008_18761.json",
+              "name": "(M) Checkbox + Button",
+              "properties": {}
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 24,
+                "right": 24,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "(M) Checkbox + Button",
+            "type": "INSTANCE",
+            "width": 393
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "asset": "../assets/checkbox-45c6e88e.svg",
+                    "height": 16,
+                    "name": "Checkbox",
+                    "type": "INSTANCE",
+                    "width": 16
+                  },
+                  {
+                    "height": 20,
+                    "name": "Collection Name A",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Library Name B",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Library Name B"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 321
+                  }
+                ],
+                "component": {
+                  "file": "components/Checkbox-1008_17986.json",
+                  "name": "Checkbox",
+                  "properties": {}
+                },
+                "height": 44,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 24,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Checkbox",
+                "type": "INSTANCE",
+                "width": 345
+              }
+            ],
+            "component": {
+              "file": "components/-M-_Checkbox_+_Button-1008_18761.json",
+              "name": "(M) Checkbox + Button",
+              "properties": {}
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 24,
+                "right": 24,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "(M) Checkbox + Button",
+            "type": "INSTANCE",
+            "width": 393
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "asset": "../assets/checkbox-45c6e88e.svg",
+                    "height": 16,
+                    "name": "Checkbox",
+                    "type": "INSTANCE",
+                    "width": 16
+                  },
+                  {
+                    "height": 20,
+                    "name": "Collection Name A",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Library Name C",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Library Name C"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 321
+                  }
+                ],
+                "component": {
+                  "file": "components/Checkbox-1008_17986.json",
+                  "name": "Checkbox",
+                  "properties": {}
+                },
+                "height": 44,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 24,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Checkbox",
+                "type": "INSTANCE",
+                "width": 345
+              }
+            ],
+            "component": {
+              "file": "components/-M-_Checkbox_+_Button-1008_18761.json",
+              "name": "(M) Checkbox + Button",
+              "properties": {}
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 24,
+                "right": 24,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "(M) Checkbox + Button",
+            "type": "INSTANCE",
+            "width": 393
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "asset": "../assets/lucide-plus-ba7fb49c.svg",
+                    "height": 24,
+                    "name": "lucide/plus",
+                    "type": "FRAME",
+                    "width": 24
+                  },
+                  {
+                    "height": 20,
+                    "name": "Create New Collection",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Create New Collection",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Create New Collection"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 152
+                  }
+                ],
+                "component": {
+                  "file": "components/Button_Text-1008_20921.json",
+                  "name": "Button Text",
+                  "properties": {
+                    "Property 1": "Regular"
+                  }
+                },
+                "height": 24,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Button Text",
+                "type": "INSTANCE",
+                "width": 345
+              }
+            ],
+            "component": {
+              "file": "components/-M-_Button_Text-1081_15731.json",
+              "name": "(M) Button Text",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 40,
+            "layout": {
+              "alignItems": "center",
+              "gap": 0,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 16,
+                "left": 24,
+                "right": 24,
+                "top": 0
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "(M) Button Text",
+            "type": "INSTANCE",
+            "width": 393
+          }
+        ],
+        "height": 172,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 0,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/iconempty-ac36bc0e.svg",
+                "height": 64,
+                "name": "IconEmpty",
+                "type": "FRAME",
+                "width": 64
+              },
+              {
+                "children": [
+                  {
+                    "height": 22,
+                    "name": "No Library Create",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "No Library Create",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Newsreader",
+                          "fontSize": 22,
+                          "fontWeight": 600,
+                          "letterSpacing": "-1%",
+                          "text": "No Library Create"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 166
+                  },
+                  {
+                    "height": 40,
+                    "name": "We couldn't load your feed. Check your connection ",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Start creating a library so you can save your favorite content",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.5)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Start creating a library so you can save your favorite content"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 314
+                  }
+                ],
+                "height": 70,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Frame 1000002927",
+                "type": "FRAME",
+                "width": 314
+              }
+            ],
+            "height": 150,
+            "layout": {
+              "alignItems": "center",
+              "gap": 16,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002926",
+            "type": "FRAME",
+            "width": 393
+          }
+        ],
+        "height": 150,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 0,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Empty",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Empty"
+    }
+  ]
+}

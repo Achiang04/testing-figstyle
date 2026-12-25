@@ -1,0 +1,78 @@
+{
+  "(N) Bullet Points": {
+    "description": "",
+    "value": "#25E9FF"
+  },
+  "(N) Screen BG - Main": {
+    "description": "",
+    "value": "linear-gradient(180deg, #133463 0%, #0A1E40 46%, #081734 100%)"
+  },
+  "Background/(N) BG - Blue Shades": {
+    "description": "",
+    "value": "rgba(30, 107, 230, 0.16)"
+  },
+  "Background/(N) BG - Card": {
+    "description": "",
+    "value": "#12274D"
+  },
+  "Background/(N) BG - Yellow": {
+    "description": "Use on Blue/Dark BG",
+    "value": "#F2C94C"
+  },
+  "Background/(N) Card BG Soft": {
+    "description": "",
+    "value": "rgba(255, 255, 255, 0.06)"
+  },
+  "Background/Shader": {
+    "description": "",
+    "value": "rgba(0, 0, 0, 0.7)"
+  },
+  "Button + Icon/(N) Body Text Black": {
+    "description": "",
+    "value": "#1A1A1A"
+  },
+  "Button + Icon/(N) Button Color 60%": {
+    "description": "",
+    "value": "rgba(255, 255, 255, 0.6)"
+  },
+  "Button + Icon/(N) Button Color 95%": {
+    "description": "",
+    "value": "rgba(255, 255, 255, 0.95)"
+  },
+  "Button + Icon/(N) Gold": {
+    "description": "",
+    "value": "#F2C94C"
+  },
+  "Button + Icon/(N) Main Color": {
+    "description": "Can be used for button, Highlight Text",
+    "value": "#1E6BE6"
+  },
+  "Button + Icon/(N) Stroke": {
+    "description": "",
+    "value": "rgba(255, 255, 255, 0.1)"
+  },
+  "Button + Icon/Red": {
+    "description": "",
+    "value": "#FF382B"
+  },
+  "Menu Bar Color": {
+    "description": "",
+    "value": "#08142C"
+  },
+  "Text/(N) Body Text - White": {
+    "description": "For body text",
+    "value": "rgba(255, 255, 255, 0.8)"
+  },
+  "Text/(N) Read More Text": {
+    "description": "",
+    "value": "#9FC0FF"
+  },
+  "Text/(N) Text - Meta": {
+    "description": "For Body Text",
+    "value": "rgba(255, 255, 255, 0.6)"
+  },
+  "Text/(N) Title - Main Color": {
+    "description": "For Title",
+    "value": "#FFFFFF"
+  }
+}

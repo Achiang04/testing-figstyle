@@ -1,0 +1,1047 @@
+{
+  "description": "",
+  "name": "(M) input field",
+  "type": "COMPONENT_SET",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Email",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Email",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Email"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 313
+              }
+            ],
+            "component": {
+              "file": "components/input_field-738_8419.json",
+              "name": "input field",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 12,
+                "left": 16,
+                "right": 16,
+                "top": 12
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "input field",
+            "styles": {
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "border": "1px solid rgba(255, 255, 255, 0.1)",
+              "borderRadius": 10
+            },
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 56,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 12,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Default",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Default"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "height": 16,
+            "name": "Display name",
+            "type": "TEXT",
+            "typography": {
+              "characters": "Display name",
+              "segments": [
+                {
+                  "color": "rgba(255, 255, 255, 0.6)",
+                  "fontFamily": "Hanken Grotesk",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "letterSpacing": "0%",
+                  "text": "Display name"
+                }
+              ],
+              "textAlign": "left"
+            },
+            "width": 72
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "height": 20,
+                    "name": "Email",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Email",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Email"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 239
+                  }
+                ],
+                "component": {
+                  "file": "components/input_field-738_8419.json",
+                  "name": "input field",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 44,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 12,
+                    "left": 16,
+                    "right": 16,
+                    "top": 12
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "input field",
+                "styles": {
+                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
+                  "border": "1px solid rgba(255, 255, 255, 0.1)",
+                  "borderRadius": 10
+                },
+                "type": "INSTANCE",
+                "width": 271
+              },
+              {
+                "children": [
+                  {
+                    "height": 20,
+                    "name": "Email",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Year",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Year"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 31
+                  }
+                ],
+                "component": {
+                  "file": "components/input_field-738_8419.json",
+                  "name": "input field",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 44,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 12,
+                    "left": 16,
+                    "right": 16,
+                    "top": 12
+                  },
+                  "verticalSizing": "FIXED",
+                  "wrap": false
+                },
+                "name": "input field",
+                "styles": {
+                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
+                  "border": "1px solid rgba(255, 255, 255, 0.1)",
+                  "borderRadius": 10
+                },
+                "type": "INSTANCE",
+                "width": 66
+              }
+            ],
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003259",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "height": 20,
+                    "name": "Email",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Email",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Email"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 239
+                  }
+                ],
+                "component": {
+                  "file": "components/input_field-738_8419.json",
+                  "name": "input field",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 44,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 12,
+                    "left": 16,
+                    "right": 16,
+                    "top": 12
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "input field",
+                "styles": {
+                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
+                  "border": "1px solid rgba(255, 255, 255, 0.1)",
+                  "borderRadius": 10
+                },
+                "type": "INSTANCE",
+                "width": 271
+              },
+              {
+                "children": [
+                  {
+                    "height": 20,
+                    "name": "Email",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Year",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Year"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 31
+                  }
+                ],
+                "component": {
+                  "file": "components/input_field-738_8419.json",
+                  "name": "input field",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 44,
+                "layout": {
+                  "alignItems": "flex-start",
+                  "gap": 8,
+                  "horizontalSizing": "FIXED",
+                  "justifyContent": "center",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 12,
+                    "left": 16,
+                    "right": 16,
+                    "top": 12
+                  },
+                  "verticalSizing": "FIXED",
+                  "wrap": false
+                },
+                "name": "input field",
+                "styles": {
+                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
+                  "border": "1px solid rgba(255, 255, 255, 0.1)",
+                  "borderRadius": 10
+                },
+                "type": "INSTANCE",
+                "width": 66
+              }
+            ],
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003260",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "asset": "../assets/component-1-6e872423.svg",
+                "height": 16,
+                "name": "Component 1",
+                "type": "INSTANCE",
+                "width": 16
+              },
+              {
+                "height": 20,
+                "name": "My AirCast Draft",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Add Link",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 600,
+                      "letterSpacing": "0%",
+                      "text": "Add Link"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 59
+              }
+            ],
+            "component": {
+              "file": "components/Button-738_8393.json",
+              "name": "Button",
+              "properties": {
+                "Property 1": "Dash"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 10,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "center",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 12,
+                "left": 136,
+                "right": 136,
+                "top": 12
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Button",
+            "styles": {
+              "border": "2px solid rgba(255, 255, 255, 0.1)",
+              "borderRadius": 10,
+              "overflow": "hidden"
+            },
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 184,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 12,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Double",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Double"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Title",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Title",
+                  "segments": [
+                    {
+                      "color": "#FFFFFF",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 700,
+                      "letterSpacing": "0%",
+                      "text": "Title"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 312.6
+              }
+            ],
+            "height": 28,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 8,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Title",
+            "type": "FRAME",
+            "width": 345
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "height": 20,
+                    "name": "Email",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Email",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Email"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 135.5
+                  }
+                ],
+                "component": {
+                  "file": "components/input_field-738_8419.json",
+                  "name": "input field",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 52,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 16,
+                    "left": 16,
+                    "right": 16,
+                    "top": 16
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "input field",
+                "styles": {
+                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
+                  "border": "1px solid rgba(255, 255, 255, 0.1)",
+                  "borderRadius": 10
+                },
+                "type": "INSTANCE",
+                "width": 167.5
+              },
+              {
+                "children": [
+                  {
+                    "height": 20,
+                    "name": "Email",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Email",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Email"
+                        }
+                      ],
+                      "textAlign": "left"
+                    },
+                    "width": 135.5
+                  }
+                ],
+                "component": {
+                  "file": "components/input_field-738_8419.json",
+                  "name": "input field",
+                  "properties": {
+                    "Property 1": "Default"
+                  }
+                },
+                "height": 52,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 16,
+                    "left": 16,
+                    "right": 16,
+                    "top": 16
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "input field",
+                "styles": {
+                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
+                  "border": "1px solid rgba(255, 255, 255, 0.1)",
+                  "borderRadius": 10
+                },
+                "type": "INSTANCE",
+                "width": 167.5
+              }
+            ],
+            "height": 52,
+            "layout": {
+              "alignItems": "center",
+              "gap": 10,
+              "horizontalSizing": "FILL",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Dual Input",
+            "type": "FRAME",
+            "width": 345
+          }
+        ],
+        "height": 92,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 0,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 12,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Dual Input",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Dual Input"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Email",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Date",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Date"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 257
+              },
+              {
+                "asset": "../assets/calendar-dates-913d10b7.svg",
+                "height": 20,
+                "name": "calendar-dates",
+                "type": "INSTANCE",
+                "width": 20
+              },
+              {
+                "asset": "../assets/eye-961d573b.svg",
+                "height": 20,
+                "name": "Eye",
+                "type": "INSTANCE",
+                "width": 20
+              }
+            ],
+            "component": {
+              "file": "components/input_field-738_8419.json",
+              "name": "input field",
+              "properties": {
+                "Property 1": "with icon"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 16,
+                "right": 16,
+                "top": 0
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "input field",
+            "styles": {
+              "backgroundColor": "#12274D",
+              "border": "1px solid rgba(255, 255, 255, 0.1)",
+              "borderRadius": 10
+            },
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 56,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 10,
+          "horizontalSizing": "HUG",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 12,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Icon",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Icon"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/search-caa4caeb.svg",
+                "height": 20,
+                "name": "search",
+                "type": "INSTANCE",
+                "width": 20
+              },
+              {
+                "height": 20,
+                "name": "Search",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Search",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Search"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 47
+              },
+              {
+                "asset": "../assets/cross-ca867262.svg",
+                "height": 16,
+                "name": "cross",
+                "type": "INSTANCE",
+                "width": 16
+              }
+            ],
+            "component": {
+              "file": "components/Search-849_7225.json",
+              "name": "Search",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "center",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 8,
+                "left": 16,
+                "right": 16,
+                "top": 8
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Search",
+            "styles": {
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "border": "1px solid rgba(255, 255, 255, 0.1)",
+              "borderRadius": 10
+            },
+            "type": "INSTANCE",
+            "width": 291
+          },
+          {
+            "asset": "../assets/frame-1000002937-c23bfea4.svg",
+            "height": 44,
+            "name": "Frame 1000002937",
+            "type": "FRAME",
+            "width": 44
+          }
+        ],
+        "height": 68,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 10,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=With Filter",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=With Filter"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "asset": "../assets/search-caa4caeb.svg",
+                "height": 20,
+                "name": "search",
+                "type": "INSTANCE",
+                "width": 20
+              },
+              {
+                "height": 20,
+                "name": "Search",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Search",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.6)",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Search"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 47
+              },
+              {
+                "asset": "../assets/cross-ca867262.svg",
+                "height": 16,
+                "name": "cross",
+                "type": "INSTANCE",
+                "width": 16
+              }
+            ],
+            "component": {
+              "file": "components/Search-849_7225.json",
+              "name": "Search",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
+            "height": 44,
+            "layout": {
+              "alignItems": "flex-start",
+              "gap": 8,
+              "horizontalSizing": "FILL",
+              "justifyContent": "center",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 8,
+                "left": 16,
+                "right": 16,
+                "top": 8
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Search",
+            "styles": {
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "border": "1px solid rgba(255, 255, 255, 0.1)",
+              "borderRadius": 10
+            },
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 60,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 16,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=Only Search",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=Only Search"
+    },
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 20,
+                "name": "Faculty",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "Faculty",
+                  "segments": [
+                    {
+                      "color": "#1E6BE6",
+                      "fontFamily": "Hanken Grotesk",
+                      "fontSize": 15,
+                      "fontWeight": 400,
+                      "letterSpacing": "0%",
+                      "text": "Faculty"
+                    }
+                  ],
+                  "textAlign": "left"
+                },
+                "width": 289
+              },
+              {
+                "asset": "../assets/chevron-down-247ecc62.png",
+                "height": 24,
+                "name": "chevron-down",
+                "styles": {
+                  "backgroundColor": "[Image Asset: chevron-down]"
+                },
+                "type": "INSTANCE",
+                "width": 24
+              }
+            ],
+            "component": {
+              "file": "components/Dropdown_Card-738_8749.json",
+              "name": "Dropdown Card",
+              "properties": {
+                "Property 1": "Variant2"
+              }
+            },
+            "height": 72,
+            "layout": {
+              "alignItems": "center",
+              "gap": 24,
+              "horizontalSizing": "FILL",
+              "justifyContent": "center",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 16,
+                "left": 16,
+                "right": 16,
+                "top": 16
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
+            },
+            "name": "Dropdown Card",
+            "styles": {
+              "backgroundColor": "#12274D",
+              "borderRadius": 10,
+              "overflow": "hidden"
+            },
+            "type": "INSTANCE",
+            "width": 345
+          }
+        ],
+        "height": 96,
+        "layout": {
+          "alignItems": "flex-start",
+          "gap": 8,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "Property 1=(M) Dropdown",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "Property 1=(M) Dropdown"
+    }
+  ]
+}

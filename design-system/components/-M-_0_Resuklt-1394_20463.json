@@ -1,0 +1,123 @@
+{
+  "description": "",
+  "name": "(M) 0 Resuklt",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "children": [
+              {
+                "height": 22,
+                "name": "No content has been saved yet.",
+                "type": "TEXT",
+                "typography": {
+                  "characters": "No content has been saved yet.",
+                  "segments": [
+                    {
+                      "color": "rgba(255, 255, 255, 0.8)",
+                      "fontFamily": "Newsreader",
+                      "fontSize": 22,
+                      "fontWeight": 600,
+                      "letterSpacing": "-1%",
+                      "text": "No content has been saved yet."
+                    }
+                  ],
+                  "textAlign": "center"
+                },
+                "width": 340
+              },
+              {
+                "children": [
+                  {
+                    "absolutePosition": {
+                      "bottom": 0,
+                      "left": 0,
+                      "right": 0,
+                      "top": 0
+                    },
+                    "height": 60,
+                    "name": "Start by creating a folder and adding your reference links — or tap the icon to save an article directly to your preferred folder.",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Start by creating a folder and adding your reference links — or tap the         icon to save an article directly to your preferred folder.",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.5)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 15,
+                          "fontWeight": 400,
+                          "letterSpacing": "0%",
+                          "text": "Start by creating a folder and adding your reference links — or tap the         icon to save an article directly to your preferred folder."
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 340
+                  },
+                  {
+                    "absolutePosition": {
+                      "bottom": 23,
+                      "left": 206,
+                      "right": 120,
+                      "top": 23
+                    },
+                    "asset": "../assets/heart-8da6ea19.svg",
+                    "height": 14,
+                    "name": "heart",
+                    "type": "INSTANCE",
+                    "width": 14.9
+                  }
+                ],
+                "height": 60,
+                "name": "Group 1000002834",
+                "type": "GROUP",
+                "width": 340
+              }
+            ],
+            "height": 90,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "flex-start",
+              "mode": "COLUMN",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000002924",
+            "type": "FRAME",
+            "width": 340
+          }
+        ],
+        "height": 360,
+        "layout": {
+          "alignItems": "center",
+          "gap": 24,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "center",
+          "mode": "COLUMN",
+          "padding": {
+            "bottom": 0,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "FIXED",
+          "wrap": false
+        },
+        "name": "(M) 0 Resuklt",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "(M) 0 Resuklt"
+    }
+  ]
+}

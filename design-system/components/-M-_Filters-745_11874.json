@@ -1,0 +1,282 @@
+{
+  "description": "",
+  "name": "(M) Filters",
+  "type": "COMPONENT",
+  "variants": [
+    {
+      "spec": {
+        "children": [
+          {
+            "asset": "../assets/search-f2613983.svg",
+            "height": 24,
+            "name": "search",
+            "type": "INSTANCE",
+            "width": 24
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "height": 17,
+                    "name": "Top Journals",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Topic A",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 13,
+                          "fontWeight": 600,
+                          "letterSpacing": "0px",
+                          "text": "Topic A"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 44
+                  }
+                ],
+                "component": {
+                  "file": "components/Filter-1041_44413.json",
+                  "name": "Filter",
+                  "properties": {
+                    "Property 1": "Filter"
+                  }
+                },
+                "height": 33,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "center",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 8,
+                    "left": 16,
+                    "right": 16,
+                    "top": 8
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Filter",
+                "styles": {
+                  "border": "1px solid rgba(255, 255, 255, 0.1)",
+                  "borderRadius": 16
+                },
+                "type": "INSTANCE",
+                "width": 76
+              },
+              {
+                "children": [
+                  {
+                    "height": 17,
+                    "name": "Last 14 days",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Topic B",
+                      "segments": [
+                        {
+                          "color": "#FFFFFF",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 13,
+                          "fontWeight": 600,
+                          "letterSpacing": "0px",
+                          "text": "Topic B"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 43
+                  }
+                ],
+                "component": {
+                  "file": "components/Filter-1041_44413.json",
+                  "name": "Filter",
+                  "properties": {
+                    "Property 1": "Filter Selected"
+                  }
+                },
+                "height": 33,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 8,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "center",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 8,
+                    "left": 16,
+                    "right": 16,
+                    "top": 8
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Filter",
+                "styles": {
+                  "backgroundColor": "#1E6BE6",
+                  "borderRadius": 16
+                },
+                "type": "INSTANCE",
+                "width": 75
+              },
+              {
+                "children": [
+                  {
+                    "height": 17,
+                    "name": "Top Journals",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Topic C",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 13,
+                          "fontWeight": 600,
+                          "letterSpacing": "0px",
+                          "text": "Topic C"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 44
+                  }
+                ],
+                "component": {
+                  "file": "components/Filter-1041_44413.json",
+                  "name": "Filter",
+                  "properties": {
+                    "Property 1": "Filter"
+                  }
+                },
+                "height": 33,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "center",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 8,
+                    "left": 16,
+                    "right": 16,
+                    "top": 8
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Filter",
+                "styles": {
+                  "border": "1px solid rgba(255, 255, 255, 0.1)",
+                  "borderRadius": 16
+                },
+                "type": "INSTANCE",
+                "width": 76
+              },
+              {
+                "children": [
+                  {
+                    "height": 17,
+                    "name": "Top Journals",
+                    "type": "TEXT",
+                    "typography": {
+                      "characters": "Topic D",
+                      "segments": [
+                        {
+                          "color": "rgba(255, 255, 255, 0.8)",
+                          "fontFamily": "Hanken Grotesk",
+                          "fontSize": 13,
+                          "fontWeight": 600,
+                          "letterSpacing": "0px",
+                          "text": "Topic D"
+                        }
+                      ],
+                      "textAlign": "center"
+                    },
+                    "width": 44
+                  }
+                ],
+                "component": {
+                  "file": "components/Filter-1041_44413.json",
+                  "name": "Filter",
+                  "properties": {
+                    "Property 1": "Filter"
+                  }
+                },
+                "height": 33,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4,
+                  "horizontalSizing": "HUG",
+                  "justifyContent": "center",
+                  "mode": "ROW",
+                  "padding": {
+                    "bottom": 8,
+                    "left": 16,
+                    "right": 16,
+                    "top": 8
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "Filter",
+                "styles": {
+                  "border": "1px solid rgba(255, 255, 255, 0.1)",
+                  "borderRadius": 16
+                },
+                "type": "INSTANCE",
+                "width": 76
+              }
+            ],
+            "height": 33,
+            "layout": {
+              "alignItems": "center",
+              "gap": 8,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "flex-start",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "HUG",
+              "wrap": false
+            },
+            "name": "Frame 1000003082",
+            "styles": {
+              "overflow": "hidden"
+            },
+            "type": "FRAME",
+            "width": 337
+          }
+        ],
+        "height": 57,
+        "layout": {
+          "alignItems": "center",
+          "gap": 16,
+          "horizontalSizing": "FIXED",
+          "justifyContent": "flex-start",
+          "mode": "ROW",
+          "padding": {
+            "bottom": 24,
+            "left": 24,
+            "right": 24,
+            "top": 0
+          },
+          "verticalSizing": "HUG",
+          "wrap": false
+        },
+        "name": "(M) Filters",
+        "type": "COMPONENT",
+        "width": 393
+      },
+      "variantName": "(M) Filters"
+    }
+  ]
+}
