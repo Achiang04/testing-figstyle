@@ -1,5 +1,4 @@
-# Screen: Science Details — Five-Year Outcomes of
-TAVR vs Surgery i… · No discussions yet · Be the first to share your thoughts on … (393x1197)
+# Screen: Science Details — Five-Year Outcomes of TAVR vs Surgery i… · No discussions yet · Be the first to share your thoughts on … (393x1197)
 
 One of 2 look-alike states of one screen. See ../../index.md.
 

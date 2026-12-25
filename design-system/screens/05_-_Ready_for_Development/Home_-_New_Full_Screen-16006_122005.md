@@ -1,4 +1,4 @@
-# Screen: Home - New Full Screen — For You · The person you are following not yet ma… (393x908)
+# Screen: Home - New Full Screen — For You · Nothing here yet · The person you are following not yet ma… (393x908)
 
 One of 8 look-alike states of one screen. See ../../index.md.
 

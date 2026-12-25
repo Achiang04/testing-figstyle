@@ -1,5 +1,4 @@
-# Screen: Science Details — Dr. Douglas Packer · Verified MD · Interventional
-Cardiology… · Follow (393x1217.1)
+# Screen: Science Details — Dr. Douglas Packer · Dr. Paul Sorajja · Verified MD · Interventional Cardiology… (393x1217.1)
 
 One of 2 look-alike states of one screen. See ../../index.md.
 

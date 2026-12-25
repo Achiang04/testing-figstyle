@@ -773,14 +773,7 @@
       "spec": {
         "children": [
           {
-            "children": [],
-            "component": {
-              "file": "components/Radio-1130_12432.json",
-              "name": "Radio",
-              "properties": {
-                "Property 1": "Default"
-              }
-            },
+            "asset": "../assets/radio-cd0facab.svg",
             "height": 20,
             "name": "Radio",
             "type": "INSTANCE",
