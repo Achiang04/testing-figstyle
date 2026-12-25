@@ -1,15 +1,19 @@
-# Screen: Home - New Full Screen (393x908)
+# Screen: Home - New Full Screen — For You (393x908)
 
-Build this screen using the project's existing framework and conventions.
+One of 8 look-alike states of one screen. See ../../index.md.
+
+Build this screen using the project's existing framework and conventions. Start from ../../BUILD.md.
 - Use the values in this spec exactly. Don't guess spacing, fonts or colors.
-- Reuse the project's existing components and tokens first (tokens: ../../tokens/). For each component
-  listed below, read its file and build it only if it doesn't exist.
+- A layer with a `component` is built from that component's file. Only what differs here (texts, icons,
+  nested components, overridden styles or size) is listed under it.
 - Use the icon and image files at the given `asset` paths. No placeholders.
 - Compare your result with [Home_-_New_Full_Screen-16006_121930.png](Home_-_New_Full_Screen-16006_121930.png). If they disagree, this spec wins for
   values; report the difference.
 
 ## Components
 - [iPhone Status bar](../../components/iPhone_Status_bar-738_8410.json)
+- [(M) Top Nav](../../components/-M-_Top_Nav-738_8463.json)
+- [Header](../../components/Header-1037_15338.json)
 - [(M) Home Tab Bar](../../components/-M-_Home_Tab_Bar-794_10656.json)
 - [Following List](../../components/Following_List-13334_50927.json)
 - [All Selection](../../components/All_Selection-13334_50944.json)
@@ -22,8 +26,8 @@ Build this screen using the project's existing framework and conventions.
 - [MoNC Air](../../components/MoNC_Air-1038_24776.json)
 - [Users](../../components/Users-1038_26385.json)
 
-## Modals opened from here
-None found.
+## Interactions
+None in the prototype. Ask what each control does; don't guess.
 
 ## Layout
 ```json
@@ -53,17 +57,6 @@ None found.
         "file": "components/iPhone_Status_bar-738_8410.json",
         "properties": {}
       },
-      "layout": {
-        "direction": "row",
-        "gap": "232px",
-        "padding": "16px 24px 24px 24px",
-        "justifyContent": "space-between",
-        "alignItems": "center",
-        "sizing": "H:FIXED V:HUG"
-      },
-      "styles": {
-        "overflow": "hidden"
-      },
       "children": [
         {
           "layer": "time",
@@ -87,7 +80,7 @@ None found.
           "layer": "reception",
           "type": "BOOLEAN_OPERATION",
           "size": "17.2x10.4",
-          "asset": "../../assets/reception-56b5376b.svg"
+          "asset": "../../assets/reception-6d957110.svg"
         },
         {
           "layer": "wifi",
@@ -107,7 +100,51 @@ None found.
       "layer": "(M) Top Nav",
       "type": "INSTANCE",
       "size": "393x46",
-      "asset": "../../assets/m-top-nav-7181de1b.png"
+      "component": {
+        "name": "(M) Top Nav",
+        "file": "components/-M-_Top_Nav-738_8463.json",
+        "properties": {}
+      },
+      "children": [
+        {
+          "layer": "Header",
+          "type": "INSTANCE",
+          "size": "345x22",
+          "component": {
+            "name": "Header",
+            "file": "components/Header-1037_15338.json",
+            "properties": {
+              "Property 1": "Default"
+            }
+          },
+          "children": [
+            {
+              "layer": "MONC",
+              "type": "FRAME",
+              "size": "92.4x22",
+              "asset": "../../assets/monc-44b80e60.png"
+            },
+            {
+              "layer": "SVG",
+              "type": "FRAME",
+              "size": "21x21",
+              "asset": "../../assets/svg-043c546b.svg"
+            },
+            {
+              "layer": "SVG",
+              "type": "FRAME",
+              "size": "21x21",
+              "asset": "../../assets/svg-1b3fecd8.svg"
+            },
+            {
+              "layer": "SVG",
+              "type": "FRAME",
+              "size": "21x21",
+              "asset": "../../assets/svg-6af24b6f.svg"
+            }
+          ]
+        }
+      ]
     },
     {
       "layer": "(M) Home Tab Bar",
@@ -116,15 +153,11 @@ None found.
       "component": {
         "name": "(M) Home Tab Bar",
         "file": "components/-M-_Home_Tab_Bar-794_10656.json",
-        "properties": {}
-      },
-      "layout": {
-        "direction": "row",
-        "gap": "16px",
-        "padding": "0px 24px 24px 24px",
-        "justifyContent": "flex-end",
-        "alignItems": "flex-start",
-        "sizing": "H:FIXED V:HUG"
+        "properties": {},
+        "hidden": [
+          "plus-rec",
+          "lucide/settings-2"
+        ]
       },
       "children": [
         {
@@ -146,6 +179,16 @@ None found.
           }
         },
         {
+          "layer": "Rectangle 9",
+          "type": "RECTANGLE",
+          "size": "59x3",
+          "styles": {
+            "backgroundColor": "#F2C94C",
+            "borderRadius": 5,
+            "opacity": 0
+          }
+        },
+        {
           "layer": "Featured",
           "type": "TEXT",
           "size": "69x22",
@@ -161,6 +204,14 @@ None found.
                 "text": "Featured"
               }
             ]
+          }
+        },
+        {
+          "layer": "Rectangle 10",
+          "type": "RECTANGLE",
+          "size": "69x3",
+          "styles": {
+            "borderRadius": 5
           }
         },
         {
@@ -182,6 +233,15 @@ None found.
           }
         },
         {
+          "layer": "Rectangle 10",
+          "type": "RECTANGLE",
+          "size": "73x3",
+          "styles": {
+            "backgroundColor": "#F6C143",
+            "borderRadius": 5
+          }
+        },
+        {
           "layer": "SVG",
           "type": "FRAME",
           "size": "23x23",
@@ -198,17 +258,6 @@ None found.
         "file": "components/Following_List-13334_50927.json",
         "properties": {}
       },
-      "layout": {
-        "direction": "row",
-        "gap": "12px",
-        "padding": "0px 20px 24px 20px",
-        "justifyContent": "flex-start",
-        "alignItems": "center",
-        "sizing": "H:FILL V:HUG"
-      },
-      "styles": {
-        "overflow": "hidden"
-      },
       "children": [
         {
           "layer": "All Selection",
@@ -221,19 +270,11 @@ None found.
               "Property 1": "Selected"
             }
           },
-          "layout": {
-            "direction": "column",
-            "gap": "8px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "flex-start",
-            "alignItems": "center",
-            "sizing": "H:HUG V:FIXED"
-          },
           "children": [
             {
               "layer": "▦",
               "type": "TEXT",
-              "size": "10x24",
+              "size": "16x24",
               "typography": {
                 "text": "▦",
                 "textAlign": "center",
@@ -278,14 +319,6 @@ None found.
             "properties": {
               "Property 1": "Default"
             }
-          },
-          "layout": {
-            "direction": "column",
-            "gap": "8px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "flex-start",
-            "alignItems": "center",
-            "sizing": "H:HUG V:FIXED"
           },
           "children": [
             {
@@ -595,9 +628,6 @@ None found.
         "alignItems": "center",
         "sizing": "H:FIXED V:HUG"
       },
-      "styles": {
-        "backgroundColor": "#08142C"
-      },
       "children": [
         {
           "layer": "Bottom Navbar",
@@ -610,14 +640,6 @@ None found.
               "Property 1": "5 Tabs"
             }
           },
-          "layout": {
-            "direction": "row",
-            "gap": "37px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "space-between",
-            "alignItems": "center",
-            "sizing": "H:FIXED V:HUG"
-          },
           "children": [
             {
               "layer": "Home",
@@ -629,14 +651,6 @@ None found.
                 "properties": {
                   "Property 1": "Selected"
                 }
-              },
-              "layout": {
-                "direction": "column",
-                "gap": "4px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:HUG"
               },
               "children": [
                 {
@@ -676,14 +690,6 @@ None found.
                   "Property 1": "Default"
                 }
               },
-              "layout": {
-                "direction": "column",
-                "gap": "4px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:HUG"
-              },
               "children": [
                 {
                   "layer": "SVG",
@@ -721,14 +727,6 @@ None found.
                 "properties": {
                   "Property 1": "Default"
                 }
-              },
-              "layout": {
-                "direction": "column",
-                "gap": "4px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:HUG"
               },
               "children": [
                 {
@@ -768,14 +766,6 @@ None found.
                   "Property 1": "Default"
                 }
               },
-              "layout": {
-                "direction": "column",
-                "gap": "4px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:HUG"
-              },
               "children": [
                 {
                   "layer": "SVG",
@@ -813,14 +803,6 @@ None found.
                 "properties": {
                   "Property 1": "Default"
                 }
-              },
-              "layout": {
-                "direction": "column",
-                "gap": "4px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:HUG"
               },
               "children": [
                 {

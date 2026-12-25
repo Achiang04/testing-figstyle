@@ -44,21 +44,6 @@
               }
             },
             "height": 24,
-            "layout": {
-              "alignItems": "center",
-              "gap": 4,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Like",
             "type": "INSTANCE",
             "width": 42
@@ -101,21 +86,6 @@
               }
             },
             "height": 24,
-            "layout": {
-              "alignItems": "center",
-              "gap": 4,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Comments",
             "type": "INSTANCE",
             "width": 42
@@ -158,21 +128,6 @@
               }
             },
             "height": 24,
-            "layout": {
-              "alignItems": "center",
-              "gap": 4,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Repost",
             "type": "INSTANCE",
             "width": 35
@@ -215,21 +170,6 @@
               }
             },
             "height": 24,
-            "layout": {
-              "alignItems": "center",
-              "gap": 4,
-              "horizontalSizing": "HUG",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Share",
             "type": "INSTANCE",
             "width": 35
@@ -788,21 +728,6 @@
                   }
                 },
                 "height": 24,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 4,
-                  "horizontalSizing": "HUG",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Like",
                 "type": "INSTANCE",
                 "width": 42
@@ -845,21 +770,6 @@
                   }
                 },
                 "height": 24,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 4,
-                  "horizontalSizing": "HUG",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Comments",
                 "type": "INSTANCE",
                 "width": 42
@@ -902,21 +812,6 @@
                   }
                 },
                 "height": 24,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 4,
-                  "horizontalSizing": "HUG",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Repost",
                 "type": "INSTANCE",
                 "width": 35
@@ -959,21 +854,6 @@
                   }
                 },
                 "height": 24,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 4,
-                  "horizontalSizing": "HUG",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Share",
                 "type": "INSTANCE",
                 "width": 35

@@ -921,21 +921,6 @@
                   }
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 10,
-                    "left": 16,
-                    "right": 16,
-                    "top": 10
-                  },
-                  "verticalSizing": "FIXED",
-                  "wrap": false
-                },
                 "name": "Button",
                 "styles": {
                   "borderRadius": 100,

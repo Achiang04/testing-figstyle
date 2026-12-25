@@ -323,28 +323,7 @@
               }
             },
             "height": 246,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 16,
-                "left": 16,
-                "right": 16,
-                "top": 16
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Card",
-            "styles": {
-              "backgroundColor": "#12274D",
-              "border": "1px solid rgba(255, 255, 255, 0.1)",
-              "borderRadius": 10,
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 345
           }
@@ -698,28 +677,7 @@
               }
             },
             "height": 266,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 16,
-                "left": 16,
-                "right": 16,
-                "top": 16
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Card",
-            "styles": {
-              "backgroundColor": "#12274D",
-              "border": "1px solid rgba(255, 255, 255, 0.1)",
-              "borderRadius": 10,
-              "overflow": "hidden"
-            },
             "type": "INSTANCE",
             "width": 305
           }

@@ -1,9 +1,11 @@
-# Screen: Science Details (393x1217.1)
+# Screen: Science Details — Dr. Paul Sorajja (393x1217.1)
 
-Build this screen using the project's existing framework and conventions.
+One of 5 look-alike states of one screen. See ../../index.md.
+
+Build this screen using the project's existing framework and conventions. Start from ../../BUILD.md.
 - Use the values in this spec exactly. Don't guess spacing, fonts or colors.
-- Reuse the project's existing components and tokens first (tokens: ../../tokens/). For each component
-  listed below, read its file and build it only if it doesn't exist.
+- A layer with a `component` is built from that component's file. Only what differs here (texts, icons,
+  nested components, overridden styles or size) is listed under it.
 - Use the icon and image files at the given `asset` paths. No placeholders.
 - Compare your result with [Science_Details-16006_122210.png](Science_Details-16006_122210.png). If they disagree, this spec wins for
   values; report the difference.
@@ -23,8 +25,8 @@ Build this screen using the project's existing framework and conventions.
 - [(M) Button](../../components/-M-_Button-899_10231.json)
 - [Button](../../components/Button-738_8393.json)
 
-## Modals opened from here
-None found.
+## Interactions
+None in the prototype. Ask what each control does; don't guess.
 
 ## Layout
 ```json
@@ -54,17 +56,6 @@ None found.
         "file": "components/iPhone_Status_bar-738_8410.json",
         "properties": {}
       },
-      "layout": {
-        "direction": "row",
-        "gap": "232px",
-        "padding": "16px 24px 24px 24px",
-        "justifyContent": "space-between",
-        "alignItems": "center",
-        "sizing": "H:FIXED V:HUG"
-      },
-      "styles": {
-        "overflow": "hidden"
-      },
       "children": [
         {
           "layer": "time",
@@ -88,7 +79,7 @@ None found.
           "layer": "reception",
           "type": "BOOLEAN_OPERATION",
           "size": "17.2x10.4",
-          "asset": "../../assets/reception-56b5376b.svg"
+          "asset": "../../assets/reception-6d957110.svg"
         },
         {
           "layer": "wifi",
@@ -113,15 +104,11 @@ None found.
         "file": "components/-M-_Header-745_10233.json",
         "properties": {
           "Property 1": "Default"
-        }
-      },
-      "layout": {
-        "direction": "column",
-        "gap": "10px",
-        "padding": "0px 24px 24px 24px",
-        "justifyContent": "flex-start",
-        "alignItems": "flex-start",
-        "sizing": "H:HUG V:HUG"
+        },
+        "hidden": [
+          "heart",
+          "log-out"
+        ]
       },
       "children": [
         {
@@ -133,15 +120,11 @@ None found.
             "file": "components/Header-1037_15338.json",
             "properties": {
               "Property 1": "Backward + Logo"
-            }
-          },
-          "layout": {
-            "direction": "column",
-            "gap": "4px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "center",
-            "alignItems": "flex-start",
-            "sizing": "H:FIXED V:FIXED"
+            },
+            "hidden": [
+              "heart",
+              "log-out"
+            ]
           },
           "children": [
             {
@@ -181,15 +164,10 @@ None found.
         "file": "components/-M-Card_Details_Title-6802_37191.json",
         "properties": {
           "Property 1": "User"
-        }
-      },
-      "layout": {
-        "direction": "column",
-        "gap": "14px",
-        "padding": "0px 24px 24px 24px",
-        "justifyContent": "flex-start",
-        "alignItems": "flex-start",
-        "sizing": "H:FIXED V:HUG"
+        },
+        "hidden": [
+          "Tag"
+        ]
       },
       "children": [
         {
@@ -202,18 +180,6 @@ None found.
             "properties": {
               "Property 1": "Default"
             }
-          },
-          "layout": {
-            "direction": "row",
-            "gap": "0px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "center",
-            "alignItems": "center",
-            "sizing": "H:FIXED V:FIXED"
-          },
-          "styles": {
-            "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)",
-            "borderRadius": 22.5625
           },
           "children": [
             {
@@ -283,14 +249,6 @@ None found.
               "Property 1": "Filter Selected"
             }
           },
-          "layout": {
-            "direction": "row",
-            "gap": "8px",
-            "padding": "8px 16px 8px 16px",
-            "justifyContent": "center",
-            "alignItems": "center",
-            "sizing": "H:HUG V:HUG"
-          },
           "styles": {
             "backgroundColor": "#F2C94C",
             "borderRadius": 16
@@ -327,15 +285,11 @@ None found.
         "file": "components/-M-_Text-1081_15681.json",
         "properties": {
           "Property 1": "Regular + See more"
-        }
-      },
-      "layout": {
-        "direction": "column",
-        "gap": "16px",
-        "padding": "0px 24px 16px 24px",
-        "justifyContent": "center",
-        "alignItems": "center",
-        "sizing": "H:FIXED V:HUG"
+        },
+        "hidden": [
+          "Title",
+          "Read More"
+        ]
       },
       "children": [
         {
@@ -368,14 +322,6 @@ None found.
         "properties": {
           "Property 1": "Default"
         }
-      },
-      "layout": {
-        "direction": "column",
-        "gap": "16px",
-        "padding": "0px 24px 16px 24px",
-        "justifyContent": "flex-start",
-        "alignItems": "flex-start",
-        "sizing": "H:FIXED V:HUG"
       },
       "children": [
         {
@@ -461,14 +407,6 @@ None found.
               "Property 1": "Normal Spacing"
             }
           },
-          "layout": {
-            "direction": "column",
-            "gap": "8px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "flex-start",
-            "alignItems": "flex-start",
-            "sizing": "H:FILL V:HUG"
-          },
           "children": [
             {
               "layer": "Line 5",
@@ -489,14 +427,6 @@ None found.
               "Property 1": "White"
             }
           },
-          "layout": {
-            "direction": "row",
-            "gap": "8px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "flex-start",
-            "alignItems": "flex-start",
-            "sizing": "H:FIXED V:HUG"
-          },
           "children": [
             {
               "layer": "NEW AVATAR",
@@ -508,18 +438,6 @@ None found.
                 "properties": {
                   "Property 1": "Default"
                 }
-              },
-              "layout": {
-                "direction": "row",
-                "gap": "0px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "center",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:FIXED"
-              },
-              "styles": {
-                "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)",
-                "borderRadius": 22.5625
               },
               "children": [
                 {
@@ -606,14 +524,6 @@ None found.
                 "properties": {
                   "Property 1": "Small"
                 }
-              },
-              "layout": {
-                "direction": "row",
-                "gap": "16px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "flex-start",
-                "sizing": "H:FILL V:HUG"
               },
               "children": [
                 {
@@ -667,14 +577,6 @@ None found.
               "Property 1": "White"
             }
           },
-          "layout": {
-            "direction": "row",
-            "gap": "8px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "flex-start",
-            "alignItems": "flex-start",
-            "sizing": "H:FIXED V:HUG"
-          },
           "children": [
             {
               "layer": "NEW AVATAR",
@@ -686,18 +588,6 @@ None found.
                 "properties": {
                   "Property 1": "Default"
                 }
-              },
-              "layout": {
-                "direction": "row",
-                "gap": "0px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "center",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:FIXED"
-              },
-              "styles": {
-                "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)",
-                "borderRadius": 22.5625
               },
               "children": [
                 {
@@ -784,14 +674,6 @@ None found.
                 "properties": {
                   "Property 1": "Small"
                 }
-              },
-              "layout": {
-                "direction": "row",
-                "gap": "16px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "flex-start",
-                "sizing": "H:FILL V:HUG"
               },
               "children": [
                 {
@@ -845,14 +727,6 @@ None found.
               "Property 1": "White"
             }
           },
-          "layout": {
-            "direction": "row",
-            "gap": "8px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "flex-start",
-            "alignItems": "flex-start",
-            "sizing": "H:FIXED V:HUG"
-          },
           "children": [
             {
               "layer": "NEW AVATAR",
@@ -864,18 +738,6 @@ None found.
                 "properties": {
                   "Property 1": "Default"
                 }
-              },
-              "layout": {
-                "direction": "row",
-                "gap": "0px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "center",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:FIXED"
-              },
-              "styles": {
-                "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)",
-                "borderRadius": 22.5625
               },
               "children": [
                 {
@@ -962,14 +824,6 @@ None found.
                 "properties": {
                   "Property 1": "Small"
                 }
-              },
-              "layout": {
-                "direction": "row",
-                "gap": "16px",
-                "padding": "0px 0px 0px 0px",
-                "justifyContent": "flex-start",
-                "alignItems": "flex-start",
-                "sizing": "H:FILL V:HUG"
               },
               "children": [
                 {
@@ -1023,7 +877,10 @@ None found.
         "file": "components/-M-_Button-899_10231.json",
         "properties": {
           "Property 1": "Default"
-        }
+        },
+        "hidden": [
+          "Replying to Benjamin Mathews"
+        ]
       },
       "layout": {
         "direction": "column",
@@ -1047,7 +904,10 @@ None found.
             "file": "components/Button-738_8393.json",
             "properties": {
               "Property 1": "Comments"
-            }
+            },
+            "hidden": [
+              "Replying to Benjamin Mathews"
+            ]
           },
           "layout": {
             "direction": "column",
@@ -1086,18 +946,6 @@ None found.
                 "properties": {
                   "Property 1": "Default"
                 }
-              },
-              "layout": {
-                "direction": "row",
-                "gap": "8px",
-                "padding": "10px 16px 10px 16px",
-                "justifyContent": "center",
-                "alignItems": "center",
-                "sizing": "H:FIXED V:FIXED"
-              },
-              "styles": {
-                "borderRadius": 100,
-                "overflow": "hidden"
               },
               "children": [
                 {

@@ -170,21 +170,6 @@
               }
             },
             "height": 16,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 16,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Divider",
             "type": "INSTANCE",
             "width": 345
@@ -282,32 +267,16 @@
                 ],
                 "component": {
                   "file": "components/Post-5959_45188.json",
+                  "hidden": [
+                    "globe"
+                  ],
                   "name": "Post",
                   "properties": {
                     "Property 1": "Audio"
                   }
                 },
                 "height": 56,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 16,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 16,
-                    "left": 16,
-                    "right": 16,
-                    "top": 16
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Post",
-                "styles": {
-                  "backgroundColor": "#12274D",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 345
               }
@@ -400,21 +369,6 @@
               }
             },
             "height": 16,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 16,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Divider",
             "type": "INSTANCE",
             "width": 345
@@ -477,27 +431,16 @@
             ],
             "component": {
               "file": "components/Button_Text-1008_20921.json",
+              "hidden": [
+                "user-plus",
+                "user-check"
+              ],
               "name": "Button Text",
               "properties": {
                 "Property 1": "Regular"
               }
             },
             "height": 24,
-            "layout": {
-              "alignItems": "center",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Button Text",
             "type": "INSTANCE",
             "width": 345
@@ -682,21 +625,6 @@
               }
             },
             "height": 16,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 16,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Divider",
             "type": "INSTANCE",
             "width": 345
@@ -840,21 +768,6 @@
                   }
                 },
                 "height": 16,
-                "layout": {
-                  "alignItems": "flex-start",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "flex-start",
-                  "mode": "COLUMN",
-                  "padding": {
-                    "bottom": 16,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "(M) Divider",
                 "type": "INSTANCE",
                 "width": 313
@@ -940,27 +853,30 @@
                 ],
                 "component": {
                   "file": "components/Button_Text-1008_20921.json",
+                  "hidden": [
+                    "Library Icon",
+                    "MONC",
+                    "lucide/plus",
+                    "Notification",
+                    "Terms",
+                    "Settings Menu Icon",
+                    "Contact Us Menu Icon",
+                    "cross-octagon",
+                    "lucide/copy",
+                    "lucide/send",
+                    "folder",
+                    "link-2-rec",
+                    "cross",
+                    "lucide/sparkles",
+                    "menu",
+                    "lucide/bell-ring"
+                  ],
                   "name": "Button Text",
                   "properties": {
                     "Property 1": "White"
                   }
                 },
                 "height": 24,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Button Text",
                 "type": "INSTANCE",
                 "width": 345
@@ -1004,21 +920,6 @@
               }
             },
             "height": 16,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 16,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Divider",
             "type": "INSTANCE",
             "width": 345

@@ -206,27 +206,7 @@
               }
             },
             "height": 52,
-            "layout": {
-              "alignItems": "center",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 16,
-                "left": 16,
-                "right": 16,
-                "top": 16
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "input field",
-            "styles": {
-              "backgroundColor": "rgba(255, 255, 255, 0.06)",
-              "border": "1px solid rgba(255, 255, 255, 0.1)",
-              "borderRadius": 10
-            },
             "type": "INSTANCE",
             "width": 345
           }
@@ -362,10 +342,6 @@
                 },
                 "height": 32,
                 "name": "Avatar",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "borderRadius": 25.33333396911621
-                },
                 "type": "INSTANCE",
                 "width": 32
               },

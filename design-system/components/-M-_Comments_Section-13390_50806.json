@@ -181,26 +181,7 @@
                       }
                     },
                     "height": 38,
-                    "layout": {
-                      "alignItems": "center",
-                      "gap": 0,
-                      "horizontalSizing": "FIXED",
-                      "justifyContent": "center",
-                      "mode": "ROW",
-                      "padding": {
-                        "bottom": 0,
-                        "left": 0,
-                        "right": 0,
-                        "top": 0
-                      },
-                      "verticalSizing": "FIXED",
-                      "wrap": false
-                    },
                     "name": "NEW AVATAR",
-                    "styles": {
-                      "borderRadius": 22.5625,
-                      "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)"
-                    },
                     "type": "INSTANCE",
                     "width": 38
                   },
@@ -315,21 +296,6 @@
                       }
                     },
                     "height": 17,
-                    "layout": {
-                      "alignItems": "flex-start",
-                      "gap": 16,
-                      "horizontalSizing": "FILL",
-                      "justifyContent": "flex-start",
-                      "mode": "ROW",
-                      "padding": {
-                        "bottom": 0,
-                        "left": 0,
-                        "right": 0,
-                        "top": 0
-                      },
-                      "verticalSizing": "HUG",
-                      "wrap": false
-                    },
                     "name": "Stats Icon Stack",
                     "type": "INSTANCE",
                     "width": 299
@@ -343,21 +309,6 @@
                   }
                 },
                 "height": 127,
-                "layout": {
-                  "alignItems": "flex-start",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Comments",
                 "type": "INSTANCE",
                 "width": 345
@@ -418,26 +369,7 @@
                       }
                     },
                     "height": 38,
-                    "layout": {
-                      "alignItems": "center",
-                      "gap": 0,
-                      "horizontalSizing": "FIXED",
-                      "justifyContent": "center",
-                      "mode": "ROW",
-                      "padding": {
-                        "bottom": 0,
-                        "left": 0,
-                        "right": 0,
-                        "top": 0
-                      },
-                      "verticalSizing": "FIXED",
-                      "wrap": false
-                    },
                     "name": "NEW AVATAR",
-                    "styles": {
-                      "borderRadius": 22.5625,
-                      "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)"
-                    },
                     "type": "INSTANCE",
                     "width": 38
                   },
@@ -552,21 +484,6 @@
                       }
                     },
                     "height": 17,
-                    "layout": {
-                      "alignItems": "flex-start",
-                      "gap": 16,
-                      "horizontalSizing": "FILL",
-                      "justifyContent": "flex-start",
-                      "mode": "ROW",
-                      "padding": {
-                        "bottom": 0,
-                        "left": 0,
-                        "right": 0,
-                        "top": 0
-                      },
-                      "verticalSizing": "HUG",
-                      "wrap": false
-                    },
                     "name": "Stats Icon Stack",
                     "type": "INSTANCE",
                     "width": 299
@@ -580,21 +497,6 @@
                   }
                 },
                 "height": 127,
-                "layout": {
-                  "alignItems": "flex-start",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Comments",
                 "type": "INSTANCE",
                 "width": 345
@@ -655,26 +557,7 @@
                       }
                     },
                     "height": 38,
-                    "layout": {
-                      "alignItems": "center",
-                      "gap": 0,
-                      "horizontalSizing": "FIXED",
-                      "justifyContent": "center",
-                      "mode": "ROW",
-                      "padding": {
-                        "bottom": 0,
-                        "left": 0,
-                        "right": 0,
-                        "top": 0
-                      },
-                      "verticalSizing": "FIXED",
-                      "wrap": false
-                    },
                     "name": "NEW AVATAR",
-                    "styles": {
-                      "borderRadius": 22.5625,
-                      "gradient": "linear-gradient(180deg, #4C8DFF 0%, #1A4FA0 100%)"
-                    },
                     "type": "INSTANCE",
                     "width": 38
                   },
@@ -789,21 +672,6 @@
                       }
                     },
                     "height": 17,
-                    "layout": {
-                      "alignItems": "flex-start",
-                      "gap": 16,
-                      "horizontalSizing": "FILL",
-                      "justifyContent": "flex-start",
-                      "mode": "ROW",
-                      "padding": {
-                        "bottom": 0,
-                        "left": 0,
-                        "right": 0,
-                        "top": 0
-                      },
-                      "verticalSizing": "HUG",
-                      "wrap": false
-                    },
                     "name": "Stats Icon Stack",
                     "type": "INSTANCE",
                     "width": 299
@@ -817,21 +685,6 @@
                   }
                 },
                 "height": 127,
-                "layout": {
-                  "alignItems": "flex-start",
-                  "gap": 8,
-                  "horizontalSizing": "FIXED",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Comments",
                 "type": "INSTANCE",
                 "width": 345

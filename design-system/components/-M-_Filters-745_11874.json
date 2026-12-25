@@ -46,21 +46,6 @@
                   }
                 },
                 "height": 33,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 4,
-                  "horizontalSizing": "HUG",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 8,
-                    "left": 16,
-                    "right": 16,
-                    "top": 8
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Filter",
                 "styles": {
                   "border": "1px solid rgba(255, 255, 255, 0.1)",
@@ -100,26 +85,7 @@
                   }
                 },
                 "height": 33,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "HUG",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 8,
-                    "left": 16,
-                    "right": 16,
-                    "top": 8
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Filter",
-                "styles": {
-                  "backgroundColor": "#1E6BE6",
-                  "borderRadius": 16
-                },
                 "type": "INSTANCE",
                 "width": 75
               },
@@ -154,21 +120,6 @@
                   }
                 },
                 "height": 33,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 4,
-                  "horizontalSizing": "HUG",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 8,
-                    "left": 16,
-                    "right": 16,
-                    "top": 8
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Filter",
                 "styles": {
                   "border": "1px solid rgba(255, 255, 255, 0.1)",
@@ -208,21 +159,6 @@
                   }
                 },
                 "height": 33,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 4,
-                  "horizontalSizing": "HUG",
-                  "justifyContent": "center",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 8,
-                    "left": 16,
-                    "right": 16,
-                    "top": 8
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Filter",
                 "styles": {
                   "border": "1px solid rgba(255, 255, 255, 0.1)",

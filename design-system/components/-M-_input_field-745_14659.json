@@ -53,11 +53,6 @@
               "wrap": false
             },
             "name": "input field",
-            "styles": {
-              "backgroundColor": "rgba(255, 255, 255, 0.06)",
-              "border": "1px solid rgba(255, 255, 255, 0.1)",
-              "borderRadius": 10
-            },
             "type": "INSTANCE",
             "width": 345
           }
@@ -156,11 +151,6 @@
                   "wrap": false
                 },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 271
               },
@@ -211,11 +201,6 @@
                   "wrap": false
                 },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 66
               }
@@ -289,11 +274,6 @@
                   "wrap": false
                 },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 271
               },
@@ -344,11 +324,6 @@
                   "wrap": false
                 },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 66
               }
@@ -537,27 +512,7 @@
                   }
                 },
                 "height": 52,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 16,
-                    "left": 16,
-                    "right": 16,
-                    "top": 16
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 167.5
               },
@@ -592,27 +547,7 @@
                   }
                 },
                 "height": 52,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 16,
-                    "left": 16,
-                    "right": 16,
-                    "top": 16
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "input field",
-                "styles": {
-                  "backgroundColor": "rgba(255, 255, 255, 0.06)",
-                  "border": "1px solid rgba(255, 255, 255, 0.1)",
-                  "borderRadius": 10
-                },
                 "type": "INSTANCE",
                 "width": 167.5
               }
@@ -708,21 +643,6 @@
               }
             },
             "height": 44,
-            "layout": {
-              "alignItems": "center",
-              "gap": 8,
-              "horizontalSizing": "FIXED",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 16,
-                "right": 16,
-                "top": 0
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "input field",
             "styles": {
               "backgroundColor": "#12274D",
@@ -803,27 +723,7 @@
               }
             },
             "height": 44,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "center",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 8,
-                "left": 16,
-                "right": 16,
-                "top": 8
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "Search",
-            "styles": {
-              "backgroundColor": "rgba(255, 255, 255, 0.06)",
-              "border": "1px solid rgba(255, 255, 255, 0.1)",
-              "borderRadius": 10
-            },
             "type": "INSTANCE",
             "width": 291
           },
@@ -921,11 +821,6 @@
               "wrap": false
             },
             "name": "Search",
-            "styles": {
-              "backgroundColor": "rgba(255, 255, 255, 0.06)",
-              "border": "1px solid rgba(255, 255, 255, 0.1)",
-              "borderRadius": 10
-            },
             "type": "INSTANCE",
             "width": 345
           }
@@ -978,12 +873,16 @@
                 "width": 289
               },
               {
-                "asset": "../assets/chevron-down-247ecc62.png",
+                "children": [],
+                "component": {
+                  "file": "components/chevron-down-181_18389.json",
+                  "name": "chevron-down",
+                  "properties": {
+                    "Style": "Line"
+                  }
+                },
                 "height": 24,
                 "name": "chevron-down",
-                "styles": {
-                  "backgroundColor": "[Image Asset: chevron-down]"
-                },
                 "type": "INSTANCE",
                 "width": 24
               }
@@ -996,21 +895,6 @@
               }
             },
             "height": 72,
-            "layout": {
-              "alignItems": "center",
-              "gap": 24,
-              "horizontalSizing": "FILL",
-              "justifyContent": "center",
-              "mode": "COLUMN",
-              "padding": {
-                "bottom": 16,
-                "left": 16,
-                "right": 16,
-                "top": 16
-              },
-              "verticalSizing": "FIXED",
-              "wrap": false
-            },
             "name": "Dropdown Card",
             "styles": {
               "backgroundColor": "#12274D",

@@ -44,21 +44,6 @@
                   "properties": {}
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 24,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Checkbox",
                 "type": "INSTANCE",
                 "width": 345
@@ -70,21 +55,6 @@
               "properties": {}
             },
             "height": 44,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Checkbox + Button",
             "type": "INSTANCE",
             "width": 393
@@ -127,21 +97,6 @@
                   "properties": {}
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 24,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Checkbox",
                 "type": "INSTANCE",
                 "width": 345
@@ -153,21 +108,6 @@
               "properties": {}
             },
             "height": 44,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Checkbox + Button",
             "type": "INSTANCE",
             "width": 393
@@ -210,21 +150,6 @@
                   "properties": {}
                 },
                 "height": 44,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 24,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Checkbox",
                 "type": "INSTANCE",
                 "width": 345
@@ -236,21 +161,6 @@
               "properties": {}
             },
             "height": 44,
-            "layout": {
-              "alignItems": "flex-start",
-              "gap": 8,
-              "horizontalSizing": "FILL",
-              "justifyContent": "flex-start",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 24,
-                "right": 24,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "(M) Checkbox + Button",
             "type": "INSTANCE",
             "width": 393
@@ -295,21 +205,6 @@
                   }
                 },
                 "height": 24,
-                "layout": {
-                  "alignItems": "center",
-                  "gap": 8,
-                  "horizontalSizing": "FILL",
-                  "justifyContent": "flex-start",
-                  "mode": "ROW",
-                  "padding": {
-                    "bottom": 0,
-                    "left": 0,
-                    "right": 0,
-                    "top": 0
-                  },
-                  "verticalSizing": "HUG",
-                  "wrap": false
-                },
                 "name": "Button Text",
                 "type": "INSTANCE",
                 "width": 345

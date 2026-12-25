@@ -146,11 +146,36 @@
                 "width": 281
               },
               {
-                "asset": "../assets/arrow-247ecc62.png",
+                "children": [
+                  {
+                    "absolutePosition": {
+                      "bottom": 6,
+                      "left": 8,
+                      "right": 10,
+                      "top": 6
+                    },
+                    "children": [],
+                    "height": 12,
+                    "name": "Vector",
+                    "styles": {
+                      "backgroundColor": "rgba(255, 255, 255, 0.8)",
+                      "border": "1.7000000476837158px solid rgba(255, 255, 255, 0.6)"
+                    },
+                    "type": "VECTOR",
+                    "width": 6
+                  }
+                ],
+                "component": {
+                  "file": "components/Arrow-1038_27637.json",
+                  "name": "Arrow",
+                  "properties": {
+                    "Property 1": "Left"
+                  }
+                },
                 "height": 24,
                 "name": "Arrow",
                 "styles": {
-                  "backgroundColor": "[Image Asset: Arrow]"
+                  "opacity": 0
                 },
                 "type": "INSTANCE",
                 "width": 24
@@ -215,12 +240,42 @@
                 "width": 24
               },
               {
-                "asset": "../assets/monc-logo-783f6fd6.png",
-                "height": 24,
-                "name": "MoNC Logo",
-                "styles": {
-                  "backgroundColor": "[Image Asset: MoNC Logo]"
+                "children": [
+                  {
+                    "asset": "../assets/monc-white-secondary-ff13337b.png",
+                    "height": 24,
+                    "name": "MONC White Secondary",
+                    "styles": {
+                      "backgroundColor": "[Image Asset: MONC White Secondary]"
+                    },
+                    "type": "RECTANGLE",
+                    "width": 100.8
+                  }
+                ],
+                "component": {
+                  "file": "components/MoNC_Logo-4142_33566.json",
+                  "name": "MoNC Logo",
+                  "properties": {
+                    "Property 1": "Variant4"
+                  }
                 },
+                "height": 24,
+                "layout": {
+                  "alignItems": "center",
+                  "gap": 4.480000019073486,
+                  "horizontalSizing": "FILL",
+                  "justifyContent": "flex-start",
+                  "mode": "COLUMN",
+                  "padding": {
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "top": 0
+                  },
+                  "verticalSizing": "HUG",
+                  "wrap": false
+                },
+                "name": "MoNC Logo",
                 "type": "INSTANCE",
                 "width": 284
               },
@@ -1256,12 +1311,51 @@
       "spec": {
         "children": [
           {
-            "asset": "../assets/container-247ecc62.png",
+            "children": [
+              {
+                "children": [
+                  {
+                    "absolutePosition": {
+                      "bottom": 6,
+                      "left": 6,
+                      "right": 6,
+                      "top": 6
+                    },
+                    "height": 11,
+                    "name": "Vector",
+                    "styles": {
+                      "border": "1.8333333730697632px solid rgba(255, 255, 255, 0.8)"
+                    },
+                    "type": "VECTOR",
+                    "width": 11
+                  }
+                ],
+                "height": 22,
+                "name": "SVG",
+                "styles": {
+                  "overflow": "hidden"
+                },
+                "type": "FRAME",
+                "width": 22
+              }
+            ],
             "height": 38,
-            "name": "Container",
-            "styles": {
-              "backgroundColor": "[Image Asset: Container]"
+            "layout": {
+              "alignItems": "center",
+              "gap": 0,
+              "horizontalSizing": "FIXED",
+              "justifyContent": "center",
+              "mode": "ROW",
+              "padding": {
+                "bottom": 0,
+                "left": 0,
+                "right": 0,
+                "top": 0
+              },
+              "verticalSizing": "FIXED",
+              "wrap": false
             },
+            "name": "Container",
             "type": "FRAME",
             "width": 38
           }

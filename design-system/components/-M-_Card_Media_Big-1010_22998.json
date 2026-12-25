@@ -142,21 +142,6 @@
               }
             },
             "height": 100,
-            "layout": {
-              "alignItems": "center",
-              "gap": 8,
-              "horizontalSizing": "HUG",
-              "justifyContent": "center",
-              "mode": "ROW",
-              "padding": {
-                "bottom": 0,
-                "left": 0,
-                "right": 0,
-                "top": 0
-              },
-              "verticalSizing": "HUG",
-              "wrap": false
-            },
             "name": "Text",
             "type": "INSTANCE",
             "width": 345

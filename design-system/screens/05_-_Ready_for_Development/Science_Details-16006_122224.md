@@ -1,9 +1,11 @@
-# Screen: Science Details (393x858)
+# Screen: Science Details — Couldn’t load article · Something went wrong while loading this… (393x858)
 
-Build this screen using the project's existing framework and conventions.
+One of 5 look-alike states of one screen. See ../../index.md.
+
+Build this screen using the project's existing framework and conventions. Start from ../../BUILD.md.
 - Use the values in this spec exactly. Don't guess spacing, fonts or colors.
-- Reuse the project's existing components and tokens first (tokens: ../../tokens/). For each component
-  listed below, read its file and build it only if it doesn't exist.
+- A layer with a `component` is built from that component's file. Only what differs here (texts, icons,
+  nested components, overridden styles or size) is listed under it.
 - Use the icon and image files at the given `asset` paths. No placeholders.
 - Compare your result with [Science_Details-16006_122224.png](Science_Details-16006_122224.png). If they disagree, this spec wins for
   values; report the difference.
@@ -14,8 +16,8 @@ Build this screen using the project's existing framework and conventions.
 - [Header](../../components/Header-1037_15338.json)
 - [Button](../../components/Button-738_8393.json)
 
-## Modals opened from here
-None found.
+## Interactions
+None in the prototype. Ask what each control does; don't guess.
 
 ## Layout
 ```json
@@ -45,17 +47,6 @@ None found.
         "file": "components/iPhone_Status_bar-738_8410.json",
         "properties": {}
       },
-      "layout": {
-        "direction": "row",
-        "gap": "232px",
-        "padding": "16px 24px 24px 24px",
-        "justifyContent": "space-between",
-        "alignItems": "center",
-        "sizing": "H:FIXED V:HUG"
-      },
-      "styles": {
-        "overflow": "hidden"
-      },
       "children": [
         {
           "layer": "time",
@@ -79,7 +70,7 @@ None found.
           "layer": "reception",
           "type": "BOOLEAN_OPERATION",
           "size": "17.2x10.4",
-          "asset": "../../assets/reception-56b5376b.svg"
+          "asset": "../../assets/reception-6d957110.svg"
         },
         {
           "layer": "wifi",
@@ -104,15 +95,11 @@ None found.
         "file": "components/-M-_Header-745_10233.json",
         "properties": {
           "Property 1": "Default"
-        }
-      },
-      "layout": {
-        "direction": "column",
-        "gap": "10px",
-        "padding": "0px 24px 24px 24px",
-        "justifyContent": "flex-start",
-        "alignItems": "flex-start",
-        "sizing": "H:HUG V:HUG"
+        },
+        "hidden": [
+          "heart",
+          "log-out"
+        ]
       },
       "children": [
         {
@@ -124,15 +111,11 @@ None found.
             "file": "components/Header-1037_15338.json",
             "properties": {
               "Property 1": "Backward + Logo"
-            }
-          },
-          "layout": {
-            "direction": "column",
-            "gap": "4px",
-            "padding": "0px 0px 0px 0px",
-            "justifyContent": "center",
-            "alignItems": "flex-start",
-            "sizing": "H:FIXED V:FIXED"
+            },
+            "hidden": [
+              "heart",
+              "log-out"
+            ]
           },
           "children": [
             {
@@ -510,14 +493,6 @@ None found.
                 "properties": {
                   "Property 1": "Default"
                 }
-              },
-              "layout": {
-                "direction": "row",
-                "gap": "8px",
-                "padding": "10px 16px 10px 16px",
-                "justifyContent": "center",
-                "alignItems": "center",
-                "sizing": "H:HUG V:FIXED"
               },
               "children": [
                 {

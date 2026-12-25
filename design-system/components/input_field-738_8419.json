@@ -477,6 +477,9 @@
             ],
             "component": {
               "file": "components/Wireframe-738_8384.json",
+              "hidden": [
+                "Rectangle 1"
+              ],
               "name": "Wireframe",
               "properties": {
                 "Property 1": "Input"
@@ -770,12 +773,16 @@
       "spec": {
         "children": [
           {
-            "asset": "../assets/radio-247ecc62.png",
+            "children": [],
+            "component": {
+              "file": "components/Radio-1130_12432.json",
+              "name": "Radio",
+              "properties": {
+                "Property 1": "Default"
+              }
+            },
             "height": 20,
             "name": "Radio",
-            "styles": {
-              "backgroundColor": "[Image Asset: Radio]"
-            },
             "type": "INSTANCE",
             "width": 20
           },
