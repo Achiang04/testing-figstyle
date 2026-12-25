@@ -1056,7 +1056,7 @@ None found.
                   "layer": "Rectangle 4576",
                   "type": "RECTANGLE",
                   "size": "73x65.1",
-                  "asset": "../../assets/rectangle-4576-e4b9e409.png"
+                  "asset": "../../assets/rectangle-4576-3e3c4ccd.png"
                 },
                 {
                   "layer": "Rectangle 4577",
